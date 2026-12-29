@@ -1,0 +1,2263 @@
+cause,request_id,payment_id,customer_id,gap_cents,file
+Exchange-rate difference,R012643,P0012643,C13586,24,data/settlements/2026-08-01.csv
+Exchange-rate difference,R014332,P0014332,C39015,16,data/settlements/2026-08-01.csv
+Exchange-rate difference,R024378,P0024378,C60531,15,data/settlements/2026-08-01.csv
+Exchange-rate difference,R058447,P0058447,C46671,13,data/settlements/2026-08-01.csv
+Exchange-rate difference,R069250,P0069250,C39853,16,data/settlements/2026-08-01.csv
+Exchange-rate difference,R097280,P0097280,C72774,29,data/settlements/2026-08-01.csv
+Exchange-rate difference,R143535,P0143535,C49039,11,data/settlements/2026-08-01.csv
+Exchange-rate difference,R145440,P0145440,C52469,24,data/settlements/2026-08-01.csv
+Exchange-rate difference,R147860,P0147860,C43209,28,data/settlements/2026-08-01.csv
+Exchange-rate difference,R188539,P0188539,C07684,10,data/settlements/2026-08-01.csv
+Exchange-rate difference,R193064,P0193064,C71529,1,data/settlements/2026-08-01.csv
+Exchange-rate difference,R212728,P0212728,C41077,6,data/settlements/2026-08-01.csv
+Exchange-rate difference,R230882,P0230882,C25822,3,data/settlements/2026-08-01.csv
+"Paid twice, recorded once",R274271,P0300019,C59822,18406,data/settlements/2026-08-01.csv
+Exchange-rate difference,R290869,P0290869,C42897,12,data/settlements/2026-08-01.csv
+Exchange-rate difference,R296801,P0296801,C65572,10,data/settlements/2026-08-01.csv
+"Paid, not in ledger",M00012,P0300049,C11866,26556,data/settlements/2026-08-01.csv
+"Paid, not in ledger",M00017,P0300054,C00951,14977,data/settlements/2026-08-01.csv
+"Paid, not in ledger",M00178,P0300215,C24770,9489,data/settlements/2026-08-01.csv
+"Paid, not in ledger",M00213,P0300250,C46969,17415,data/settlements/2026-08-01.csv
+"Paid, not in ledger",M00224,P0300261,C48743,15177,data/settlements/2026-08-01.csv
+Exchange-rate difference,R006872,P0006872,C64250,17,data/settlements/2026-08-02.csv
+Exchange-rate difference,R016388,P0016388,C70441,29,data/settlements/2026-08-02.csv
+Exchange-rate difference,R045744,P0045744,C41640,5,data/settlements/2026-08-02.csv
+Exchange-rate difference,R054486,P0054486,C31905,25,data/settlements/2026-08-02.csv
+Exchange-rate difference,R076757,P0076757,C00564,14,data/settlements/2026-08-02.csv
+Exchange-rate difference,R138371,P0138371,C55275,10,data/settlements/2026-08-02.csv
+Exchange-rate difference,R149522,P0149522,C68419,4,data/settlements/2026-08-02.csv
+Exchange-rate difference,R161659,P0161659,C41358,10,data/settlements/2026-08-02.csv
+Exchange-rate difference,R170367,P0170367,C55327,26,data/settlements/2026-08-02.csv
+Exchange-rate difference,R205757,P0205757,C58118,8,data/settlements/2026-08-02.csv
+Exchange-rate difference,R224233,P0224233,C36786,11,data/settlements/2026-08-02.csv
+Exchange-rate difference,R230000,P0230000,C56428,6,data/settlements/2026-08-02.csv
+Exchange-rate difference,R248439,P0248439,C07886,4,data/settlements/2026-08-02.csv
+"Paid twice, recorded once",R248680,P0300003,C54619,28795,data/settlements/2026-08-02.csv
+Exchange-rate difference,R250076,P0250076,C30056,13,data/settlements/2026-08-02.csv
+Exchange-rate difference,R252229,P0252229,C01485,27,data/settlements/2026-08-02.csv
+Exchange-rate difference,R256748,P0256748,C72534,20,data/settlements/2026-08-02.csv
+Exchange-rate difference,R257999,P0257999,C58674,14,data/settlements/2026-08-02.csv
+Exchange-rate difference,R273672,P0273672,C46224,6,data/settlements/2026-08-02.csv
+Exchange-rate difference,R284571,P0284571,C55623,29,data/settlements/2026-08-02.csv
+Exchange-rate difference,R293418,P0293418,C56069,5,data/settlements/2026-08-02.csv
+Exchange-rate difference,R295962,P0295962,C36019,2,data/settlements/2026-08-02.csv
+"Paid, not in ledger",M00007,P0300044,C54297,21231,data/settlements/2026-08-02.csv
+"Paid, not in ledger",M00029,P0300066,C37535,13636,data/settlements/2026-08-02.csv
+"Paid, not in ledger",M00166,P0300203,C15240,22069,data/settlements/2026-08-02.csv
+"Paid, not in ledger",M00197,P0300234,C59501,15402,data/settlements/2026-08-02.csv
+Exchange-rate difference,R013887,P0013887,C65239,10,data/settlements/2026-08-03.csv
+Exchange-rate difference,R018122,P0018122,C76009,8,data/settlements/2026-08-03.csv
+Exchange-rate difference,R018568,P0018568,C14316,15,data/settlements/2026-08-03.csv
+Exchange-rate difference,R022119,P0022119,C44477,21,data/settlements/2026-08-03.csv
+Exchange-rate difference,R028799,P0028799,C33379,16,data/settlements/2026-08-03.csv
+Exchange-rate difference,R030574,P0030574,C00192,9,data/settlements/2026-08-03.csv
+Exchange-rate difference,R039753,P0039753,C44541,22,data/settlements/2026-08-03.csv
+Exchange-rate difference,R043321,P0043321,C37834,21,data/settlements/2026-08-03.csv
+Exchange-rate difference,R059072,P0059072,C58795,29,data/settlements/2026-08-03.csv
+Exchange-rate difference,R061131,P0061131,C03559,7,data/settlements/2026-08-03.csv
+Exchange-rate difference,R086491,P0086491,C30714,23,data/settlements/2026-08-03.csv
+Exchange-rate difference,R092082,P0092082,C59272,16,data/settlements/2026-08-03.csv
+Exchange-rate difference,R113469,P0113469,C12435,24,data/settlements/2026-08-03.csv
+Exchange-rate difference,R143049,P0143049,C23530,28,data/settlements/2026-08-03.csv
+Exchange-rate difference,R151601,P0151601,C10808,27,data/settlements/2026-08-03.csv
+Exchange-rate difference,R159207,P0159207,C37176,11,data/settlements/2026-08-03.csv
+Exchange-rate difference,R171176,P0171176,C67708,20,data/settlements/2026-08-03.csv
+Exchange-rate difference,R185869,P0185869,C79068,17,data/settlements/2026-08-03.csv
+Exchange-rate difference,R189018,P0189018,C36584,1,data/settlements/2026-08-03.csv
+Exchange-rate difference,R189531,P0189531,C45196,19,data/settlements/2026-08-03.csv
+Exchange-rate difference,R192949,P0192949,C42113,2,data/settlements/2026-08-03.csv
+Exchange-rate difference,R219979,P0219979,C79686,3,data/settlements/2026-08-03.csv
+Exchange-rate difference,R222414,P0222414,C57984,18,data/settlements/2026-08-03.csv
+Exchange-rate difference,R223104,P0223104,C31489,26,data/settlements/2026-08-03.csv
+Exchange-rate difference,R236768,P0236768,C58951,16,data/settlements/2026-08-03.csv
+Exchange-rate difference,R255815,P0255815,C49159,5,data/settlements/2026-08-03.csv
+Exchange-rate difference,R257961,P0257961,C46354,3,data/settlements/2026-08-03.csv
+Exchange-rate difference,R262464,P0262464,C68809,2,data/settlements/2026-08-03.csv
+Exchange-rate difference,R276555,P0276555,C39220,4,data/settlements/2026-08-03.csv
+"Paid, not in ledger",M00005,P0300042,C57609,525,data/settlements/2026-08-03.csv
+"Paid, not in ledger",M00013,P0300050,C08355,3594,data/settlements/2026-08-03.csv
+"Paid, not in ledger",M00077,P0300114,C43634,10374,data/settlements/2026-08-03.csv
+Exchange-rate difference,R041973,P0041973,C58508,15,data/settlements/2026-08-04.csv
+Exchange-rate difference,R048076,P0048076,C28532,22,data/settlements/2026-08-04.csv
+Exchange-rate difference,R052240,P0052240,C31008,7,data/settlements/2026-08-04.csv
+Exchange-rate difference,R057685,P0057685,C79317,13,data/settlements/2026-08-04.csv
+Exchange-rate difference,R064944,P0064944,C50036,29,data/settlements/2026-08-04.csv
+Exchange-rate difference,R074997,P0074997,C11518,15,data/settlements/2026-08-04.csv
+Exchange-rate difference,R082234,P0082234,C65272,25,data/settlements/2026-08-04.csv
+Exchange-rate difference,R083291,P0083291,C77466,3,data/settlements/2026-08-04.csv
+Exchange-rate difference,R115373,P0115373,C07157,9,data/settlements/2026-08-04.csv
+Exchange-rate difference,R117383,P0117383,C06960,17,data/settlements/2026-08-04.csv
+Exchange-rate difference,R117652,P0117652,C63090,21,data/settlements/2026-08-04.csv
+Exchange-rate difference,R120868,P0120868,C25652,12,data/settlements/2026-08-04.csv
+Exchange-rate difference,R137229,P0137229,C56317,20,data/settlements/2026-08-04.csv
+Exchange-rate difference,R151365,P0151365,C58821,24,data/settlements/2026-08-04.csv
+Exchange-rate difference,R157884,P0157884,C13948,11,data/settlements/2026-08-04.csv
+Exchange-rate difference,R171163,P0171163,C42694,8,data/settlements/2026-08-04.csv
+Exchange-rate difference,R179067,P0179067,C57668,15,data/settlements/2026-08-04.csv
+Exchange-rate difference,R234503,P0234503,C61935,16,data/settlements/2026-08-04.csv
+Exchange-rate difference,R247598,P0247598,C70547,23,data/settlements/2026-08-04.csv
+Exchange-rate difference,R273866,P0273866,C22983,8,data/settlements/2026-08-04.csv
+"Paid twice, recorded once",R282193,P0300036,C08140,22685,data/settlements/2026-08-04.csv
+"Paid, not in ledger",M00079,P0300116,C76563,19527,data/settlements/2026-08-04.csv
+Exchange-rate difference,R005041,P0005041,C47739,7,data/settlements/2026-08-05.csv
+Exchange-rate difference,R019650,P0019650,C33068,13,data/settlements/2026-08-05.csv
+Exchange-rate difference,R030390,P0030390,C48910,5,data/settlements/2026-08-05.csv
+Exchange-rate difference,R038730,P0038730,C48664,4,data/settlements/2026-08-05.csv
+Exchange-rate difference,R058870,P0058870,C01107,12,data/settlements/2026-08-05.csv
+Exchange-rate difference,R074258,P0074258,C40967,5,data/settlements/2026-08-05.csv
+Exchange-rate difference,R105100,P0105100,C32604,28,data/settlements/2026-08-05.csv
+Exchange-rate difference,R108989,P0108989,C76746,15,data/settlements/2026-08-05.csv
+Exchange-rate difference,R112112,P0112112,C48927,12,data/settlements/2026-08-05.csv
+Exchange-rate difference,R119731,P0119731,C14831,3,data/settlements/2026-08-05.csv
+Exchange-rate difference,R146659,P0146659,C01859,26,data/settlements/2026-08-05.csv
+Exchange-rate difference,R169851,P0169851,C33920,20,data/settlements/2026-08-05.csv
+Exchange-rate difference,R178712,P0178712,C41813,20,data/settlements/2026-08-05.csv
+Exchange-rate difference,R179541,P0179541,C65222,4,data/settlements/2026-08-05.csv
+Exchange-rate difference,R185685,P0185685,C46457,8,data/settlements/2026-08-05.csv
+Exchange-rate difference,R190826,P0190826,C01316,12,data/settlements/2026-08-05.csv
+Exchange-rate difference,R200952,P0200952,C45404,2,data/settlements/2026-08-05.csv
+Exchange-rate difference,R210627,P0210627,C47788,29,data/settlements/2026-08-05.csv
+"Paid twice, recorded once",R210919,P0300013,C19886,22473,data/settlements/2026-08-05.csv
+Exchange-rate difference,R217201,P0217201,C41402,6,data/settlements/2026-08-05.csv
+Exchange-rate difference,R228990,P0228990,C02531,6,data/settlements/2026-08-05.csv
+Exchange-rate difference,R237794,P0237794,C11549,16,data/settlements/2026-08-05.csv
+Exchange-rate difference,R261800,P0261800,C06902,28,data/settlements/2026-08-05.csv
+Exchange-rate difference,R274030,P0274030,C13718,7,data/settlements/2026-08-05.csv
+Exchange-rate difference,R280251,P0280251,C64735,26,data/settlements/2026-08-05.csv
+Exchange-rate difference,R287648,P0287648,C31202,14,data/settlements/2026-08-05.csv
+"Paid, not in ledger",M00141,P0300178,C38494,15954,data/settlements/2026-08-05.csv
+"Paid, not in ledger",M00143,P0300180,C41269,20035,data/settlements/2026-08-05.csv
+"Paid, not in ledger",M00231,P0300268,C42199,7961,data/settlements/2026-08-05.csv
+Exchange-rate difference,R024319,P0024319,C49382,4,data/settlements/2026-08-06.csv
+Exchange-rate difference,R027719,P0027719,C23958,17,data/settlements/2026-08-06.csv
+Exchange-rate difference,R049920,P0049920,C70134,24,data/settlements/2026-08-06.csv
+Exchange-rate difference,R102381,P0102381,C47437,15,data/settlements/2026-08-06.csv
+Exchange-rate difference,R119744,P0119744,C76287,3,data/settlements/2026-08-06.csv
+Exchange-rate difference,R120315,P0120315,C58060,5,data/settlements/2026-08-06.csv
+Exchange-rate difference,R124014,P0124014,C35641,7,data/settlements/2026-08-06.csv
+Exchange-rate difference,R131072,P0131072,C01099,28,data/settlements/2026-08-06.csv
+Exchange-rate difference,R146427,P0146427,C62987,27,data/settlements/2026-08-06.csv
+Exchange-rate difference,R149074,P0149074,C33803,1,data/settlements/2026-08-06.csv
+Exchange-rate difference,R151456,P0151456,C25201,14,data/settlements/2026-08-06.csv
+Exchange-rate difference,R158353,P0158353,C46261,6,data/settlements/2026-08-06.csv
+Exchange-rate difference,R177697,P0177697,C53055,30,data/settlements/2026-08-06.csv
+Exchange-rate difference,R183816,P0183816,C63531,16,data/settlements/2026-08-06.csv
+Exchange-rate difference,R187899,P0187899,C13293,6,data/settlements/2026-08-06.csv
+Exchange-rate difference,R220290,P0220290,C19926,13,data/settlements/2026-08-06.csv
+Exchange-rate difference,R272997,P0272997,C21258,13,data/settlements/2026-08-06.csv
+Exchange-rate difference,R285325,P0285325,C10600,8,data/settlements/2026-08-06.csv
+Exchange-rate difference,R288098,P0288098,C50077,19,data/settlements/2026-08-06.csv
+"Paid, not in ledger",M00033,P0300070,C73328,27221,data/settlements/2026-08-06.csv
+"Paid, not in ledger",M00066,P0300103,C02121,24449,data/settlements/2026-08-06.csv
+"Paid, not in ledger",M00093,P0300130,C08653,16856,data/settlements/2026-08-06.csv
+"Paid, not in ledger",M00186,P0300223,C22373,24047,data/settlements/2026-08-06.csv
+Exchange-rate difference,R008014,P0008014,C27155,22,data/settlements/2026-08-07.csv
+Exchange-rate difference,R036517,P0036517,C25082,29,data/settlements/2026-08-07.csv
+Exchange-rate difference,R036702,P0036702,C08637,22,data/settlements/2026-08-07.csv
+Exchange-rate difference,R073479,P0073479,C40647,1,data/settlements/2026-08-07.csv
+Exchange-rate difference,R132764,P0132764,C37344,25,data/settlements/2026-08-07.csv
+Exchange-rate difference,R136770,P0136770,C43781,14,data/settlements/2026-08-07.csv
+Exchange-rate difference,R138088,P0138088,C57531,24,data/settlements/2026-08-07.csv
+Exchange-rate difference,R161838,P0161838,C30743,16,data/settlements/2026-08-07.csv
+Exchange-rate difference,R169811,P0169811,C27568,12,data/settlements/2026-08-07.csv
+Exchange-rate difference,R186583,P0186583,C52025,18,data/settlements/2026-08-07.csv
+Exchange-rate difference,R188571,P0188571,C24702,28,data/settlements/2026-08-07.csv
+Exchange-rate difference,R193302,P0193302,C18832,23,data/settlements/2026-08-07.csv
+Exchange-rate difference,R193864,P0193864,C40564,3,data/settlements/2026-08-07.csv
+Exchange-rate difference,R229756,P0229756,C51254,7,data/settlements/2026-08-07.csv
+Exchange-rate difference,R235086,P0235086,C39996,27,data/settlements/2026-08-07.csv
+Exchange-rate difference,R244526,P0244526,C31065,29,data/settlements/2026-08-07.csv
+Exchange-rate difference,R277035,P0277035,C15308,2,data/settlements/2026-08-07.csv
+Exchange-rate difference,R292270,P0292270,C54266,11,data/settlements/2026-08-07.csv
+Exchange-rate difference,R297935,P0297935,C77293,15,data/settlements/2026-08-07.csv
+Exchange-rate difference,R008541,P0008541,C36675,8,data/settlements/2026-08-08.csv
+Exchange-rate difference,R027117,P0027117,C36836,17,data/settlements/2026-08-08.csv
+Exchange-rate difference,R046991,P0046991,C48040,12,data/settlements/2026-08-08.csv
+Exchange-rate difference,R068839,P0068839,C25797,3,data/settlements/2026-08-08.csv
+Exchange-rate difference,R071979,P0071979,C57497,15,data/settlements/2026-08-08.csv
+Exchange-rate difference,R074186,P0074186,C52680,17,data/settlements/2026-08-08.csv
+Exchange-rate difference,R086834,P0086834,C04789,16,data/settlements/2026-08-08.csv
+Exchange-rate difference,R089783,P0089783,C64773,22,data/settlements/2026-08-08.csv
+Exchange-rate difference,R092495,P0092495,C32896,25,data/settlements/2026-08-08.csv
+Exchange-rate difference,R115766,P0115766,C28555,9,data/settlements/2026-08-08.csv
+Exchange-rate difference,R126692,P0126692,C75647,14,data/settlements/2026-08-08.csv
+Exchange-rate difference,R131074,P0131074,C47657,10,data/settlements/2026-08-08.csv
+Exchange-rate difference,R164031,P0164031,C56528,5,data/settlements/2026-08-08.csv
+Exchange-rate difference,R181020,P0181020,C30837,18,data/settlements/2026-08-08.csv
+Exchange-rate difference,R188946,P0188946,C04911,11,data/settlements/2026-08-08.csv
+Exchange-rate difference,R197748,P0197748,C52792,23,data/settlements/2026-08-08.csv
+Exchange-rate difference,R218917,P0218917,C02532,12,data/settlements/2026-08-08.csv
+Exchange-rate difference,R249704,P0249704,C44259,9,data/settlements/2026-08-08.csv
+Exchange-rate difference,R255828,P0255828,C64654,7,data/settlements/2026-08-08.csv
+Exchange-rate difference,R285908,P0285908,C19430,8,data/settlements/2026-08-08.csv
+"Paid, not in ledger",M00128,P0300165,C65091,25397,data/settlements/2026-08-08.csv
+"Paid, not in ledger",M00136,P0300173,C60979,5861,data/settlements/2026-08-08.csv
+Exchange-rate difference,R002895,P0002895,C56027,24,data/settlements/2026-08-09.csv
+Exchange-rate difference,R015061,P0015061,C22566,6,data/settlements/2026-08-09.csv
+Exchange-rate difference,R034174,P0034174,C78541,21,data/settlements/2026-08-09.csv
+Exchange-rate difference,R067826,P0067826,C52516,15,data/settlements/2026-08-09.csv
+Exchange-rate difference,R074903,P0074903,C61545,3,data/settlements/2026-08-09.csv
+Exchange-rate difference,R087232,P0087232,C27094,7,data/settlements/2026-08-09.csv
+Exchange-rate difference,R116172,P0116172,C09203,30,data/settlements/2026-08-09.csv
+Exchange-rate difference,R116665,P0116665,C42441,9,data/settlements/2026-08-09.csv
+Exchange-rate difference,R127019,P0127019,C58798,22,data/settlements/2026-08-09.csv
+Exchange-rate difference,R127750,P0127750,C51706,10,data/settlements/2026-08-09.csv
+Exchange-rate difference,R131476,P0131476,C47780,4,data/settlements/2026-08-09.csv
+Exchange-rate difference,R135304,P0135304,C30938,19,data/settlements/2026-08-09.csv
+Exchange-rate difference,R144138,P0144138,C16312,11,data/settlements/2026-08-09.csv
+Exchange-rate difference,R144401,P0144401,C47686,24,data/settlements/2026-08-09.csv
+Exchange-rate difference,R158320,P0158320,C52514,16,data/settlements/2026-08-09.csv
+Exchange-rate difference,R172900,P0172900,C21396,22,data/settlements/2026-08-09.csv
+Exchange-rate difference,R188738,P0188738,C40028,6,data/settlements/2026-08-09.csv
+Exchange-rate difference,R189008,P0189008,C13025,7,data/settlements/2026-08-09.csv
+Exchange-rate difference,R207690,P0207690,C08762,28,data/settlements/2026-08-09.csv
+Exchange-rate difference,R210870,P0210870,C52011,13,data/settlements/2026-08-09.csv
+Exchange-rate difference,R226157,P0226157,C20304,2,data/settlements/2026-08-09.csv
+Exchange-rate difference,R244306,P0244306,C62082,14,data/settlements/2026-08-09.csv
+Exchange-rate difference,R245718,P0245718,C23786,8,data/settlements/2026-08-09.csv
+Exchange-rate difference,R257046,P0257046,C08402,16,data/settlements/2026-08-09.csv
+Exchange-rate difference,R259889,P0259889,C14432,2,data/settlements/2026-08-09.csv
+Exchange-rate difference,R263565,P0263565,C18554,18,data/settlements/2026-08-09.csv
+Exchange-rate difference,R274751,P0274751,C63078,26,data/settlements/2026-08-09.csv
+Exchange-rate difference,R276711,P0276711,C33946,16,data/settlements/2026-08-09.csv
+Exchange-rate difference,R280933,P0280933,C79680,12,data/settlements/2026-08-09.csv
+Exchange-rate difference,R296284,P0296284,C25542,19,data/settlements/2026-08-09.csv
+"Paid, not in ledger",M00153,P0300190,C22442,29637,data/settlements/2026-08-09.csv
+"Paid, not in ledger",M00177,P0300214,C60266,29557,data/settlements/2026-08-09.csv
+"Paid, not in ledger",M00191,P0300228,C08788,10866,data/settlements/2026-08-09.csv
+Exchange-rate difference,R007690,P0007690,C18554,24,data/settlements/2026-08-10.csv
+Exchange-rate difference,R014153,P0014153,C00903,15,data/settlements/2026-08-10.csv
+Exchange-rate difference,R032661,P0032661,C67703,13,data/settlements/2026-08-10.csv
+Exchange-rate difference,R070475,P0070475,C32759,10,data/settlements/2026-08-10.csv
+Exchange-rate difference,R077849,P0077849,C37493,12,data/settlements/2026-08-10.csv
+Exchange-rate difference,R077896,P0077896,C06224,26,data/settlements/2026-08-10.csv
+Exchange-rate difference,R081680,P0081680,C10869,6,data/settlements/2026-08-10.csv
+Exchange-rate difference,R123234,P0123234,C12340,9,data/settlements/2026-08-10.csv
+Exchange-rate difference,R132250,P0132250,C15475,8,data/settlements/2026-08-10.csv
+Exchange-rate difference,R140642,P0140642,C61756,16,data/settlements/2026-08-10.csv
+Exchange-rate difference,R143830,P0143830,C16899,14,data/settlements/2026-08-10.csv
+Exchange-rate difference,R153951,P0153951,C60514,8,data/settlements/2026-08-10.csv
+Exchange-rate difference,R197527,P0197527,C61443,19,data/settlements/2026-08-10.csv
+Exchange-rate difference,R203758,P0203758,C47518,15,data/settlements/2026-08-10.csv
+Exchange-rate difference,R206596,P0206596,C31261,21,data/settlements/2026-08-10.csv
+Exchange-rate difference,R225771,P0225771,C18981,5,data/settlements/2026-08-10.csv
+Exchange-rate difference,R231635,P0231635,C68061,24,data/settlements/2026-08-10.csv
+Exchange-rate difference,R256853,P0256853,C41066,12,data/settlements/2026-08-10.csv
+Exchange-rate difference,R272036,P0272036,C35530,8,data/settlements/2026-08-10.csv
+Exchange-rate difference,R284682,P0284682,C49232,27,data/settlements/2026-08-10.csv
+Exchange-rate difference,R297240,P0297240,C35286,3,data/settlements/2026-08-10.csv
+"Paid, not in ledger",M00120,P0300157,C19942,25747,data/settlements/2026-08-10.csv
+Exchange-rate difference,R040935,P0040935,C79954,6,data/settlements/2026-08-11.csv
+Exchange-rate difference,R050301,P0050301,C52873,23,data/settlements/2026-08-11.csv
+Exchange-rate difference,R051553,P0051553,C21766,12,data/settlements/2026-08-11.csv
+Exchange-rate difference,R080050,P0080050,C00304,25,data/settlements/2026-08-11.csv
+Exchange-rate difference,R085988,P0085988,C04689,7,data/settlements/2026-08-11.csv
+Exchange-rate difference,R090839,P0090839,C72510,15,data/settlements/2026-08-11.csv
+Exchange-rate difference,R092628,P0092628,C52441,14,data/settlements/2026-08-11.csv
+Exchange-rate difference,R097058,P0097058,C46665,20,data/settlements/2026-08-11.csv
+Exchange-rate difference,R127520,P0127520,C57021,29,data/settlements/2026-08-11.csv
+Exchange-rate difference,R135622,P0135622,C59386,6,data/settlements/2026-08-11.csv
+Exchange-rate difference,R174835,P0174835,C02152,27,data/settlements/2026-08-11.csv
+Exchange-rate difference,R186003,P0186003,C23656,21,data/settlements/2026-08-11.csv
+Exchange-rate difference,R207217,P0207217,C17548,2,data/settlements/2026-08-11.csv
+Exchange-rate difference,R208661,P0208661,C32083,18,data/settlements/2026-08-11.csv
+Exchange-rate difference,R209549,P0209549,C66654,19,data/settlements/2026-08-11.csv
+Exchange-rate difference,R246748,P0246748,C44861,3,data/settlements/2026-08-11.csv
+Exchange-rate difference,R250091,P0250091,C43497,4,data/settlements/2026-08-11.csv
+Exchange-rate difference,R259348,P0259348,C78082,25,data/settlements/2026-08-11.csv
+Exchange-rate difference,R272379,P0272379,C12657,28,data/settlements/2026-08-11.csv
+Exchange-rate difference,R272578,P0272578,C03626,6,data/settlements/2026-08-11.csv
+Exchange-rate difference,R276130,P0276130,C59235,22,data/settlements/2026-08-11.csv
+Exchange-rate difference,R281691,P0281691,C21363,19,data/settlements/2026-08-11.csv
+Exchange-rate difference,R284724,P0284724,C38091,23,data/settlements/2026-08-11.csv
+"Paid, not in ledger",M00144,P0300181,C68239,17091,data/settlements/2026-08-11.csv
+"Paid, not in ledger",M00225,P0300262,C15865,9799,data/settlements/2026-08-11.csv
+Exchange-rate difference,R014277,P0014277,C55993,29,data/settlements/2026-08-12.csv
+Exchange-rate difference,R018064,P0018064,C29639,6,data/settlements/2026-08-12.csv
+Exchange-rate difference,R027685,P0027685,C72060,1,data/settlements/2026-08-12.csv
+Exchange-rate difference,R044953,P0044953,C36786,18,data/settlements/2026-08-12.csv
+Exchange-rate difference,R057668,P0057668,C64912,26,data/settlements/2026-08-12.csv
+Exchange-rate difference,R060987,P0060987,C44750,2,data/settlements/2026-08-12.csv
+Exchange-rate difference,R069886,P0069886,C45324,27,data/settlements/2026-08-12.csv
+Exchange-rate difference,R078879,P0078879,C02921,13,data/settlements/2026-08-12.csv
+Exchange-rate difference,R089089,P0089089,C23669,11,data/settlements/2026-08-12.csv
+Exchange-rate difference,R090361,P0090361,C41545,6,data/settlements/2026-08-12.csv
+Exchange-rate difference,R102849,P0102849,C21491,12,data/settlements/2026-08-12.csv
+Exchange-rate difference,R105438,P0105438,C29668,7,data/settlements/2026-08-12.csv
+Exchange-rate difference,R106872,P0106872,C59948,15,data/settlements/2026-08-12.csv
+Exchange-rate difference,R111033,P0111033,C68455,6,data/settlements/2026-08-12.csv
+Exchange-rate difference,R139852,P0139852,C62772,14,data/settlements/2026-08-12.csv
+Exchange-rate difference,R147795,P0147795,C62446,23,data/settlements/2026-08-12.csv
+Exchange-rate difference,R156099,P0156099,C27238,14,data/settlements/2026-08-12.csv
+Exchange-rate difference,R157982,P0157982,C59424,24,data/settlements/2026-08-12.csv
+Exchange-rate difference,R174051,P0174051,C54760,25,data/settlements/2026-08-12.csv
+Exchange-rate difference,R178018,P0178018,C11866,17,data/settlements/2026-08-12.csv
+Exchange-rate difference,R186333,P0186333,C19387,25,data/settlements/2026-08-12.csv
+Exchange-rate difference,R215852,P0215852,C13848,6,data/settlements/2026-08-12.csv
+Exchange-rate difference,R218754,P0218754,C53066,13,data/settlements/2026-08-12.csv
+Exchange-rate difference,R269384,P0269384,C40649,23,data/settlements/2026-08-12.csv
+Exchange-rate difference,R021796,P0021796,C03817,8,data/settlements/2026-08-13.csv
+Exchange-rate difference,R033929,P0033929,C71488,9,data/settlements/2026-08-13.csv
+Exchange-rate difference,R055242,P0055242,C55847,20,data/settlements/2026-08-13.csv
+Exchange-rate difference,R073914,P0073914,C48993,7,data/settlements/2026-08-13.csv
+Exchange-rate difference,R074625,P0074625,C41499,26,data/settlements/2026-08-13.csv
+Exchange-rate difference,R083948,P0083948,C04974,3,data/settlements/2026-08-13.csv
+Exchange-rate difference,R099195,P0099195,C66418,3,data/settlements/2026-08-13.csv
+Exchange-rate difference,R100483,P0100483,C18705,9,data/settlements/2026-08-13.csv
+Exchange-rate difference,R117920,P0117920,C37756,16,data/settlements/2026-08-13.csv
+Exchange-rate difference,R118297,P0118297,C47449,6,data/settlements/2026-08-13.csv
+Exchange-rate difference,R119574,P0119574,C38586,27,data/settlements/2026-08-13.csv
+Exchange-rate difference,R123095,P0123095,C21845,7,data/settlements/2026-08-13.csv
+Exchange-rate difference,R146911,P0146911,C30708,21,data/settlements/2026-08-13.csv
+Exchange-rate difference,R165759,P0165759,C55771,12,data/settlements/2026-08-13.csv
+Exchange-rate difference,R175477,P0175477,C78151,4,data/settlements/2026-08-13.csv
+Exchange-rate difference,R185579,P0185579,C19369,17,data/settlements/2026-08-13.csv
+Exchange-rate difference,R186102,P0186102,C38908,18,data/settlements/2026-08-13.csv
+Exchange-rate difference,R187976,P0187976,C76036,16,data/settlements/2026-08-13.csv
+Exchange-rate difference,R207449,P0207449,C75899,23,data/settlements/2026-08-13.csv
+Exchange-rate difference,R207596,P0207596,C27256,25,data/settlements/2026-08-13.csv
+Exchange-rate difference,R213444,P0213444,C57014,2,data/settlements/2026-08-13.csv
+Exchange-rate difference,R256416,P0256416,C59849,27,data/settlements/2026-08-13.csv
+Exchange-rate difference,R264605,P0264605,C03183,4,data/settlements/2026-08-13.csv
+Exchange-rate difference,R265570,P0265570,C70422,10,data/settlements/2026-08-13.csv
+Exchange-rate difference,R271128,P0271128,C39259,26,data/settlements/2026-08-13.csv
+Exchange-rate difference,R292849,P0292849,C29549,4,data/settlements/2026-08-13.csv
+"Paid, not in ledger",M00084,P0300121,C71091,14227,data/settlements/2026-08-13.csv
+"Paid, not in ledger",M00107,P0300144,C21411,21845,data/settlements/2026-08-13.csv
+Exchange-rate difference,R001549,P0001549,C50662,8,data/settlements/2026-08-14.csv
+Exchange-rate difference,R022294,P0022294,C56541,24,data/settlements/2026-08-14.csv
+Exchange-rate difference,R023574,P0023574,C00235,28,data/settlements/2026-08-14.csv
+Exchange-rate difference,R043173,P0043173,C18985,3,data/settlements/2026-08-14.csv
+Exchange-rate difference,R050386,P0050386,C44637,11,data/settlements/2026-08-14.csv
+Exchange-rate difference,R063774,P0063774,C26556,24,data/settlements/2026-08-14.csv
+Exchange-rate difference,R087293,P0087293,C49809,4,data/settlements/2026-08-14.csv
+Exchange-rate difference,R105114,P0105114,C25114,25,data/settlements/2026-08-14.csv
+Exchange-rate difference,R105789,P0105789,C12304,7,data/settlements/2026-08-14.csv
+Exchange-rate difference,R106289,P0106289,C09713,19,data/settlements/2026-08-14.csv
+Exchange-rate difference,R114386,P0114386,C42265,13,data/settlements/2026-08-14.csv
+Exchange-rate difference,R117840,P0117840,C11472,28,data/settlements/2026-08-14.csv
+Exchange-rate difference,R132614,P0132614,C50054,13,data/settlements/2026-08-14.csv
+Exchange-rate difference,R136964,P0136964,C69919,27,data/settlements/2026-08-14.csv
+Exchange-rate difference,R140587,P0140587,C39975,10,data/settlements/2026-08-14.csv
+Exchange-rate difference,R145692,P0145692,C29081,19,data/settlements/2026-08-14.csv
+Exchange-rate difference,R149174,P0149174,C27044,11,data/settlements/2026-08-14.csv
+Exchange-rate difference,R164777,P0164777,C56239,25,data/settlements/2026-08-14.csv
+Exchange-rate difference,R179960,P0179960,C73527,30,data/settlements/2026-08-14.csv
+Exchange-rate difference,R195557,P0195557,C74034,20,data/settlements/2026-08-14.csv
+Exchange-rate difference,R206162,P0206162,C78253,9,data/settlements/2026-08-14.csv
+Exchange-rate difference,R214489,P0214489,C53626,25,data/settlements/2026-08-14.csv
+Exchange-rate difference,R238662,P0238662,C47697,7,data/settlements/2026-08-14.csv
+Exchange-rate difference,R245851,P0245851,C34758,20,data/settlements/2026-08-14.csv
+Exchange-rate difference,R263033,P0263033,C59582,23,data/settlements/2026-08-14.csv
+Exchange-rate difference,R264484,P0264484,C23663,26,data/settlements/2026-08-14.csv
+Exchange-rate difference,R287935,P0287935,C68924,15,data/settlements/2026-08-14.csv
+Exchange-rate difference,R295593,P0295593,C35023,3,data/settlements/2026-08-14.csv
+"Paid, not in ledger",M00116,P0300153,C35598,21788,data/settlements/2026-08-14.csv
+"Paid, not in ledger",M00146,P0300183,C23064,11099,data/settlements/2026-08-14.csv
+Exchange-rate difference,R004048,P0004048,C64033,2,data/settlements/2026-08-15.csv
+Exchange-rate difference,R018674,P0018674,C65921,10,data/settlements/2026-08-15.csv
+Exchange-rate difference,R032054,P0032054,C54581,16,data/settlements/2026-08-15.csv
+Exchange-rate difference,R033146,P0033146,C17185,26,data/settlements/2026-08-15.csv
+Exchange-rate difference,R071278,P0071278,C19779,16,data/settlements/2026-08-15.csv
+Exchange-rate difference,R074512,P0074512,C69230,18,data/settlements/2026-08-15.csv
+Exchange-rate difference,R078526,P0078526,C45812,12,data/settlements/2026-08-15.csv
+Exchange-rate difference,R091492,P0091492,C64401,22,data/settlements/2026-08-15.csv
+Exchange-rate difference,R097264,P0097264,C47522,20,data/settlements/2026-08-15.csv
+Exchange-rate difference,R126742,P0126742,C79599,1,data/settlements/2026-08-15.csv
+Exchange-rate difference,R134911,P0134911,C33731,19,data/settlements/2026-08-15.csv
+Exchange-rate difference,R143721,P0143721,C31616,22,data/settlements/2026-08-15.csv
+Exchange-rate difference,R164369,P0164369,C71722,11,data/settlements/2026-08-15.csv
+Exchange-rate difference,R207666,P0207666,C79754,30,data/settlements/2026-08-15.csv
+Exchange-rate difference,R217374,P0217374,C26098,18,data/settlements/2026-08-15.csv
+Exchange-rate difference,R273789,P0273789,C46447,12,data/settlements/2026-08-15.csv
+Exchange-rate difference,R288295,P0288295,C28773,22,data/settlements/2026-08-15.csv
+"Paid, not in ledger",M00115,P0300152,C52577,21871,data/settlements/2026-08-15.csv
+"Paid, not in ledger",M00118,P0300155,C59719,10127,data/settlements/2026-08-15.csv
+"Paid, not in ledger",M00122,P0300159,C64030,11101,data/settlements/2026-08-15.csv
+"Paid, not in ledger",M00156,P0300193,C41121,730,data/settlements/2026-08-15.csv
+Exchange-rate difference,R007177,P0007177,C76826,4,data/settlements/2026-08-16.csv
+Exchange-rate difference,R023155,P0023155,C79075,1,data/settlements/2026-08-16.csv
+Exchange-rate difference,R024906,P0024906,C19014,25,data/settlements/2026-08-16.csv
+"Paid twice, recorded once",R028628,P0300021,C41320,29329,data/settlements/2026-08-16.csv
+Exchange-rate difference,R031685,P0031685,C02642,2,data/settlements/2026-08-16.csv
+Exchange-rate difference,R049473,P0049473,C52565,26,data/settlements/2026-08-16.csv
+Exchange-rate difference,R062639,P0062639,C16895,7,data/settlements/2026-08-16.csv
+Exchange-rate difference,R076957,P0076957,C55545,6,data/settlements/2026-08-16.csv
+Exchange-rate difference,R088412,P0088412,C61839,16,data/settlements/2026-08-16.csv
+Exchange-rate difference,R088917,P0088917,C71542,24,data/settlements/2026-08-16.csv
+Exchange-rate difference,R121934,P0121934,C72838,20,data/settlements/2026-08-16.csv
+Exchange-rate difference,R125564,P0125564,C10027,3,data/settlements/2026-08-16.csv
+Exchange-rate difference,R151107,P0151107,C32634,25,data/settlements/2026-08-16.csv
+Exchange-rate difference,R153318,P0153318,C74453,10,data/settlements/2026-08-16.csv
+Exchange-rate difference,R187522,P0187522,C09317,2,data/settlements/2026-08-16.csv
+Exchange-rate difference,R200362,P0200362,C37702,12,data/settlements/2026-08-16.csv
+Exchange-rate difference,R228773,P0228773,C14703,26,data/settlements/2026-08-16.csv
+Exchange-rate difference,R239831,P0239831,C27248,4,data/settlements/2026-08-16.csv
+Exchange-rate difference,R243045,P0243045,C61905,29,data/settlements/2026-08-16.csv
+Exchange-rate difference,R249961,P0249961,C79805,16,data/settlements/2026-08-16.csv
+Exchange-rate difference,R250381,P0250381,C74186,30,data/settlements/2026-08-16.csv
+Exchange-rate difference,R264609,P0264609,C34915,6,data/settlements/2026-08-16.csv
+Exchange-rate difference,R267299,P0267299,C48702,4,data/settlements/2026-08-16.csv
+Exchange-rate difference,R297591,P0297591,C66809,16,data/settlements/2026-08-16.csv
+Exchange-rate difference,R298986,P0298986,C10045,2,data/settlements/2026-08-16.csv
+"Paid, not in ledger",M00081,P0300118,C01534,21277,data/settlements/2026-08-16.csv
+"Paid, not in ledger",M00159,P0300196,C09260,10564,data/settlements/2026-08-16.csv
+"Paid, not in ledger",M00162,P0300199,C44085,551,data/settlements/2026-08-16.csv
+"Paid, not in ledger",M00208,P0300245,C45998,14997,data/settlements/2026-08-16.csv
+"Paid, not in ledger",M00228,P0300265,C62223,21432,data/settlements/2026-08-16.csv
+Exchange-rate difference,R006974,P0006974,C08242,12,data/settlements/2026-08-17.csv
+Exchange-rate difference,R008642,P0008642,C16924,12,data/settlements/2026-08-17.csv
+Exchange-rate difference,R024182,P0024182,C73333,10,data/settlements/2026-08-17.csv
+Exchange-rate difference,R036807,P0036807,C74199,21,data/settlements/2026-08-17.csv
+Exchange-rate difference,R040932,P0040932,C32752,21,data/settlements/2026-08-17.csv
+Exchange-rate difference,R046813,P0046813,C45652,10,data/settlements/2026-08-17.csv
+Exchange-rate difference,R064409,P0064409,C52733,13,data/settlements/2026-08-17.csv
+Exchange-rate difference,R064804,P0064804,C28678,7,data/settlements/2026-08-17.csv
+Exchange-rate difference,R084916,P0084916,C73339,22,data/settlements/2026-08-17.csv
+Exchange-rate difference,R097657,P0097657,C66846,9,data/settlements/2026-08-17.csv
+Exchange-rate difference,R119973,P0119973,C35770,4,data/settlements/2026-08-17.csv
+Exchange-rate difference,R125220,P0125220,C47290,22,data/settlements/2026-08-17.csv
+Exchange-rate difference,R173136,P0173136,C25179,3,data/settlements/2026-08-17.csv
+Exchange-rate difference,R209855,P0209855,C06061,19,data/settlements/2026-08-17.csv
+Exchange-rate difference,R238220,P0238220,C11022,10,data/settlements/2026-08-17.csv
+Exchange-rate difference,R257914,P0257914,C24169,3,data/settlements/2026-08-17.csv
+Exchange-rate difference,R265013,P0265013,C54424,29,data/settlements/2026-08-17.csv
+Exchange-rate difference,R298005,P0298005,C73845,21,data/settlements/2026-08-17.csv
+"Paid, not in ledger",M00199,P0300236,C14273,13181,data/settlements/2026-08-17.csv
+Exchange-rate difference,R020979,P0020979,C24544,3,data/settlements/2026-08-18.csv
+Exchange-rate difference,R028573,P0028573,C17096,13,data/settlements/2026-08-18.csv
+Exchange-rate difference,R038348,P0038348,C27468,21,data/settlements/2026-08-18.csv
+Exchange-rate difference,R040071,P0040071,C54507,24,data/settlements/2026-08-18.csv
+Exchange-rate difference,R081250,P0081250,C73551,9,data/settlements/2026-08-18.csv
+Exchange-rate difference,R097615,P0097615,C17679,2,data/settlements/2026-08-18.csv
+"Paid twice, recorded once",R118726,P0300027,C52094,28556,data/settlements/2026-08-18.csv
+Exchange-rate difference,R124131,P0124131,C43861,18,data/settlements/2026-08-18.csv
+Exchange-rate difference,R125264,P0125264,C13091,11,data/settlements/2026-08-18.csv
+Exchange-rate difference,R168660,P0168660,C33051,1,data/settlements/2026-08-18.csv
+Exchange-rate difference,R191599,P0191599,C79244,2,data/settlements/2026-08-18.csv
+Exchange-rate difference,R196648,P0196648,C14072,7,data/settlements/2026-08-18.csv
+Exchange-rate difference,R221695,P0221695,C72903,22,data/settlements/2026-08-18.csv
+Exchange-rate difference,R256469,P0256469,C00943,7,data/settlements/2026-08-18.csv
+Exchange-rate difference,R258212,P0258212,C18936,21,data/settlements/2026-08-18.csv
+Exchange-rate difference,R259306,P0259306,C25902,21,data/settlements/2026-08-18.csv
+Exchange-rate difference,R291097,P0291097,C00694,4,data/settlements/2026-08-18.csv
+Exchange-rate difference,R295573,P0295573,C31593,26,data/settlements/2026-08-18.csv
+"Paid, not in ledger",M00082,P0300119,C12578,4474,data/settlements/2026-08-18.csv
+"Paid, not in ledger",M00110,P0300147,C76057,24305,data/settlements/2026-08-18.csv
+"Paid, not in ledger",M00181,P0300218,C27871,25923,data/settlements/2026-08-18.csv
+Exchange-rate difference,R014697,P0014697,C79551,5,data/settlements/2026-08-19.csv
+Exchange-rate difference,R016725,P0016725,C45285,22,data/settlements/2026-08-19.csv
+Exchange-rate difference,R044852,P0044852,C13492,13,data/settlements/2026-08-19.csv
+Exchange-rate difference,R049021,P0049021,C38869,26,data/settlements/2026-08-19.csv
+Exchange-rate difference,R050878,P0050878,C65929,3,data/settlements/2026-08-19.csv
+Exchange-rate difference,R050971,P0050971,C56070,5,data/settlements/2026-08-19.csv
+Exchange-rate difference,R061756,P0061756,C60803,8,data/settlements/2026-08-19.csv
+Exchange-rate difference,R071207,P0071207,C17959,6,data/settlements/2026-08-19.csv
+Exchange-rate difference,R096230,P0096230,C37654,14,data/settlements/2026-08-19.csv
+Exchange-rate difference,R134175,P0134175,C36665,21,data/settlements/2026-08-19.csv
+Exchange-rate difference,R139312,P0139312,C01723,21,data/settlements/2026-08-19.csv
+Exchange-rate difference,R145746,P0145746,C35511,10,data/settlements/2026-08-19.csv
+Exchange-rate difference,R155224,P0155224,C28958,7,data/settlements/2026-08-19.csv
+Exchange-rate difference,R159707,P0159707,C09236,7,data/settlements/2026-08-19.csv
+Exchange-rate difference,R165594,P0165594,C23596,10,data/settlements/2026-08-19.csv
+Exchange-rate difference,R167199,P0167199,C50166,18,data/settlements/2026-08-19.csv
+Exchange-rate difference,R190412,P0190412,C67995,23,data/settlements/2026-08-19.csv
+Exchange-rate difference,R209338,P0209338,C54638,19,data/settlements/2026-08-19.csv
+Exchange-rate difference,R220089,P0220089,C37575,18,data/settlements/2026-08-19.csv
+Exchange-rate difference,R237853,P0237853,C17492,5,data/settlements/2026-08-19.csv
+Exchange-rate difference,R242421,P0242421,C10874,1,data/settlements/2026-08-19.csv
+Exchange-rate difference,R263535,P0263535,C28884,6,data/settlements/2026-08-19.csv
+Exchange-rate difference,R265299,P0265299,C28154,21,data/settlements/2026-08-19.csv
+Exchange-rate difference,R294140,P0294140,C73769,7,data/settlements/2026-08-19.csv
+"Paid, not in ledger",M00062,P0300099,C60792,28629,data/settlements/2026-08-19.csv
+"Paid, not in ledger",M00114,P0300151,C59662,4197,data/settlements/2026-08-19.csv
+"Paid, not in ledger",M00212,P0300249,C63384,19773,data/settlements/2026-08-19.csv
+Exchange-rate difference,R007621,P0007621,C06423,30,data/settlements/2026-08-20.csv
+Exchange-rate difference,R018157,P0018157,C36992,18,data/settlements/2026-08-20.csv
+Exchange-rate difference,R021878,P0021878,C22574,12,data/settlements/2026-08-20.csv
+Exchange-rate difference,R046496,P0046496,C30314,6,data/settlements/2026-08-20.csv
+Exchange-rate difference,R048792,P0048792,C40202,2,data/settlements/2026-08-20.csv
+Exchange-rate difference,R073040,P0073040,C04721,15,data/settlements/2026-08-20.csv
+Exchange-rate difference,R098654,P0098654,C09907,25,data/settlements/2026-08-20.csv
+Exchange-rate difference,R109256,P0109256,C34480,17,data/settlements/2026-08-20.csv
+"Paid twice, recorded once",R116722,P0300024,C30341,7287,data/settlements/2026-08-20.csv
+Exchange-rate difference,R130016,P0130016,C54439,16,data/settlements/2026-08-20.csv
+Exchange-rate difference,R171284,P0171284,C54438,20,data/settlements/2026-08-20.csv
+Exchange-rate difference,R179913,P0179913,C55444,12,data/settlements/2026-08-20.csv
+Exchange-rate difference,R198642,P0198642,C49223,6,data/settlements/2026-08-20.csv
+Exchange-rate difference,R204754,P0204754,C12268,22,data/settlements/2026-08-20.csv
+Exchange-rate difference,R220444,P0220444,C44275,16,data/settlements/2026-08-20.csv
+Exchange-rate difference,R250655,P0250655,C53993,30,data/settlements/2026-08-20.csv
+Exchange-rate difference,R259715,P0259715,C07725,6,data/settlements/2026-08-20.csv
+Exchange-rate difference,R274243,P0274243,C00886,26,data/settlements/2026-08-20.csv
+Exchange-rate difference,R279260,P0279260,C02017,14,data/settlements/2026-08-20.csv
+Exchange-rate difference,R299545,P0299545,C47987,10,data/settlements/2026-08-20.csv
+"Paid, not in ledger",M00016,P0300053,C56991,11607,data/settlements/2026-08-20.csv
+"Paid, not in ledger",M00222,P0300259,C66719,26430,data/settlements/2026-08-20.csv
+Exchange-rate difference,R002435,P0002435,C05530,16,data/settlements/2026-08-21.csv
+Exchange-rate difference,R005947,P0005947,C37465,4,data/settlements/2026-08-21.csv
+Exchange-rate difference,R029543,P0029543,C33644,24,data/settlements/2026-08-21.csv
+Exchange-rate difference,R066787,P0066787,C72179,28,data/settlements/2026-08-21.csv
+Exchange-rate difference,R087083,P0087083,C06114,7,data/settlements/2026-08-21.csv
+Exchange-rate difference,R100449,P0100449,C72979,12,data/settlements/2026-08-21.csv
+Exchange-rate difference,R103134,P0103134,C60145,9,data/settlements/2026-08-21.csv
+Exchange-rate difference,R145465,P0145465,C29944,21,data/settlements/2026-08-21.csv
+Exchange-rate difference,R168590,P0168590,C39057,10,data/settlements/2026-08-21.csv
+Exchange-rate difference,R175332,P0175332,C15227,22,data/settlements/2026-08-21.csv
+Exchange-rate difference,R197996,P0197996,C37141,11,data/settlements/2026-08-21.csv
+Exchange-rate difference,R211852,P0211852,C42767,18,data/settlements/2026-08-21.csv
+Exchange-rate difference,R234474,P0234474,C09629,22,data/settlements/2026-08-21.csv
+Exchange-rate difference,R262725,P0262725,C19587,2,data/settlements/2026-08-21.csv
+Exchange-rate difference,R265876,P0265876,C76737,28,data/settlements/2026-08-21.csv
+Exchange-rate difference,R283643,P0283643,C29090,8,data/settlements/2026-08-21.csv
+Exchange-rate difference,R005735,P0005735,C58024,8,data/settlements/2026-08-22.csv
+Exchange-rate difference,R013576,P0013576,C70893,22,data/settlements/2026-08-22.csv
+Exchange-rate difference,R047848,P0047848,C35704,20,data/settlements/2026-08-22.csv
+Exchange-rate difference,R051472,P0051472,C11449,7,data/settlements/2026-08-22.csv
+Exchange-rate difference,R054627,P0054627,C68844,22,data/settlements/2026-08-22.csv
+Exchange-rate difference,R056172,P0056172,C12196,4,data/settlements/2026-08-22.csv
+Exchange-rate difference,R076362,P0076362,C70155,26,data/settlements/2026-08-22.csv
+Exchange-rate difference,R077416,P0077416,C23587,27,data/settlements/2026-08-22.csv
+Exchange-rate difference,R102329,P0102329,C18079,4,data/settlements/2026-08-22.csv
+Exchange-rate difference,R127709,P0127709,C57849,19,data/settlements/2026-08-22.csv
+Exchange-rate difference,R127785,P0127785,C02953,6,data/settlements/2026-08-22.csv
+Exchange-rate difference,R165855,P0165855,C22212,13,data/settlements/2026-08-22.csv
+Exchange-rate difference,R168449,P0168449,C09755,18,data/settlements/2026-08-22.csv
+Exchange-rate difference,R196025,P0196025,C57437,20,data/settlements/2026-08-22.csv
+Exchange-rate difference,R198767,P0198767,C66173,26,data/settlements/2026-08-22.csv
+"Paid twice, recorded once",R223726,P0300004,C79019,7681,data/settlements/2026-08-22.csv
+Exchange-rate difference,R232834,P0232834,C34629,18,data/settlements/2026-08-22.csv
+Exchange-rate difference,R233647,P0233647,C76820,10,data/settlements/2026-08-22.csv
+Exchange-rate difference,R234548,P0234548,C45917,17,data/settlements/2026-08-22.csv
+Exchange-rate difference,R235129,P0235129,C06849,22,data/settlements/2026-08-22.csv
+Exchange-rate difference,R237123,P0237123,C08317,17,data/settlements/2026-08-22.csv
+Exchange-rate difference,R239193,P0239193,C74769,15,data/settlements/2026-08-22.csv
+Exchange-rate difference,R250913,P0250913,C22295,28,data/settlements/2026-08-22.csv
+Exchange-rate difference,R253861,P0253861,C23757,10,data/settlements/2026-08-22.csv
+Exchange-rate difference,R265726,P0265726,C05630,11,data/settlements/2026-08-22.csv
+Exchange-rate difference,R280896,P0280896,C20426,5,data/settlements/2026-08-22.csv
+Exchange-rate difference,R294155,P0294155,C53618,29,data/settlements/2026-08-22.csv
+"Paid, not in ledger",M00174,P0300211,C27552,6579,data/settlements/2026-08-22.csv
+"Paid, not in ledger",M00175,P0300212,C59770,23751,data/settlements/2026-08-22.csv
+Exchange-rate difference,R001849,P0001849,C03809,16,data/settlements/2026-08-23.csv
+Exchange-rate difference,R006900,P0006900,C70730,1,data/settlements/2026-08-23.csv
+Exchange-rate difference,R017873,P0017873,C21866,7,data/settlements/2026-08-23.csv
+Exchange-rate difference,R041349,P0041349,C17755,9,data/settlements/2026-08-23.csv
+Exchange-rate difference,R054244,P0054244,C59237,8,data/settlements/2026-08-23.csv
+Exchange-rate difference,R058574,P0058574,C48681,19,data/settlements/2026-08-23.csv
+Exchange-rate difference,R058757,P0058757,C69947,13,data/settlements/2026-08-23.csv
+Exchange-rate difference,R061856,P0061856,C75650,18,data/settlements/2026-08-23.csv
+Exchange-rate difference,R074139,P0074139,C79577,13,data/settlements/2026-08-23.csv
+Exchange-rate difference,R082981,P0082981,C63192,9,data/settlements/2026-08-23.csv
+Exchange-rate difference,R083722,P0083722,C32129,6,data/settlements/2026-08-23.csv
+Exchange-rate difference,R088076,P0088076,C63880,10,data/settlements/2026-08-23.csv
+Exchange-rate difference,R089379,P0089379,C57273,14,data/settlements/2026-08-23.csv
+Exchange-rate difference,R105375,P0105375,C79913,11,data/settlements/2026-08-23.csv
+Exchange-rate difference,R122233,P0122233,C77794,15,data/settlements/2026-08-23.csv
+Exchange-rate difference,R134380,P0134380,C69870,16,data/settlements/2026-08-23.csv
+Exchange-rate difference,R142800,P0142800,C30987,8,data/settlements/2026-08-23.csv
+Exchange-rate difference,R147857,P0147857,C70716,7,data/settlements/2026-08-23.csv
+Exchange-rate difference,R166986,P0166986,C29233,10,data/settlements/2026-08-23.csv
+Exchange-rate difference,R185421,P0185421,C23163,3,data/settlements/2026-08-23.csv
+Exchange-rate difference,R191848,P0191848,C25288,4,data/settlements/2026-08-23.csv
+Exchange-rate difference,R193606,P0193606,C20339,25,data/settlements/2026-08-23.csv
+Exchange-rate difference,R198913,P0198913,C09796,27,data/settlements/2026-08-23.csv
+Exchange-rate difference,R205670,P0205670,C54569,9,data/settlements/2026-08-23.csv
+Exchange-rate difference,R207784,P0207784,C01645,1,data/settlements/2026-08-23.csv
+Exchange-rate difference,R208456,P0208456,C12062,14,data/settlements/2026-08-23.csv
+Exchange-rate difference,R217229,P0217229,C29541,5,data/settlements/2026-08-23.csv
+Exchange-rate difference,R247436,P0247436,C49434,22,data/settlements/2026-08-23.csv
+Exchange-rate difference,R250214,P0250214,C62844,4,data/settlements/2026-08-23.csv
+Exchange-rate difference,R255949,P0255949,C27645,15,data/settlements/2026-08-23.csv
+Exchange-rate difference,R264027,P0264027,C63192,19,data/settlements/2026-08-23.csv
+Exchange-rate difference,R283426,P0283426,C19097,24,data/settlements/2026-08-23.csv
+Exchange-rate difference,R288148,P0288148,C59517,19,data/settlements/2026-08-23.csv
+"Paid, not in ledger",M00117,P0300154,C11843,4949,data/settlements/2026-08-23.csv
+Exchange-rate difference,R029408,P0029408,C37585,6,data/settlements/2026-08-24.csv
+Exchange-rate difference,R048210,P0048210,C36857,25,data/settlements/2026-08-24.csv
+Exchange-rate difference,R066517,P0066517,C25570,27,data/settlements/2026-08-24.csv
+Exchange-rate difference,R088088,P0088088,C43599,6,data/settlements/2026-08-24.csv
+Exchange-rate difference,R089928,P0089928,C10273,19,data/settlements/2026-08-24.csv
+Exchange-rate difference,R108391,P0108391,C54647,25,data/settlements/2026-08-24.csv
+Exchange-rate difference,R128090,P0128090,C78406,3,data/settlements/2026-08-24.csv
+Exchange-rate difference,R147632,P0147632,C63185,6,data/settlements/2026-08-24.csv
+Exchange-rate difference,R151773,P0151773,C03729,26,data/settlements/2026-08-24.csv
+Exchange-rate difference,R152406,P0152406,C49863,2,data/settlements/2026-08-24.csv
+"Paid twice, recorded once",R154785,P0300016,C62412,13499,data/settlements/2026-08-24.csv
+Exchange-rate difference,R158331,P0158331,C43830,30,data/settlements/2026-08-24.csv
+Exchange-rate difference,R159455,P0159455,C64259,1,data/settlements/2026-08-24.csv
+Exchange-rate difference,R162972,P0162972,C34590,6,data/settlements/2026-08-24.csv
+Exchange-rate difference,R172366,P0172366,C78477,25,data/settlements/2026-08-24.csv
+Exchange-rate difference,R184276,P0184276,C20405,5,data/settlements/2026-08-24.csv
+Exchange-rate difference,R195566,P0195566,C37947,10,data/settlements/2026-08-24.csv
+Exchange-rate difference,R208913,P0208913,C08838,23,data/settlements/2026-08-24.csv
+Exchange-rate difference,R224805,P0224805,C03073,14,data/settlements/2026-08-24.csv
+Exchange-rate difference,R226482,P0226482,C03906,10,data/settlements/2026-08-24.csv
+Exchange-rate difference,R247134,P0247134,C68848,18,data/settlements/2026-08-24.csv
+Exchange-rate difference,R247278,P0247278,C73216,21,data/settlements/2026-08-24.csv
+Exchange-rate difference,R268351,P0268351,C07950,6,data/settlements/2026-08-24.csv
+Exchange-rate difference,R295784,P0295784,C73023,10,data/settlements/2026-08-24.csv
+Exchange-rate difference,R297580,P0297580,C69037,7,data/settlements/2026-08-24.csv
+Exchange-rate difference,R298844,P0298844,C58768,9,data/settlements/2026-08-24.csv
+"Paid, not in ledger",M00217,P0300254,C09079,28632,data/settlements/2026-08-24.csv
+Exchange-rate difference,R025214,P0025214,C30195,19,data/settlements/2026-08-25.csv
+Exchange-rate difference,R043365,P0043365,C72837,6,data/settlements/2026-08-25.csv
+Exchange-rate difference,R057397,P0057397,C15701,20,data/settlements/2026-08-25.csv
+Exchange-rate difference,R086994,P0086994,C67371,8,data/settlements/2026-08-25.csv
+Exchange-rate difference,R098683,P0098683,C29182,14,data/settlements/2026-08-25.csv
+Exchange-rate difference,R104850,P0104850,C76401,14,data/settlements/2026-08-25.csv
+Exchange-rate difference,R115339,P0115339,C08449,10,data/settlements/2026-08-25.csv
+Exchange-rate difference,R123529,P0123529,C12729,25,data/settlements/2026-08-25.csv
+Exchange-rate difference,R132991,P0132991,C27885,7,data/settlements/2026-08-25.csv
+Exchange-rate difference,R158163,P0158163,C67780,23,data/settlements/2026-08-25.csv
+Exchange-rate difference,R174672,P0174672,C14752,26,data/settlements/2026-08-25.csv
+Exchange-rate difference,R184024,P0184024,C78151,27,data/settlements/2026-08-25.csv
+Exchange-rate difference,R189442,P0189442,C36506,13,data/settlements/2026-08-25.csv
+Exchange-rate difference,R192839,P0192839,C60303,26,data/settlements/2026-08-25.csv
+Exchange-rate difference,R213888,P0213888,C57524,9,data/settlements/2026-08-25.csv
+Exchange-rate difference,R217192,P0217192,C76889,16,data/settlements/2026-08-25.csv
+Exchange-rate difference,R242070,P0242070,C08447,12,data/settlements/2026-08-25.csv
+Exchange-rate difference,R246504,P0246504,C44847,19,data/settlements/2026-08-25.csv
+Exchange-rate difference,R249335,P0249335,C25639,21,data/settlements/2026-08-25.csv
+Exchange-rate difference,R261922,P0261922,C11227,12,data/settlements/2026-08-25.csv
+Exchange-rate difference,R287191,P0287191,C67683,15,data/settlements/2026-08-25.csv
+Exchange-rate difference,R287541,P0287541,C38664,2,data/settlements/2026-08-25.csv
+"Paid, not in ledger",M00027,P0300064,C12657,12273,data/settlements/2026-08-25.csv
+"Paid, not in ledger",M00054,P0300091,C70572,4784,data/settlements/2026-08-25.csv
+"Paid, not in ledger",M00189,P0300226,C53505,6563,data/settlements/2026-08-25.csv
+"Paid, not in ledger",M00205,P0300242,C40571,22217,data/settlements/2026-08-25.csv
+Exchange-rate difference,R031648,P0031648,C56931,28,data/settlements/2026-08-26.csv
+Exchange-rate difference,R054308,P0054308,C64030,8,data/settlements/2026-08-26.csv
+Exchange-rate difference,R062147,P0062147,C03510,24,data/settlements/2026-08-26.csv
+Exchange-rate difference,R082700,P0082700,C35744,23,data/settlements/2026-08-26.csv
+Exchange-rate difference,R086232,P0086232,C65281,26,data/settlements/2026-08-26.csv
+Exchange-rate difference,R092949,P0092949,C07560,8,data/settlements/2026-08-26.csv
+Exchange-rate difference,R140417,P0140417,C66595,19,data/settlements/2026-08-26.csv
+Exchange-rate difference,R147416,P0147416,C06976,14,data/settlements/2026-08-26.csv
+Exchange-rate difference,R149285,P0149285,C45194,22,data/settlements/2026-08-26.csv
+Exchange-rate difference,R151660,P0151660,C18618,7,data/settlements/2026-08-26.csv
+Exchange-rate difference,R151893,P0151893,C30124,3,data/settlements/2026-08-26.csv
+Exchange-rate difference,R160436,P0160436,C35456,19,data/settlements/2026-08-26.csv
+Exchange-rate difference,R163210,P0163210,C49473,4,data/settlements/2026-08-26.csv
+Exchange-rate difference,R179567,P0179567,C66946,5,data/settlements/2026-08-26.csv
+Exchange-rate difference,R180455,P0180455,C39313,4,data/settlements/2026-08-26.csv
+Exchange-rate difference,R198409,P0198409,C50032,18,data/settlements/2026-08-26.csv
+Exchange-rate difference,R229428,P0229428,C20826,20,data/settlements/2026-08-26.csv
+Exchange-rate difference,R253830,P0253830,C08501,26,data/settlements/2026-08-26.csv
+Exchange-rate difference,R285551,P0285551,C60905,29,data/settlements/2026-08-26.csv
+Exchange-rate difference,R034850,P0034850,C17410,21,data/settlements/2026-08-27.csv
+Exchange-rate difference,R047757,P0047757,C29778,16,data/settlements/2026-08-27.csv
+Exchange-rate difference,R050823,P0050823,C24355,3,data/settlements/2026-08-27.csv
+Exchange-rate difference,R064286,P0064286,C37913,9,data/settlements/2026-08-27.csv
+Exchange-rate difference,R070979,P0070979,C69373,23,data/settlements/2026-08-27.csv
+Exchange-rate difference,R093688,P0093688,C13140,11,data/settlements/2026-08-27.csv
+Exchange-rate difference,R130964,P0130964,C49320,7,data/settlements/2026-08-27.csv
+Exchange-rate difference,R144438,P0144438,C43500,9,data/settlements/2026-08-27.csv
+Exchange-rate difference,R146774,P0146774,C66546,14,data/settlements/2026-08-27.csv
+Exchange-rate difference,R159278,P0159278,C22722,22,data/settlements/2026-08-27.csv
+Exchange-rate difference,R172568,P0172568,C29243,23,data/settlements/2026-08-27.csv
+Exchange-rate difference,R181880,P0181880,C43178,22,data/settlements/2026-08-27.csv
+Exchange-rate difference,R193094,P0193094,C78606,7,data/settlements/2026-08-27.csv
+Exchange-rate difference,R196592,P0196592,C08905,28,data/settlements/2026-08-27.csv
+Exchange-rate difference,R208651,P0208651,C62949,16,data/settlements/2026-08-27.csv
+Exchange-rate difference,R219848,P0219848,C78516,5,data/settlements/2026-08-27.csv
+Exchange-rate difference,R240590,P0240590,C45656,29,data/settlements/2026-08-27.csv
+Exchange-rate difference,R242703,P0242703,C27834,26,data/settlements/2026-08-27.csv
+Exchange-rate difference,R270532,P0270532,C16436,11,data/settlements/2026-08-27.csv
+Exchange-rate difference,R279574,P0279574,C02563,2,data/settlements/2026-08-27.csv
+Exchange-rate difference,R283793,P0283793,C13363,7,data/settlements/2026-08-27.csv
+Exchange-rate difference,R288204,P0288204,C05242,10,data/settlements/2026-08-27.csv
+Exchange-rate difference,R289902,P0289902,C78631,27,data/settlements/2026-08-27.csv
+Exchange-rate difference,R292251,P0292251,C64261,24,data/settlements/2026-08-27.csv
+Exchange-rate difference,R297924,P0297924,C60748,16,data/settlements/2026-08-27.csv
+Exchange-rate difference,R032134,P0032134,C01391,17,data/settlements/2026-08-28.csv
+Exchange-rate difference,R033233,P0033233,C37447,30,data/settlements/2026-08-28.csv
+Exchange-rate difference,R047219,P0047219,C37924,14,data/settlements/2026-08-28.csv
+Exchange-rate difference,R047824,P0047824,C08380,24,data/settlements/2026-08-28.csv
+Exchange-rate difference,R059229,P0059229,C61082,10,data/settlements/2026-08-28.csv
+Exchange-rate difference,R059775,P0059775,C66692,10,data/settlements/2026-08-28.csv
+Exchange-rate difference,R060601,P0060601,C67664,22,data/settlements/2026-08-28.csv
+Exchange-rate difference,R065675,P0065675,C28565,12,data/settlements/2026-08-28.csv
+Exchange-rate difference,R075831,P0075831,C45139,27,data/settlements/2026-08-28.csv
+Exchange-rate difference,R077505,P0077505,C14756,18,data/settlements/2026-08-28.csv
+Exchange-rate difference,R092629,P0092629,C66373,16,data/settlements/2026-08-28.csv
+Exchange-rate difference,R141136,P0141136,C48760,17,data/settlements/2026-08-28.csv
+Exchange-rate difference,R151803,P0151803,C42134,4,data/settlements/2026-08-28.csv
+Exchange-rate difference,R170486,P0170486,C19114,27,data/settlements/2026-08-28.csv
+Exchange-rate difference,R205084,P0205084,C29066,27,data/settlements/2026-08-28.csv
+Exchange-rate difference,R214191,P0214191,C50221,1,data/settlements/2026-08-28.csv
+Exchange-rate difference,R272681,P0272681,C42149,25,data/settlements/2026-08-28.csv
+Exchange-rate difference,R273048,P0273048,C11178,5,data/settlements/2026-08-28.csv
+Exchange-rate difference,R297360,P0297360,C33861,6,data/settlements/2026-08-28.csv
+"Paid, not in ledger",M00070,P0300107,C56846,14267,data/settlements/2026-08-28.csv
+Exchange-rate difference,R001800,P0001800,C63185,5,data/settlements/2026-08-29.csv
+Exchange-rate difference,R032053,P0032053,C29832,3,data/settlements/2026-08-29.csv
+Exchange-rate difference,R033389,P0033389,C11952,7,data/settlements/2026-08-29.csv
+Exchange-rate difference,R037561,P0037561,C28405,21,data/settlements/2026-08-29.csv
+Exchange-rate difference,R042030,P0042030,C23202,7,data/settlements/2026-08-29.csv
+Exchange-rate difference,R045137,P0045137,C24493,27,data/settlements/2026-08-29.csv
+Exchange-rate difference,R051206,P0051206,C45646,23,data/settlements/2026-08-29.csv
+Exchange-rate difference,R074135,P0074135,C63860,3,data/settlements/2026-08-29.csv
+Exchange-rate difference,R077577,P0077577,C16610,22,data/settlements/2026-08-29.csv
+Exchange-rate difference,R082418,P0082418,C45047,10,data/settlements/2026-08-29.csv
+Exchange-rate difference,R088345,P0088345,C58530,29,data/settlements/2026-08-29.csv
+Exchange-rate difference,R100015,P0100015,C45123,26,data/settlements/2026-08-29.csv
+Exchange-rate difference,R139567,P0139567,C27719,25,data/settlements/2026-08-29.csv
+Exchange-rate difference,R155499,P0155499,C61528,12,data/settlements/2026-08-29.csv
+Exchange-rate difference,R161916,P0161916,C16343,17,data/settlements/2026-08-29.csv
+Exchange-rate difference,R169508,P0169508,C41700,7,data/settlements/2026-08-29.csv
+Exchange-rate difference,R174773,P0174773,C17548,11,data/settlements/2026-08-29.csv
+Exchange-rate difference,R179524,P0179524,C33692,23,data/settlements/2026-08-29.csv
+Exchange-rate difference,R226054,P0226054,C61989,28,data/settlements/2026-08-29.csv
+Exchange-rate difference,R239522,P0239522,C73911,18,data/settlements/2026-08-29.csv
+Exchange-rate difference,R242921,P0242921,C26395,13,data/settlements/2026-08-29.csv
+Exchange-rate difference,R247469,P0247469,C01879,15,data/settlements/2026-08-29.csv
+Exchange-rate difference,R264080,P0264080,C15633,29,data/settlements/2026-08-29.csv
+Exchange-rate difference,R269705,P0269705,C54696,24,data/settlements/2026-08-29.csv
+Exchange-rate difference,R276719,P0276719,C00984,11,data/settlements/2026-08-29.csv
+"Paid, not in ledger",M00014,P0300051,C53668,8050,data/settlements/2026-08-29.csv
+"Paid, not in ledger",M00104,P0300141,C71102,7272,data/settlements/2026-08-29.csv
+Exchange-rate difference,R021240,P0021240,C18087,17,data/settlements/2026-08-30.csv
+Exchange-rate difference,R030247,P0030247,C77252,17,data/settlements/2026-08-30.csv
+Exchange-rate difference,R034085,P0034085,C74762,17,data/settlements/2026-08-30.csv
+Exchange-rate difference,R038214,P0038214,C30931,2,data/settlements/2026-08-30.csv
+Exchange-rate difference,R045114,P0045114,C27057,27,data/settlements/2026-08-30.csv
+Exchange-rate difference,R052189,P0052189,C09181,20,data/settlements/2026-08-30.csv
+Exchange-rate difference,R071071,P0071071,C26971,10,data/settlements/2026-08-30.csv
+Exchange-rate difference,R082880,P0082880,C49175,11,data/settlements/2026-08-30.csv
+Exchange-rate difference,R090907,P0090907,C53354,12,data/settlements/2026-08-30.csv
+Exchange-rate difference,R101813,P0101813,C05101,15,data/settlements/2026-08-30.csv
+Exchange-rate difference,R109075,P0109075,C59366,17,data/settlements/2026-08-30.csv
+Exchange-rate difference,R111251,P0111251,C71902,25,data/settlements/2026-08-30.csv
+Exchange-rate difference,R135585,P0135585,C12129,1,data/settlements/2026-08-30.csv
+Exchange-rate difference,R140322,P0140322,C14649,3,data/settlements/2026-08-30.csv
+Exchange-rate difference,R148284,P0148284,C75594,26,data/settlements/2026-08-30.csv
+Exchange-rate difference,R148713,P0148713,C52956,24,data/settlements/2026-08-30.csv
+Exchange-rate difference,R153556,P0153556,C70837,4,data/settlements/2026-08-30.csv
+Exchange-rate difference,R161381,P0161381,C04778,24,data/settlements/2026-08-30.csv
+Exchange-rate difference,R214640,P0214640,C45024,3,data/settlements/2026-08-30.csv
+Exchange-rate difference,R217324,P0217324,C69460,8,data/settlements/2026-08-30.csv
+Exchange-rate difference,R230494,P0230494,C11509,15,data/settlements/2026-08-30.csv
+Exchange-rate difference,R238241,P0238241,C69311,22,data/settlements/2026-08-30.csv
+Exchange-rate difference,R239936,P0239936,C50902,25,data/settlements/2026-08-30.csv
+Exchange-rate difference,R242950,P0242950,C13917,14,data/settlements/2026-08-30.csv
+Exchange-rate difference,R250166,P0250166,C05341,17,data/settlements/2026-08-30.csv
+Exchange-rate difference,R264497,P0264497,C54898,4,data/settlements/2026-08-30.csv
+Exchange-rate difference,R283605,P0283605,C13170,10,data/settlements/2026-08-30.csv
+Exchange-rate difference,R293709,P0293709,C69083,9,data/settlements/2026-08-30.csv
+"Paid, not in ledger",M00086,P0300123,C11542,20688,data/settlements/2026-08-30.csv
+Exchange-rate difference,R020568,P0020568,C39816,2,data/settlements/2026-08-31.csv
+Exchange-rate difference,R021389,P0021389,C76340,7,data/settlements/2026-08-31.csv
+Exchange-rate difference,R037805,P0037805,C66251,13,data/settlements/2026-08-31.csv
+Exchange-rate difference,R040919,P0040919,C46849,29,data/settlements/2026-08-31.csv
+Exchange-rate difference,R041334,P0041334,C61347,18,data/settlements/2026-08-31.csv
+Exchange-rate difference,R085098,P0085098,C54353,5,data/settlements/2026-08-31.csv
+Exchange-rate difference,R121531,P0121531,C50252,12,data/settlements/2026-08-31.csv
+Exchange-rate difference,R147842,P0147842,C25640,29,data/settlements/2026-08-31.csv
+Exchange-rate difference,R152483,P0152483,C45127,23,data/settlements/2026-08-31.csv
+Exchange-rate difference,R153547,P0153547,C24852,14,data/settlements/2026-08-31.csv
+Exchange-rate difference,R160268,P0160268,C47763,16,data/settlements/2026-08-31.csv
+Exchange-rate difference,R166045,P0166045,C60083,20,data/settlements/2026-08-31.csv
+Exchange-rate difference,R177515,P0177515,C13734,25,data/settlements/2026-08-31.csv
+Exchange-rate difference,R234341,P0234341,C75241,16,data/settlements/2026-08-31.csv
+Exchange-rate difference,R236995,P0236995,C27752,8,data/settlements/2026-08-31.csv
+Exchange-rate difference,R266937,P0266937,C66478,27,data/settlements/2026-08-31.csv
+Exchange-rate difference,R285466,P0285466,C09213,6,data/settlements/2026-08-31.csv
+Exchange-rate difference,R287870,P0287870,C26469,11,data/settlements/2026-08-31.csv
+"Paid, not in ledger",M00050,P0300087,C04840,21187,data/settlements/2026-08-31.csv
+"Paid, not in ledger",M00085,P0300122,C59940,25076,data/settlements/2026-08-31.csv
+"Paid, not in ledger",M00095,P0300132,C71937,12590,data/settlements/2026-08-31.csv
+"Paid, not in ledger",M00148,P0300185,C30171,24906,data/settlements/2026-08-31.csv
+"Paid, not in ledger",M00184,P0300221,C77285,8334,data/settlements/2026-08-31.csv
+Exchange-rate difference,R026162,P0026162,C29767,2,data/settlements/2026-09-01.csv
+Exchange-rate difference,R035751,P0035751,C01272,3,data/settlements/2026-09-01.csv
+Exchange-rate difference,R078104,P0078104,C46049,4,data/settlements/2026-09-01.csv
+Exchange-rate difference,R086591,P0086591,C30201,23,data/settlements/2026-09-01.csv
+Exchange-rate difference,R091421,P0091421,C35247,14,data/settlements/2026-09-01.csv
+Exchange-rate difference,R093425,P0093425,C45189,11,data/settlements/2026-09-01.csv
+Exchange-rate difference,R099278,P0099278,C07839,25,data/settlements/2026-09-01.csv
+Exchange-rate difference,R101704,P0101704,C09247,1,data/settlements/2026-09-01.csv
+Exchange-rate difference,R109748,P0109748,C03890,28,data/settlements/2026-09-01.csv
+Exchange-rate difference,R111341,P0111341,C14727,18,data/settlements/2026-09-01.csv
+Exchange-rate difference,R114641,P0114641,C03961,20,data/settlements/2026-09-01.csv
+Exchange-rate difference,R119786,P0119786,C09833,28,data/settlements/2026-09-01.csv
+Exchange-rate difference,R153902,P0153902,C01514,25,data/settlements/2026-09-01.csv
+Exchange-rate difference,R168145,P0168145,C68817,7,data/settlements/2026-09-01.csv
+Exchange-rate difference,R196499,P0196499,C66874,18,data/settlements/2026-09-01.csv
+Exchange-rate difference,R255625,P0255625,C17317,1,data/settlements/2026-09-01.csv
+Exchange-rate difference,R270908,P0270908,C27702,8,data/settlements/2026-09-01.csv
+Exchange-rate difference,R281791,P0281791,C01211,5,data/settlements/2026-09-01.csv
+"Paid, not in ledger",M00065,P0300102,C76619,29774,data/settlements/2026-09-01.csv
+Exchange-rate difference,R006869,P0006869,C21412,11,data/settlements/2026-09-02.csv
+Exchange-rate difference,R009414,P0009414,C31020,5,data/settlements/2026-09-02.csv
+Exchange-rate difference,R042566,P0042566,C51723,2,data/settlements/2026-09-02.csv
+Exchange-rate difference,R046960,P0046960,C44868,2,data/settlements/2026-09-02.csv
+Exchange-rate difference,R051194,P0051194,C61331,21,data/settlements/2026-09-02.csv
+"Paid twice, recorded once",R053081,P0300025,C33580,3510,data/settlements/2026-09-02.csv
+Exchange-rate difference,R074487,P0074487,C03649,23,data/settlements/2026-09-02.csv
+Exchange-rate difference,R085590,P0085590,C55452,27,data/settlements/2026-09-02.csv
+Exchange-rate difference,R086746,P0086746,C61206,9,data/settlements/2026-09-02.csv
+Exchange-rate difference,R091384,P0091384,C56501,19,data/settlements/2026-09-02.csv
+Exchange-rate difference,R101737,P0101737,C02913,15,data/settlements/2026-09-02.csv
+Exchange-rate difference,R145421,P0145421,C17198,23,data/settlements/2026-09-02.csv
+Exchange-rate difference,R149953,P0149953,C21130,28,data/settlements/2026-09-02.csv
+Exchange-rate difference,R159980,P0159980,C20852,15,data/settlements/2026-09-02.csv
+Exchange-rate difference,R160186,P0160186,C01840,1,data/settlements/2026-09-02.csv
+Exchange-rate difference,R165406,P0165406,C14991,18,data/settlements/2026-09-02.csv
+Exchange-rate difference,R182626,P0182626,C71007,13,data/settlements/2026-09-02.csv
+Exchange-rate difference,R201995,P0201995,C24689,26,data/settlements/2026-09-02.csv
+Exchange-rate difference,R203835,P0203835,C78872,2,data/settlements/2026-09-02.csv
+Exchange-rate difference,R204930,P0204930,C59065,30,data/settlements/2026-09-02.csv
+Exchange-rate difference,R241055,P0241055,C60396,14,data/settlements/2026-09-02.csv
+Exchange-rate difference,R259003,P0259003,C61662,16,data/settlements/2026-09-02.csv
+Exchange-rate difference,R260972,P0260972,C43032,9,data/settlements/2026-09-02.csv
+Exchange-rate difference,R290469,P0290469,C79706,19,data/settlements/2026-09-02.csv
+"Paid, not in ledger",M00034,P0300071,C05444,15764,data/settlements/2026-09-02.csv
+"Paid, not in ledger",M00059,P0300096,C39796,22538,data/settlements/2026-09-02.csv
+"Paid, not in ledger",M00103,P0300140,C36525,6744,data/settlements/2026-09-02.csv
+"Paid, not in ledger",M00190,P0300227,C66064,3539,data/settlements/2026-09-02.csv
+Exchange-rate difference,R008850,P0008850,C12220,7,data/settlements/2026-09-03.csv
+Exchange-rate difference,R009784,P0009784,C35937,3,data/settlements/2026-09-03.csv
+Exchange-rate difference,R012302,P0012302,C38372,24,data/settlements/2026-09-03.csv
+Exchange-rate difference,R020954,P0020954,C79493,10,data/settlements/2026-09-03.csv
+Exchange-rate difference,R024796,P0024796,C18769,27,data/settlements/2026-09-03.csv
+Exchange-rate difference,R028618,P0028618,C74093,19,data/settlements/2026-09-03.csv
+Exchange-rate difference,R048902,P0048902,C65980,5,data/settlements/2026-09-03.csv
+Exchange-rate difference,R057471,P0057471,C27705,28,data/settlements/2026-09-03.csv
+Exchange-rate difference,R081692,P0081692,C66221,22,data/settlements/2026-09-03.csv
+Exchange-rate difference,R086318,P0086318,C10369,24,data/settlements/2026-09-03.csv
+Exchange-rate difference,R110435,P0110435,C39482,7,data/settlements/2026-09-03.csv
+Exchange-rate difference,R121395,P0121395,C28348,5,data/settlements/2026-09-03.csv
+Exchange-rate difference,R126048,P0126048,C35292,14,data/settlements/2026-09-03.csv
+Exchange-rate difference,R150637,P0150637,C58195,6,data/settlements/2026-09-03.csv
+Exchange-rate difference,R154398,P0154398,C10662,9,data/settlements/2026-09-03.csv
+Exchange-rate difference,R174180,P0174180,C16020,16,data/settlements/2026-09-03.csv
+Exchange-rate difference,R180818,P0180818,C03596,10,data/settlements/2026-09-03.csv
+Exchange-rate difference,R184769,P0184769,C28418,11,data/settlements/2026-09-03.csv
+Exchange-rate difference,R190926,P0190926,C70937,30,data/settlements/2026-09-03.csv
+Exchange-rate difference,R205482,P0205482,C31473,30,data/settlements/2026-09-03.csv
+Exchange-rate difference,R207513,P0207513,C14255,26,data/settlements/2026-09-03.csv
+Exchange-rate difference,R266951,P0266951,C73007,29,data/settlements/2026-09-03.csv
+Exchange-rate difference,R269764,P0269764,C72746,27,data/settlements/2026-09-03.csv
+Exchange-rate difference,R275584,P0275584,C58954,13,data/settlements/2026-09-03.csv
+"Paid, not in ledger",M00111,P0300148,C66696,791,data/settlements/2026-09-03.csv
+"Paid, not in ledger",M00112,P0300149,C45057,13190,data/settlements/2026-09-03.csv
+"Paid, not in ledger",M00152,P0300189,C10493,6033,data/settlements/2026-09-03.csv
+"Paid, not in ledger",M00155,P0300192,C62955,3669,data/settlements/2026-09-03.csv
+"Paid, not in ledger",M00164,P0300201,C06282,16704,data/settlements/2026-09-03.csv
+Exchange-rate difference,R069397,P0069397,C56594,20,data/settlements/2026-09-04.csv
+Exchange-rate difference,R078478,P0078478,C27041,12,data/settlements/2026-09-04.csv
+Exchange-rate difference,R103400,P0103400,C79100,19,data/settlements/2026-09-04.csv
+Exchange-rate difference,R109645,P0109645,C68427,12,data/settlements/2026-09-04.csv
+Exchange-rate difference,R114006,P0114006,C16540,19,data/settlements/2026-09-04.csv
+Exchange-rate difference,R139588,P0139588,C15575,7,data/settlements/2026-09-04.csv
+Exchange-rate difference,R140452,P0140452,C72608,18,data/settlements/2026-09-04.csv
+Exchange-rate difference,R145607,P0145607,C01932,14,data/settlements/2026-09-04.csv
+Exchange-rate difference,R146437,P0146437,C13048,21,data/settlements/2026-09-04.csv
+Exchange-rate difference,R150740,P0150740,C30453,28,data/settlements/2026-09-04.csv
+Exchange-rate difference,R232352,P0232352,C54170,10,data/settlements/2026-09-04.csv
+Exchange-rate difference,R251311,P0251311,C76788,1,data/settlements/2026-09-04.csv
+Exchange-rate difference,R267235,P0267235,C79209,5,data/settlements/2026-09-04.csv
+Exchange-rate difference,R276668,P0276668,C03430,27,data/settlements/2026-09-04.csv
+Exchange-rate difference,R295525,P0295525,C16020,3,data/settlements/2026-09-04.csv
+"Paid, not in ledger",M00227,P0300264,C28027,15376,data/settlements/2026-09-04.csv
+Exchange-rate difference,R010827,P0010827,C79772,16,data/settlements/2026-09-05.csv
+Exchange-rate difference,R012148,P0012148,C10811,9,data/settlements/2026-09-05.csv
+Exchange-rate difference,R015056,P0015056,C57956,1,data/settlements/2026-09-05.csv
+Exchange-rate difference,R017097,P0017097,C20137,15,data/settlements/2026-09-05.csv
+Exchange-rate difference,R018377,P0018377,C66928,14,data/settlements/2026-09-05.csv
+Exchange-rate difference,R117013,P0117013,C07235,19,data/settlements/2026-09-05.csv
+Exchange-rate difference,R124389,P0124389,C06598,6,data/settlements/2026-09-05.csv
+Exchange-rate difference,R141412,P0141412,C21476,22,data/settlements/2026-09-05.csv
+Exchange-rate difference,R150142,P0150142,C31866,14,data/settlements/2026-09-05.csv
+Exchange-rate difference,R179169,P0179169,C63040,10,data/settlements/2026-09-05.csv
+Exchange-rate difference,R191183,P0191183,C02435,13,data/settlements/2026-09-05.csv
+Exchange-rate difference,R221560,P0221560,C06081,27,data/settlements/2026-09-05.csv
+"Paid twice, recorded once",R236570,P0300034,C56113,16650,data/settlements/2026-09-05.csv
+Exchange-rate difference,R247955,P0247955,C55743,14,data/settlements/2026-09-05.csv
+Exchange-rate difference,R263910,P0263910,C79187,12,data/settlements/2026-09-05.csv
+Exchange-rate difference,R270526,P0270526,C48094,25,data/settlements/2026-09-05.csv
+Exchange-rate difference,R279004,P0279004,C73153,29,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00006,P0300043,C63788,29004,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00055,P0300092,C04661,15970,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00150,P0300187,C57948,6861,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00157,P0300194,C65516,7817,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00165,P0300202,C75411,14142,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00188,P0300225,C27819,22349,data/settlements/2026-09-05.csv
+"Paid, not in ledger",M00223,P0300260,C10195,16596,data/settlements/2026-09-05.csv
+Exchange-rate difference,R003675,P0003675,C43785,26,data/settlements/2026-09-06.csv
+Exchange-rate difference,R007668,P0007668,C52452,22,data/settlements/2026-09-06.csv
+Exchange-rate difference,R023996,P0023996,C19868,28,data/settlements/2026-09-06.csv
+Exchange-rate difference,R024063,P0024063,C41506,5,data/settlements/2026-09-06.csv
+Exchange-rate difference,R027532,P0027532,C35011,11,data/settlements/2026-09-06.csv
+Exchange-rate difference,R042534,P0042534,C45872,2,data/settlements/2026-09-06.csv
+Exchange-rate difference,R046305,P0046305,C31181,24,data/settlements/2026-09-06.csv
+Exchange-rate difference,R064900,P0064900,C41312,25,data/settlements/2026-09-06.csv
+Exchange-rate difference,R076493,P0076493,C02909,20,data/settlements/2026-09-06.csv
+Exchange-rate difference,R085500,P0085500,C25371,3,data/settlements/2026-09-06.csv
+Exchange-rate difference,R088168,P0088168,C44297,27,data/settlements/2026-09-06.csv
+Exchange-rate difference,R096466,P0096466,C51805,26,data/settlements/2026-09-06.csv
+Exchange-rate difference,R097885,P0097885,C24553,17,data/settlements/2026-09-06.csv
+Exchange-rate difference,R099509,P0099509,C43679,10,data/settlements/2026-09-06.csv
+Exchange-rate difference,R101135,P0101135,C28555,18,data/settlements/2026-09-06.csv
+Exchange-rate difference,R108800,P0108800,C12875,16,data/settlements/2026-09-06.csv
+Exchange-rate difference,R119300,P0119300,C30955,14,data/settlements/2026-09-06.csv
+Exchange-rate difference,R135204,P0135204,C69562,21,data/settlements/2026-09-06.csv
+Exchange-rate difference,R136245,P0136245,C09955,3,data/settlements/2026-09-06.csv
+Exchange-rate difference,R139268,P0139268,C41593,27,data/settlements/2026-09-06.csv
+Exchange-rate difference,R141171,P0141171,C52103,25,data/settlements/2026-09-06.csv
+Exchange-rate difference,R143239,P0143239,C64960,26,data/settlements/2026-09-06.csv
+Exchange-rate difference,R156392,P0156392,C36234,9,data/settlements/2026-09-06.csv
+Exchange-rate difference,R173934,P0173934,C54863,13,data/settlements/2026-09-06.csv
+Exchange-rate difference,R222124,P0222124,C29382,25,data/settlements/2026-09-06.csv
+Exchange-rate difference,R247922,P0247922,C31488,15,data/settlements/2026-09-06.csv
+Exchange-rate difference,R253578,P0253578,C65040,7,data/settlements/2026-09-06.csv
+Exchange-rate difference,R266443,P0266443,C66905,7,data/settlements/2026-09-06.csv
+Exchange-rate difference,R295743,P0295743,C75541,30,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00031,P0300068,C30466,1676,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00051,P0300088,C44244,18821,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00147,P0300184,C55731,17447,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00168,P0300205,C01348,18010,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00185,P0300222,C46800,3392,data/settlements/2026-09-06.csv
+"Paid, not in ledger",M00209,P0300246,C54055,27494,data/settlements/2026-09-06.csv
+Exchange-rate difference,R048963,P0048963,C62239,15,data/settlements/2026-09-07.csv
+Exchange-rate difference,R051056,P0051056,C41347,4,data/settlements/2026-09-07.csv
+Exchange-rate difference,R060676,P0060676,C52642,28,data/settlements/2026-09-07.csv
+Exchange-rate difference,R079310,P0079310,C18799,13,data/settlements/2026-09-07.csv
+Exchange-rate difference,R101933,P0101933,C79617,25,data/settlements/2026-09-07.csv
+Exchange-rate difference,R122261,P0122261,C33378,7,data/settlements/2026-09-07.csv
+Exchange-rate difference,R142841,P0142841,C27989,9,data/settlements/2026-09-07.csv
+Exchange-rate difference,R144950,P0144950,C03520,8,data/settlements/2026-09-07.csv
+Exchange-rate difference,R162056,P0162056,C52033,25,data/settlements/2026-09-07.csv
+Exchange-rate difference,R184605,P0184605,C67105,12,data/settlements/2026-09-07.csv
+Exchange-rate difference,R202419,P0202419,C29161,13,data/settlements/2026-09-07.csv
+Exchange-rate difference,R222115,P0222115,C02797,9,data/settlements/2026-09-07.csv
+Exchange-rate difference,R223265,P0223265,C14381,11,data/settlements/2026-09-07.csv
+Exchange-rate difference,R247421,P0247421,C58509,17,data/settlements/2026-09-07.csv
+Exchange-rate difference,R258524,P0258524,C65555,6,data/settlements/2026-09-07.csv
+Exchange-rate difference,R270654,P0270654,C25652,4,data/settlements/2026-09-07.csv
+Exchange-rate difference,R278231,P0278231,C15895,7,data/settlements/2026-09-07.csv
+Exchange-rate difference,R285333,P0285333,C30018,19,data/settlements/2026-09-07.csv
+Exchange-rate difference,R292200,P0292200,C77773,18,data/settlements/2026-09-07.csv
+"Paid, not in ledger",M00088,P0300125,C69954,14960,data/settlements/2026-09-07.csv
+"Paid, not in ledger",M00089,P0300126,C76687,6746,data/settlements/2026-09-07.csv
+"Paid, not in ledger",M00132,P0300169,C63975,7151,data/settlements/2026-09-07.csv
+"Paid, not in ledger",M00140,P0300177,C53081,28388,data/settlements/2026-09-07.csv
+Exchange-rate difference,R002988,P0002988,C45780,15,data/settlements/2026-09-08.csv
+Exchange-rate difference,R007033,P0007033,C37704,4,data/settlements/2026-09-08.csv
+Exchange-rate difference,R017857,P0017857,C45132,13,data/settlements/2026-09-08.csv
+Exchange-rate difference,R028396,P0028396,C05517,27,data/settlements/2026-09-08.csv
+Exchange-rate difference,R029690,P0029690,C72808,16,data/settlements/2026-09-08.csv
+Exchange-rate difference,R034106,P0034106,C05284,24,data/settlements/2026-09-08.csv
+Exchange-rate difference,R065223,P0065223,C01444,6,data/settlements/2026-09-08.csv
+"Paid twice, recorded once",R085165,P0300009,C26169,23497,data/settlements/2026-09-08.csv
+Exchange-rate difference,R086568,P0086568,C28436,9,data/settlements/2026-09-08.csv
+Exchange-rate difference,R093507,P0093507,C79825,9,data/settlements/2026-09-08.csv
+Exchange-rate difference,R094917,P0094917,C66860,18,data/settlements/2026-09-08.csv
+Exchange-rate difference,R116393,P0116393,C01719,5,data/settlements/2026-09-08.csv
+Exchange-rate difference,R121691,P0121691,C43573,15,data/settlements/2026-09-08.csv
+Exchange-rate difference,R141303,P0141303,C74494,17,data/settlements/2026-09-08.csv
+Exchange-rate difference,R141335,P0141335,C38345,27,data/settlements/2026-09-08.csv
+Exchange-rate difference,R156410,P0156410,C31041,26,data/settlements/2026-09-08.csv
+Exchange-rate difference,R174017,P0174017,C21187,17,data/settlements/2026-09-08.csv
+Exchange-rate difference,R183086,P0183086,C59892,7,data/settlements/2026-09-08.csv
+Exchange-rate difference,R215085,P0215085,C53499,15,data/settlements/2026-09-08.csv
+Exchange-rate difference,R220550,P0220550,C38697,30,data/settlements/2026-09-08.csv
+Exchange-rate difference,R243768,P0243768,C37368,12,data/settlements/2026-09-08.csv
+Exchange-rate difference,R250851,P0250851,C03589,15,data/settlements/2026-09-08.csv
+Exchange-rate difference,R258852,P0258852,C59084,18,data/settlements/2026-09-08.csv
+Exchange-rate difference,R285382,P0285382,C79513,7,data/settlements/2026-09-08.csv
+Exchange-rate difference,R295248,P0295248,C27837,28,data/settlements/2026-09-08.csv
+"Paid, not in ledger",M00019,P0300056,C73465,28169,data/settlements/2026-09-08.csv
+"Paid, not in ledger",M00041,P0300078,C60904,14070,data/settlements/2026-09-08.csv
+"Paid, not in ledger",M00092,P0300129,C23596,8488,data/settlements/2026-09-08.csv
+Exchange-rate difference,R007763,P0007763,C55337,20,data/settlements/2026-09-09.csv
+Exchange-rate difference,R021964,P0021964,C51354,5,data/settlements/2026-09-09.csv
+Exchange-rate difference,R048326,P0048326,C10314,2,data/settlements/2026-09-09.csv
+Exchange-rate difference,R077709,P0077709,C76201,26,data/settlements/2026-09-09.csv
+Exchange-rate difference,R087718,P0087718,C00644,21,data/settlements/2026-09-09.csv
+Exchange-rate difference,R092248,P0092248,C72046,5,data/settlements/2026-09-09.csv
+Exchange-rate difference,R111890,P0111890,C30755,16,data/settlements/2026-09-09.csv
+Exchange-rate difference,R139183,P0139183,C50400,23,data/settlements/2026-09-09.csv
+Exchange-rate difference,R139364,P0139364,C05422,1,data/settlements/2026-09-09.csv
+Exchange-rate difference,R179952,P0179952,C28373,27,data/settlements/2026-09-09.csv
+Exchange-rate difference,R181893,P0181893,C11318,21,data/settlements/2026-09-09.csv
+Exchange-rate difference,R185419,P0185419,C29337,19,data/settlements/2026-09-09.csv
+Exchange-rate difference,R186603,P0186603,C24740,13,data/settlements/2026-09-09.csv
+Exchange-rate difference,R187106,P0187106,C59635,9,data/settlements/2026-09-09.csv
+Exchange-rate difference,R214025,P0214025,C59569,15,data/settlements/2026-09-09.csv
+Exchange-rate difference,R241811,P0241811,C03303,27,data/settlements/2026-09-09.csv
+Exchange-rate difference,R246983,P0246983,C43179,14,data/settlements/2026-09-09.csv
+Exchange-rate difference,R254241,P0254241,C55559,26,data/settlements/2026-09-09.csv
+Exchange-rate difference,R258122,P0258122,C15821,27,data/settlements/2026-09-09.csv
+Exchange-rate difference,R265566,P0265566,C52746,9,data/settlements/2026-09-09.csv
+Exchange-rate difference,R269991,P0269991,C19354,24,data/settlements/2026-09-09.csv
+Exchange-rate difference,R280326,P0280326,C77825,7,data/settlements/2026-09-09.csv
+Exchange-rate difference,R285533,P0285533,C68986,12,data/settlements/2026-09-09.csv
+"Paid, not in ledger",M00134,P0300171,C67569,25082,data/settlements/2026-09-09.csv
+Exchange-rate difference,R026923,P0026923,C39084,5,data/settlements/2026-09-10.csv
+Exchange-rate difference,R030001,P0030001,C16619,22,data/settlements/2026-09-10.csv
+Exchange-rate difference,R063052,P0063052,C28487,13,data/settlements/2026-09-10.csv
+Exchange-rate difference,R074915,P0074915,C76228,10,data/settlements/2026-09-10.csv
+Exchange-rate difference,R078822,P0078822,C42414,15,data/settlements/2026-09-10.csv
+Exchange-rate difference,R087646,P0087646,C01312,20,data/settlements/2026-09-10.csv
+Exchange-rate difference,R109443,P0109443,C39534,2,data/settlements/2026-09-10.csv
+Exchange-rate difference,R145939,P0145939,C57163,25,data/settlements/2026-09-10.csv
+Exchange-rate difference,R158914,P0158914,C01312,23,data/settlements/2026-09-10.csv
+Exchange-rate difference,R161666,P0161666,C16891,10,data/settlements/2026-09-10.csv
+Exchange-rate difference,R220791,P0220791,C13479,7,data/settlements/2026-09-10.csv
+Exchange-rate difference,R230422,P0230422,C15191,10,data/settlements/2026-09-10.csv
+Exchange-rate difference,R237425,P0237425,C66450,27,data/settlements/2026-09-10.csv
+Exchange-rate difference,R255421,P0255421,C02697,7,data/settlements/2026-09-10.csv
+Exchange-rate difference,R285695,P0285695,C71579,30,data/settlements/2026-09-10.csv
+Exchange-rate difference,R036308,P0036308,C30184,22,data/settlements/2026-09-11.csv
+Exchange-rate difference,R036408,P0036408,C11964,13,data/settlements/2026-09-11.csv
+Exchange-rate difference,R037326,P0037326,C16700,2,data/settlements/2026-09-11.csv
+Exchange-rate difference,R041122,P0041122,C17423,10,data/settlements/2026-09-11.csv
+Exchange-rate difference,R050765,P0050765,C52481,18,data/settlements/2026-09-11.csv
+Exchange-rate difference,R068082,P0068082,C15810,19,data/settlements/2026-09-11.csv
+Exchange-rate difference,R072039,P0072039,C10137,7,data/settlements/2026-09-11.csv
+Exchange-rate difference,R073586,P0073586,C17610,21,data/settlements/2026-09-11.csv
+Exchange-rate difference,R077611,P0077611,C38968,7,data/settlements/2026-09-11.csv
+Exchange-rate difference,R096629,P0096629,C11767,7,data/settlements/2026-09-11.csv
+Exchange-rate difference,R129074,P0129074,C69177,8,data/settlements/2026-09-11.csv
+Exchange-rate difference,R147343,P0147343,C30795,22,data/settlements/2026-09-11.csv
+Exchange-rate difference,R149393,P0149393,C51783,8,data/settlements/2026-09-11.csv
+Exchange-rate difference,R190177,P0190177,C72011,15,data/settlements/2026-09-11.csv
+Exchange-rate difference,R190232,P0190232,C23499,12,data/settlements/2026-09-11.csv
+Exchange-rate difference,R194356,P0194356,C09200,29,data/settlements/2026-09-11.csv
+Exchange-rate difference,R198683,P0198683,C28489,2,data/settlements/2026-09-11.csv
+Exchange-rate difference,R203431,P0203431,C56002,8,data/settlements/2026-09-11.csv
+Exchange-rate difference,R210189,P0210189,C04118,28,data/settlements/2026-09-11.csv
+Exchange-rate difference,R215759,P0215759,C26754,29,data/settlements/2026-09-11.csv
+Exchange-rate difference,R217508,P0217508,C25180,11,data/settlements/2026-09-11.csv
+Exchange-rate difference,R280682,P0280682,C12197,10,data/settlements/2026-09-11.csv
+Exchange-rate difference,R287758,P0287758,C61509,13,data/settlements/2026-09-11.csv
+"Paid, not in ledger",M00096,P0300133,C47732,2998,data/settlements/2026-09-11.csv
+"Paid, not in ledger",M00138,P0300175,C42940,12278,data/settlements/2026-09-11.csv
+"Paid, not in ledger",M00192,P0300229,C16080,14887,data/settlements/2026-09-11.csv
+Exchange-rate difference,R042982,P0042982,C13348,20,data/settlements/2026-09-12.csv
+Exchange-rate difference,R050066,P0050066,C64719,5,data/settlements/2026-09-12.csv
+Exchange-rate difference,R050300,P0050300,C34059,24,data/settlements/2026-09-12.csv
+Exchange-rate difference,R088548,P0088548,C39621,26,data/settlements/2026-09-12.csv
+Exchange-rate difference,R099205,P0099205,C17809,19,data/settlements/2026-09-12.csv
+Exchange-rate difference,R134963,P0134963,C48671,28,data/settlements/2026-09-12.csv
+Exchange-rate difference,R140462,P0140462,C40296,14,data/settlements/2026-09-12.csv
+Exchange-rate difference,R155634,P0155634,C24489,1,data/settlements/2026-09-12.csv
+"Paid twice, recorded once",R187831,P0300001,C64653,20612,data/settlements/2026-09-12.csv
+Exchange-rate difference,R196018,P0196018,C47366,12,data/settlements/2026-09-12.csv
+Exchange-rate difference,R202395,P0202395,C57195,1,data/settlements/2026-09-12.csv
+Exchange-rate difference,R202448,P0202448,C42685,23,data/settlements/2026-09-12.csv
+Exchange-rate difference,R247595,P0247595,C23478,27,data/settlements/2026-09-12.csv
+Exchange-rate difference,R248227,P0248227,C30835,7,data/settlements/2026-09-12.csv
+Exchange-rate difference,R250590,P0250590,C72977,18,data/settlements/2026-09-12.csv
+Exchange-rate difference,R262416,P0262416,C11581,15,data/settlements/2026-09-12.csv
+Exchange-rate difference,R264907,P0264907,C00280,19,data/settlements/2026-09-12.csv
+Exchange-rate difference,R292810,P0292810,C22174,16,data/settlements/2026-09-12.csv
+"Paid, not in ledger",M00067,P0300104,C06753,1803,data/settlements/2026-09-12.csv
+Exchange-rate difference,R001982,P0001982,C39935,1,data/settlements/2026-09-13.csv
+Exchange-rate difference,R034993,P0034993,C02296,11,data/settlements/2026-09-13.csv
+Exchange-rate difference,R038232,P0038232,C25216,26,data/settlements/2026-09-13.csv
+Exchange-rate difference,R041315,P0041315,C26801,29,data/settlements/2026-09-13.csv
+Exchange-rate difference,R062009,P0062009,C41271,12,data/settlements/2026-09-13.csv
+Exchange-rate difference,R069593,P0069593,C44328,8,data/settlements/2026-09-13.csv
+Exchange-rate difference,R072583,P0072583,C53153,24,data/settlements/2026-09-13.csv
+Exchange-rate difference,R081857,P0081857,C73211,26,data/settlements/2026-09-13.csv
+Exchange-rate difference,R092003,P0092003,C56890,22,data/settlements/2026-09-13.csv
+Exchange-rate difference,R092678,P0092678,C70493,21,data/settlements/2026-09-13.csv
+Exchange-rate difference,R093717,P0093717,C39652,21,data/settlements/2026-09-13.csv
+Exchange-rate difference,R131213,P0131213,C02578,2,data/settlements/2026-09-13.csv
+Exchange-rate difference,R131222,P0131222,C79982,23,data/settlements/2026-09-13.csv
+Exchange-rate difference,R160540,P0160540,C50091,27,data/settlements/2026-09-13.csv
+Exchange-rate difference,R174102,P0174102,C48281,6,data/settlements/2026-09-13.csv
+Exchange-rate difference,R189725,P0189725,C35703,14,data/settlements/2026-09-13.csv
+Exchange-rate difference,R220300,P0220300,C76632,9,data/settlements/2026-09-13.csv
+Exchange-rate difference,R221577,P0221577,C79521,28,data/settlements/2026-09-13.csv
+Exchange-rate difference,R222602,P0222602,C23576,3,data/settlements/2026-09-13.csv
+Exchange-rate difference,R235358,P0235358,C35303,17,data/settlements/2026-09-13.csv
+Exchange-rate difference,R237632,P0237632,C44665,19,data/settlements/2026-09-13.csv
+"Paid twice, recorded once",R261406,P0300010,C78210,20572,data/settlements/2026-09-13.csv
+Exchange-rate difference,R261793,P0261793,C16211,23,data/settlements/2026-09-13.csv
+Exchange-rate difference,R294716,P0294716,C08958,15,data/settlements/2026-09-13.csv
+Exchange-rate difference,R296205,P0296205,C37428,24,data/settlements/2026-09-13.csv
+"Paid, not in ledger",M00002,P0300039,C24830,18599,data/settlements/2026-09-13.csv
+"Paid, not in ledger",M00025,P0300062,C06589,6262,data/settlements/2026-09-13.csv
+Exchange-rate difference,R018136,P0018136,C39146,25,data/settlements/2026-09-14.csv
+Exchange-rate difference,R022182,P0022182,C79730,14,data/settlements/2026-09-14.csv
+Exchange-rate difference,R038683,P0038683,C07167,29,data/settlements/2026-09-14.csv
+Exchange-rate difference,R044741,P0044741,C63721,21,data/settlements/2026-09-14.csv
+Exchange-rate difference,R045518,P0045518,C34686,7,data/settlements/2026-09-14.csv
+Exchange-rate difference,R058644,P0058644,C01615,21,data/settlements/2026-09-14.csv
+Exchange-rate difference,R080535,P0080535,C65559,13,data/settlements/2026-09-14.csv
+Exchange-rate difference,R080911,P0080911,C60363,24,data/settlements/2026-09-14.csv
+Exchange-rate difference,R088030,P0088030,C66993,29,data/settlements/2026-09-14.csv
+Exchange-rate difference,R098416,P0098416,C00885,14,data/settlements/2026-09-14.csv
+Exchange-rate difference,R112240,P0112240,C33464,28,data/settlements/2026-09-14.csv
+Exchange-rate difference,R113238,P0113238,C27820,2,data/settlements/2026-09-14.csv
+Exchange-rate difference,R115795,P0115795,C20144,3,data/settlements/2026-09-14.csv
+Exchange-rate difference,R131626,P0131626,C36380,8,data/settlements/2026-09-14.csv
+Exchange-rate difference,R163423,P0163423,C55056,25,data/settlements/2026-09-14.csv
+Exchange-rate difference,R166017,P0166017,C65904,2,data/settlements/2026-09-14.csv
+Exchange-rate difference,R173966,P0173966,C66671,3,data/settlements/2026-09-14.csv
+Exchange-rate difference,R177918,P0177918,C64845,21,data/settlements/2026-09-14.csv
+Exchange-rate difference,R178242,P0178242,C37393,18,data/settlements/2026-09-14.csv
+Exchange-rate difference,R182239,P0182239,C45535,28,data/settlements/2026-09-14.csv
+Exchange-rate difference,R212915,P0212915,C57819,7,data/settlements/2026-09-14.csv
+Exchange-rate difference,R229395,P0229395,C27052,27,data/settlements/2026-09-14.csv
+Exchange-rate difference,R237228,P0237228,C42707,25,data/settlements/2026-09-14.csv
+Exchange-rate difference,R241599,P0241599,C56497,14,data/settlements/2026-09-14.csv
+Exchange-rate difference,R242787,P0242787,C60003,11,data/settlements/2026-09-14.csv
+"Paid, not in ledger",M00036,P0300073,C62582,22912,data/settlements/2026-09-14.csv
+Exchange-rate difference,R005921,P0005921,C33006,23,data/settlements/2026-09-15.csv
+Exchange-rate difference,R034213,P0034213,C59963,9,data/settlements/2026-09-15.csv
+Exchange-rate difference,R047556,P0047556,C15731,17,data/settlements/2026-09-15.csv
+Exchange-rate difference,R053199,P0053199,C08322,22,data/settlements/2026-09-15.csv
+Exchange-rate difference,R070353,P0070353,C19618,9,data/settlements/2026-09-15.csv
+Exchange-rate difference,R080616,P0080616,C49930,18,data/settlements/2026-09-15.csv
+Exchange-rate difference,R096276,P0096276,C36269,22,data/settlements/2026-09-15.csv
+Exchange-rate difference,R125270,P0125270,C53636,18,data/settlements/2026-09-15.csv
+Exchange-rate difference,R145215,P0145215,C61590,13,data/settlements/2026-09-15.csv
+Exchange-rate difference,R146317,P0146317,C50696,20,data/settlements/2026-09-15.csv
+Exchange-rate difference,R160514,P0160514,C47842,4,data/settlements/2026-09-15.csv
+Exchange-rate difference,R165671,P0165671,C16512,5,data/settlements/2026-09-15.csv
+Exchange-rate difference,R177454,P0177454,C71550,9,data/settlements/2026-09-15.csv
+Exchange-rate difference,R202756,P0202756,C53554,30,data/settlements/2026-09-15.csv
+Exchange-rate difference,R226592,P0226592,C11623,2,data/settlements/2026-09-15.csv
+Exchange-rate difference,R263246,P0263246,C14223,4,data/settlements/2026-09-15.csv
+Exchange-rate difference,R285138,P0285138,C68775,18,data/settlements/2026-09-15.csv
+Exchange-rate difference,R285193,P0285193,C40947,3,data/settlements/2026-09-15.csv
+Exchange-rate difference,R286120,P0286120,C30324,9,data/settlements/2026-09-15.csv
+"Paid, not in ledger",M00008,P0300045,C25893,27322,data/settlements/2026-09-15.csv
+"Paid, not in ledger",M00039,P0300076,C49810,24619,data/settlements/2026-09-15.csv
+"Paid, not in ledger",M00113,P0300150,C36479,15410,data/settlements/2026-09-15.csv
+Exchange-rate difference,R003055,P0003055,C28437,2,data/settlements/2026-09-16.csv
+Exchange-rate difference,R033299,P0033299,C72043,22,data/settlements/2026-09-16.csv
+Exchange-rate difference,R046966,P0046966,C45601,4,data/settlements/2026-09-16.csv
+Exchange-rate difference,R073046,P0073046,C10735,20,data/settlements/2026-09-16.csv
+Exchange-rate difference,R086665,P0086665,C46057,25,data/settlements/2026-09-16.csv
+Exchange-rate difference,R094912,P0094912,C59222,30,data/settlements/2026-09-16.csv
+Exchange-rate difference,R115617,P0115617,C43779,5,data/settlements/2026-09-16.csv
+Exchange-rate difference,R130961,P0130961,C72907,20,data/settlements/2026-09-16.csv
+Exchange-rate difference,R133163,P0133163,C63163,15,data/settlements/2026-09-16.csv
+Exchange-rate difference,R145065,P0145065,C20671,27,data/settlements/2026-09-16.csv
+Exchange-rate difference,R156373,P0156373,C37956,16,data/settlements/2026-09-16.csv
+Exchange-rate difference,R157774,P0157774,C04004,10,data/settlements/2026-09-16.csv
+Exchange-rate difference,R163820,P0163820,C44314,6,data/settlements/2026-09-16.csv
+Exchange-rate difference,R182594,P0182594,C56796,7,data/settlements/2026-09-16.csv
+Exchange-rate difference,R201132,P0201132,C30866,28,data/settlements/2026-09-16.csv
+Exchange-rate difference,R204253,P0204253,C75235,10,data/settlements/2026-09-16.csv
+Exchange-rate difference,R213134,P0213134,C49620,16,data/settlements/2026-09-16.csv
+Exchange-rate difference,R217307,P0217307,C70929,14,data/settlements/2026-09-16.csv
+Exchange-rate difference,R220006,P0220006,C45749,4,data/settlements/2026-09-16.csv
+Exchange-rate difference,R220054,P0220054,C43969,25,data/settlements/2026-09-16.csv
+Exchange-rate difference,R227858,P0227858,C74757,21,data/settlements/2026-09-16.csv
+Exchange-rate difference,R232677,P0232677,C43440,2,data/settlements/2026-09-16.csv
+Exchange-rate difference,R265955,P0265955,C48983,2,data/settlements/2026-09-16.csv
+"Paid, not in ledger",M00060,P0300097,C58935,27606,data/settlements/2026-09-16.csv
+"Paid, not in ledger",M00216,P0300253,C19622,23265,data/settlements/2026-09-16.csv
+Exchange-rate difference,R020038,P0020038,C03555,15,data/settlements/2026-09-17.csv
+Exchange-rate difference,R028172,P0028172,C77702,29,data/settlements/2026-09-17.csv
+Exchange-rate difference,R028382,P0028382,C64077,11,data/settlements/2026-09-17.csv
+Exchange-rate difference,R035148,P0035148,C07018,23,data/settlements/2026-09-17.csv
+Exchange-rate difference,R054799,P0054799,C62433,28,data/settlements/2026-09-17.csv
+Exchange-rate difference,R101286,P0101286,C34416,14,data/settlements/2026-09-17.csv
+Exchange-rate difference,R162236,P0162236,C20845,11,data/settlements/2026-09-17.csv
+Exchange-rate difference,R198896,P0198896,C55224,14,data/settlements/2026-09-17.csv
+Exchange-rate difference,R201745,P0201745,C55736,24,data/settlements/2026-09-17.csv
+Exchange-rate difference,R211688,P0211688,C23838,9,data/settlements/2026-09-17.csv
+Exchange-rate difference,R213937,P0213937,C37976,29,data/settlements/2026-09-17.csv
+Exchange-rate difference,R268746,P0268746,C19346,16,data/settlements/2026-09-17.csv
+Exchange-rate difference,R281521,P0281521,C27417,15,data/settlements/2026-09-17.csv
+"Paid, not in ledger",M00040,P0300077,C22130,19675,data/settlements/2026-09-17.csv
+"Paid, not in ledger",M00090,P0300127,C51218,13734,data/settlements/2026-09-17.csv
+"Paid, not in ledger",M00167,P0300204,C07078,6061,data/settlements/2026-09-17.csv
+Exchange-rate difference,R019786,P0019786,C37482,14,data/settlements/2026-09-18.csv
+"Paid twice, recorded once",R035759,P0300026,C61910,10428,data/settlements/2026-09-18.csv
+Exchange-rate difference,R044898,P0044898,C65022,30,data/settlements/2026-09-18.csv
+"Paid twice, recorded once",R049075,P0300032,C03011,28670,data/settlements/2026-09-18.csv
+Exchange-rate difference,R052734,P0052734,C01293,19,data/settlements/2026-09-18.csv
+Exchange-rate difference,R087500,P0087500,C62437,30,data/settlements/2026-09-18.csv
+Exchange-rate difference,R101165,P0101165,C26326,25,data/settlements/2026-09-18.csv
+Exchange-rate difference,R107574,P0107574,C41388,3,data/settlements/2026-09-18.csv
+Exchange-rate difference,R110207,P0110207,C36938,22,data/settlements/2026-09-18.csv
+Exchange-rate difference,R122807,P0122807,C27235,3,data/settlements/2026-09-18.csv
+Exchange-rate difference,R138891,P0138891,C01489,14,data/settlements/2026-09-18.csv
+Exchange-rate difference,R151999,P0151999,C38908,16,data/settlements/2026-09-18.csv
+Exchange-rate difference,R159398,P0159398,C16053,12,data/settlements/2026-09-18.csv
+Exchange-rate difference,R161373,P0161373,C70013,24,data/settlements/2026-09-18.csv
+"Paid twice, recorded once",R163833,P0300022,C65454,20090,data/settlements/2026-09-18.csv
+Exchange-rate difference,R170452,P0170452,C65682,11,data/settlements/2026-09-18.csv
+Exchange-rate difference,R173664,P0173664,C22529,6,data/settlements/2026-09-18.csv
+Exchange-rate difference,R193454,P0193454,C48779,26,data/settlements/2026-09-18.csv
+Exchange-rate difference,R214409,P0214409,C06198,20,data/settlements/2026-09-18.csv
+Exchange-rate difference,R235416,P0235416,C15247,27,data/settlements/2026-09-18.csv
+Exchange-rate difference,R240279,P0240279,C20516,27,data/settlements/2026-09-18.csv
+Exchange-rate difference,R263172,P0263172,C55038,30,data/settlements/2026-09-18.csv
+Exchange-rate difference,R282670,P0282670,C65061,19,data/settlements/2026-09-18.csv
+Exchange-rate difference,R286902,P0286902,C24734,26,data/settlements/2026-09-18.csv
+Exchange-rate difference,R297619,P0297619,C62300,8,data/settlements/2026-09-18.csv
+"Paid, not in ledger",M00052,P0300089,C48765,23838,data/settlements/2026-09-18.csv
+"Paid, not in ledger",M00068,P0300105,C28266,19326,data/settlements/2026-09-18.csv
+"Paid, not in ledger",M00073,P0300110,C34929,16524,data/settlements/2026-09-18.csv
+"Paid, not in ledger",M00097,P0300134,C45076,28325,data/settlements/2026-09-18.csv
+Exchange-rate difference,R037936,P0037936,C42570,11,data/settlements/2026-09-19.csv
+Exchange-rate difference,R051938,P0051938,C60803,7,data/settlements/2026-09-19.csv
+Exchange-rate difference,R056233,P0056233,C51955,6,data/settlements/2026-09-19.csv
+Exchange-rate difference,R061556,P0061556,C73771,16,data/settlements/2026-09-19.csv
+Exchange-rate difference,R079372,P0079372,C01364,14,data/settlements/2026-09-19.csv
+Exchange-rate difference,R096313,P0096313,C45129,12,data/settlements/2026-09-19.csv
+Exchange-rate difference,R109979,P0109979,C73362,16,data/settlements/2026-09-19.csv
+Exchange-rate difference,R111257,P0111257,C39347,16,data/settlements/2026-09-19.csv
+Exchange-rate difference,R141570,P0141570,C72458,17,data/settlements/2026-09-19.csv
+Exchange-rate difference,R141662,P0141662,C34736,6,data/settlements/2026-09-19.csv
+Exchange-rate difference,R150924,P0150924,C24375,19,data/settlements/2026-09-19.csv
+Exchange-rate difference,R163154,P0163154,C04751,8,data/settlements/2026-09-19.csv
+Exchange-rate difference,R186641,P0186641,C06314,16,data/settlements/2026-09-19.csv
+Exchange-rate difference,R196090,P0196090,C26313,25,data/settlements/2026-09-19.csv
+Exchange-rate difference,R197602,P0197602,C79316,18,data/settlements/2026-09-19.csv
+Exchange-rate difference,R211986,P0211986,C01154,5,data/settlements/2026-09-19.csv
+Exchange-rate difference,R231213,P0231213,C78137,9,data/settlements/2026-09-19.csv
+Exchange-rate difference,R243692,P0243692,C74112,30,data/settlements/2026-09-19.csv
+Exchange-rate difference,R247680,P0247680,C65551,12,data/settlements/2026-09-19.csv
+Exchange-rate difference,R253035,P0253035,C60736,4,data/settlements/2026-09-19.csv
+Exchange-rate difference,R253099,P0253099,C63733,13,data/settlements/2026-09-19.csv
+Exchange-rate difference,R265768,P0265768,C30148,12,data/settlements/2026-09-19.csv
+Exchange-rate difference,R269246,P0269246,C32841,1,data/settlements/2026-09-19.csv
+Exchange-rate difference,R281242,P0281242,C45675,25,data/settlements/2026-09-19.csv
+Exchange-rate difference,R285581,P0285581,C77148,8,data/settlements/2026-09-19.csv
+Exchange-rate difference,R295246,P0295246,C05690,16,data/settlements/2026-09-19.csv
+"Paid, not in ledger",M00045,P0300082,C14770,10044,data/settlements/2026-09-19.csv
+"Paid, not in ledger",M00100,P0300137,C36186,24318,data/settlements/2026-09-19.csv
+Exchange-rate difference,R001503,P0001503,C04543,10,data/settlements/2026-09-20.csv
+Exchange-rate difference,R001936,P0001936,C41649,20,data/settlements/2026-09-20.csv
+Exchange-rate difference,R008630,P0008630,C70065,25,data/settlements/2026-09-20.csv
+Exchange-rate difference,R017125,P0017125,C76507,19,data/settlements/2026-09-20.csv
+Exchange-rate difference,R027925,P0027925,C09906,6,data/settlements/2026-09-20.csv
+Exchange-rate difference,R029129,P0029129,C64379,29,data/settlements/2026-09-20.csv
+Exchange-rate difference,R030600,P0030600,C53097,28,data/settlements/2026-09-20.csv
+Exchange-rate difference,R059615,P0059615,C05562,24,data/settlements/2026-09-20.csv
+Exchange-rate difference,R064706,P0064706,C31906,16,data/settlements/2026-09-20.csv
+Exchange-rate difference,R086718,P0086718,C68758,24,data/settlements/2026-09-20.csv
+Exchange-rate difference,R114596,P0114596,C67623,27,data/settlements/2026-09-20.csv
+Exchange-rate difference,R119516,P0119516,C38037,20,data/settlements/2026-09-20.csv
+Exchange-rate difference,R137426,P0137426,C64719,14,data/settlements/2026-09-20.csv
+Exchange-rate difference,R154573,P0154573,C64011,20,data/settlements/2026-09-20.csv
+Exchange-rate difference,R155997,P0155997,C26648,7,data/settlements/2026-09-20.csv
+Exchange-rate difference,R163093,P0163093,C44839,12,data/settlements/2026-09-20.csv
+Exchange-rate difference,R169865,P0169865,C45740,25,data/settlements/2026-09-20.csv
+Exchange-rate difference,R172071,P0172071,C42114,12,data/settlements/2026-09-20.csv
+Exchange-rate difference,R177070,P0177070,C31728,14,data/settlements/2026-09-20.csv
+Exchange-rate difference,R196185,P0196185,C09696,12,data/settlements/2026-09-20.csv
+Exchange-rate difference,R210240,P0210240,C39007,21,data/settlements/2026-09-20.csv
+Exchange-rate difference,R223341,P0223341,C14502,21,data/settlements/2026-09-20.csv
+Exchange-rate difference,R225715,P0225715,C42054,2,data/settlements/2026-09-20.csv
+Exchange-rate difference,R230850,P0230850,C76029,28,data/settlements/2026-09-20.csv
+Exchange-rate difference,R243238,P0243238,C16711,13,data/settlements/2026-09-20.csv
+Exchange-rate difference,R294300,P0294300,C63963,26,data/settlements/2026-09-20.csv
+"Paid, not in ledger",M00219,P0300256,C70509,17328,data/settlements/2026-09-20.csv
+Exchange-rate difference,R002180,P0002180,C27292,6,data/settlements/2026-09-21.csv
+Exchange-rate difference,R027649,P0027649,C75516,18,data/settlements/2026-09-21.csv
+Exchange-rate difference,R028367,P0028367,C50477,21,data/settlements/2026-09-21.csv
+Exchange-rate difference,R043931,P0043931,C48262,22,data/settlements/2026-09-21.csv
+Exchange-rate difference,R058389,P0058389,C39279,26,data/settlements/2026-09-21.csv
+Exchange-rate difference,R065409,P0065409,C37783,7,data/settlements/2026-09-21.csv
+Exchange-rate difference,R094676,P0094676,C04157,14,data/settlements/2026-09-21.csv
+Exchange-rate difference,R099621,P0099621,C43940,1,data/settlements/2026-09-21.csv
+Exchange-rate difference,R100487,P0100487,C58150,1,data/settlements/2026-09-21.csv
+Exchange-rate difference,R117517,P0117517,C15761,26,data/settlements/2026-09-21.csv
+Exchange-rate difference,R118271,P0118271,C11891,24,data/settlements/2026-09-21.csv
+Exchange-rate difference,R125534,P0125534,C66463,25,data/settlements/2026-09-21.csv
+Exchange-rate difference,R142418,P0142418,C25571,27,data/settlements/2026-09-21.csv
+Exchange-rate difference,R155814,P0155814,C25197,4,data/settlements/2026-09-21.csv
+Exchange-rate difference,R163567,P0163567,C27362,11,data/settlements/2026-09-21.csv
+Exchange-rate difference,R191016,P0191016,C06281,2,data/settlements/2026-09-21.csv
+Exchange-rate difference,R210584,P0210584,C57898,16,data/settlements/2026-09-21.csv
+Exchange-rate difference,R214517,P0214517,C60658,12,data/settlements/2026-09-21.csv
+Exchange-rate difference,R220963,P0220963,C78005,17,data/settlements/2026-09-21.csv
+Exchange-rate difference,R227429,P0227429,C43454,3,data/settlements/2026-09-21.csv
+Exchange-rate difference,R244775,P0244775,C08236,25,data/settlements/2026-09-21.csv
+Exchange-rate difference,R254145,P0254145,C58623,16,data/settlements/2026-09-21.csv
+Exchange-rate difference,R296742,P0296742,C53968,7,data/settlements/2026-09-21.csv
+"Paid, not in ledger",M00072,P0300109,C62295,18500,data/settlements/2026-09-21.csv
+"Paid, not in ledger",M00226,P0300263,C05199,4953,data/settlements/2026-09-21.csv
+Exchange-rate difference,R020909,P0020909,C22868,16,data/settlements/2026-09-22.csv
+Exchange-rate difference,R028717,P0028717,C73096,25,data/settlements/2026-09-22.csv
+Exchange-rate difference,R047447,P0047447,C15924,25,data/settlements/2026-09-22.csv
+Exchange-rate difference,R056950,P0056950,C63406,14,data/settlements/2026-09-22.csv
+Exchange-rate difference,R062553,P0062553,C39410,22,data/settlements/2026-09-22.csv
+Exchange-rate difference,R083506,P0083506,C40845,19,data/settlements/2026-09-22.csv
+Exchange-rate difference,R087093,P0087093,C78788,29,data/settlements/2026-09-22.csv
+Exchange-rate difference,R097876,P0097876,C11618,5,data/settlements/2026-09-22.csv
+Exchange-rate difference,R103713,P0103713,C74364,10,data/settlements/2026-09-22.csv
+Exchange-rate difference,R104906,P0104906,C41115,4,data/settlements/2026-09-22.csv
+Exchange-rate difference,R122603,P0122603,C13314,3,data/settlements/2026-09-22.csv
+Exchange-rate difference,R129081,P0129081,C77968,15,data/settlements/2026-09-22.csv
+Exchange-rate difference,R162982,P0162982,C24394,7,data/settlements/2026-09-22.csv
+Exchange-rate difference,R164377,P0164377,C17239,19,data/settlements/2026-09-22.csv
+Exchange-rate difference,R168575,P0168575,C41011,11,data/settlements/2026-09-22.csv
+Exchange-rate difference,R172007,P0172007,C37767,7,data/settlements/2026-09-22.csv
+Exchange-rate difference,R174635,P0174635,C58662,10,data/settlements/2026-09-22.csv
+Exchange-rate difference,R180218,P0180218,C69414,15,data/settlements/2026-09-22.csv
+Exchange-rate difference,R212910,P0212910,C76965,21,data/settlements/2026-09-22.csv
+Exchange-rate difference,R214218,P0214218,C27937,19,data/settlements/2026-09-22.csv
+Exchange-rate difference,R228686,P0228686,C37844,20,data/settlements/2026-09-22.csv
+Exchange-rate difference,R248427,P0248427,C17043,18,data/settlements/2026-09-22.csv
+Exchange-rate difference,R267884,P0267884,C01965,8,data/settlements/2026-09-22.csv
+Exchange-rate difference,R283495,P0283495,C55489,3,data/settlements/2026-09-22.csv
+"Paid, not in ledger",M00035,P0300072,C02190,26382,data/settlements/2026-09-22.csv
+"Paid, not in ledger",M00046,P0300083,C27694,22653,data/settlements/2026-09-22.csv
+"Paid, not in ledger",M00131,P0300168,C39606,2323,data/settlements/2026-09-22.csv
+Exchange-rate difference,R000304,P0000304,C17322,26,data/settlements/2026-09-23.csv
+Exchange-rate difference,R009314,P0009314,C39165,12,data/settlements/2026-09-23.csv
+Exchange-rate difference,R035079,P0035079,C23429,22,data/settlements/2026-09-23.csv
+Exchange-rate difference,R040515,P0040515,C08397,7,data/settlements/2026-09-23.csv
+Exchange-rate difference,R053680,P0053680,C28105,27,data/settlements/2026-09-23.csv
+Exchange-rate difference,R057186,P0057186,C33377,5,data/settlements/2026-09-23.csv
+Exchange-rate difference,R061282,P0061282,C28065,17,data/settlements/2026-09-23.csv
+Exchange-rate difference,R108152,P0108152,C47285,3,data/settlements/2026-09-23.csv
+Exchange-rate difference,R125874,P0125874,C37966,3,data/settlements/2026-09-23.csv
+Exchange-rate difference,R132409,P0132409,C22571,12,data/settlements/2026-09-23.csv
+Exchange-rate difference,R145768,P0145768,C77046,24,data/settlements/2026-09-23.csv
+Exchange-rate difference,R147985,P0147985,C02435,23,data/settlements/2026-09-23.csv
+Exchange-rate difference,R159029,P0159029,C55939,18,data/settlements/2026-09-23.csv
+Exchange-rate difference,R166039,P0166039,C29830,14,data/settlements/2026-09-23.csv
+Exchange-rate difference,R189092,P0189092,C13549,3,data/settlements/2026-09-23.csv
+Exchange-rate difference,R194175,P0194175,C02129,19,data/settlements/2026-09-23.csv
+Exchange-rate difference,R295035,P0295035,C66503,4,data/settlements/2026-09-23.csv
+"Paid, not in ledger",M00020,P0300057,C05647,4688,data/settlements/2026-09-23.csv
+"Paid, not in ledger",M00121,P0300158,C05713,6715,data/settlements/2026-09-23.csv
+"Paid, not in ledger",M00124,P0300161,C74610,12856,data/settlements/2026-09-23.csv
+Exchange-rate difference,R011253,P0011253,C57673,10,data/settlements/2026-09-24.csv
+Exchange-rate difference,R015801,P0015801,C49964,15,data/settlements/2026-09-24.csv
+Exchange-rate difference,R020789,P0020789,C77997,10,data/settlements/2026-09-24.csv
+Exchange-rate difference,R023365,P0023365,C70121,20,data/settlements/2026-09-24.csv
+Exchange-rate difference,R029663,P0029663,C20346,14,data/settlements/2026-09-24.csv
+Exchange-rate difference,R040460,P0040460,C73491,14,data/settlements/2026-09-24.csv
+Exchange-rate difference,R045773,P0045773,C43197,24,data/settlements/2026-09-24.csv
+Exchange-rate difference,R046538,P0046538,C56960,18,data/settlements/2026-09-24.csv
+Exchange-rate difference,R048036,P0048036,C03661,4,data/settlements/2026-09-24.csv
+Exchange-rate difference,R052570,P0052570,C28095,30,data/settlements/2026-09-24.csv
+Exchange-rate difference,R071219,P0071219,C11214,1,data/settlements/2026-09-24.csv
+Exchange-rate difference,R087847,P0087847,C68296,30,data/settlements/2026-09-24.csv
+Exchange-rate difference,R093433,P0093433,C10929,21,data/settlements/2026-09-24.csv
+Exchange-rate difference,R118218,P0118218,C71527,23,data/settlements/2026-09-24.csv
+Exchange-rate difference,R142577,P0142577,C74192,4,data/settlements/2026-09-24.csv
+Exchange-rate difference,R165400,P0165400,C35152,19,data/settlements/2026-09-24.csv
+Exchange-rate difference,R172294,P0172294,C32854,1,data/settlements/2026-09-24.csv
+Exchange-rate difference,R180564,P0180564,C16583,12,data/settlements/2026-09-24.csv
+Exchange-rate difference,R182600,P0182600,C25887,25,data/settlements/2026-09-24.csv
+Exchange-rate difference,R200041,P0200041,C79098,28,data/settlements/2026-09-24.csv
+Exchange-rate difference,R208391,P0208391,C27279,2,data/settlements/2026-09-24.csv
+Exchange-rate difference,R212418,P0212418,C31686,25,data/settlements/2026-09-24.csv
+Exchange-rate difference,R215402,P0215402,C25640,28,data/settlements/2026-09-24.csv
+Exchange-rate difference,R238159,P0238159,C09804,16,data/settlements/2026-09-24.csv
+Exchange-rate difference,R263323,P0263323,C46282,16,data/settlements/2026-09-24.csv
+Exchange-rate difference,R275563,P0275563,C67662,2,data/settlements/2026-09-24.csv
+"Paid, not in ledger",M00056,P0300093,C37224,2016,data/settlements/2026-09-24.csv
+"Paid, not in ledger",M00130,P0300167,C61796,2401,data/settlements/2026-09-24.csv
+Exchange-rate difference,R001332,P0001332,C34483,7,data/settlements/2026-09-25.csv
+Exchange-rate difference,R034276,P0034276,C54677,3,data/settlements/2026-09-25.csv
+Exchange-rate difference,R066098,P0066098,C44537,5,data/settlements/2026-09-25.csv
+Exchange-rate difference,R120267,P0120267,C67852,25,data/settlements/2026-09-25.csv
+Exchange-rate difference,R125475,P0125475,C00244,10,data/settlements/2026-09-25.csv
+Exchange-rate difference,R135901,P0135901,C69093,14,data/settlements/2026-09-25.csv
+Exchange-rate difference,R142485,P0142485,C09484,26,data/settlements/2026-09-25.csv
+Exchange-rate difference,R148673,P0148673,C13385,8,data/settlements/2026-09-25.csv
+Exchange-rate difference,R155292,P0155292,C22480,5,data/settlements/2026-09-25.csv
+Exchange-rate difference,R170608,P0170608,C67194,26,data/settlements/2026-09-25.csv
+Exchange-rate difference,R190565,P0190565,C58884,28,data/settlements/2026-09-25.csv
+Exchange-rate difference,R200145,P0200145,C05497,18,data/settlements/2026-09-25.csv
+Exchange-rate difference,R200856,P0200856,C06866,20,data/settlements/2026-09-25.csv
+Exchange-rate difference,R226841,P0226841,C12312,9,data/settlements/2026-09-25.csv
+Exchange-rate difference,R236508,P0236508,C13945,8,data/settlements/2026-09-25.csv
+"Paid, not in ledger",M00102,P0300139,C50334,29058,data/settlements/2026-09-25.csv
+"Paid, not in ledger",M00160,P0300197,C15847,8342,data/settlements/2026-09-25.csv
+"Paid, not in ledger",M00176,P0300213,C24688,22403,data/settlements/2026-09-25.csv
+Exchange-rate difference,R003740,P0003740,C25873,4,data/settlements/2026-09-26.csv
+Exchange-rate difference,R005597,P0005597,C45121,28,data/settlements/2026-09-26.csv
+Exchange-rate difference,R007522,P0007522,C63618,10,data/settlements/2026-09-26.csv
+Exchange-rate difference,R054569,P0054569,C39111,26,data/settlements/2026-09-26.csv
+Exchange-rate difference,R060358,P0060358,C58647,28,data/settlements/2026-09-26.csv
+Exchange-rate difference,R079038,P0079038,C22966,27,data/settlements/2026-09-26.csv
+Exchange-rate difference,R081363,P0081363,C31731,7,data/settlements/2026-09-26.csv
+"Paid twice, recorded once",R098079,P0300023,C33780,10248,data/settlements/2026-09-26.csv
+Exchange-rate difference,R106489,P0106489,C06329,28,data/settlements/2026-09-26.csv
+Exchange-rate difference,R120562,P0120562,C78016,29,data/settlements/2026-09-26.csv
+Exchange-rate difference,R148108,P0148108,C04929,6,data/settlements/2026-09-26.csv
+Exchange-rate difference,R181422,P0181422,C35470,29,data/settlements/2026-09-26.csv
+Exchange-rate difference,R201180,P0201180,C40855,26,data/settlements/2026-09-26.csv
+Exchange-rate difference,R202223,P0202223,C12942,6,data/settlements/2026-09-26.csv
+Exchange-rate difference,R207343,P0207343,C52616,28,data/settlements/2026-09-26.csv
+Exchange-rate difference,R215347,P0215347,C35167,13,data/settlements/2026-09-26.csv
+Exchange-rate difference,R234175,P0234175,C35044,26,data/settlements/2026-09-26.csv
+Exchange-rate difference,R242429,P0242429,C07300,24,data/settlements/2026-09-26.csv
+Exchange-rate difference,R247889,P0247889,C21297,5,data/settlements/2026-09-26.csv
+Exchange-rate difference,R274995,P0274995,C06882,11,data/settlements/2026-09-26.csv
+Exchange-rate difference,R280945,P0280945,C27023,2,data/settlements/2026-09-26.csv
+"Paid, not in ledger",M00069,P0300106,C51301,28952,data/settlements/2026-09-26.csv
+"Paid, not in ledger",M00158,P0300195,C16865,21597,data/settlements/2026-09-26.csv
+"Paid, not in ledger",M00195,P0300232,C69656,27847,data/settlements/2026-09-26.csv
+Exchange-rate difference,R031511,P0031511,C68145,6,data/settlements/2026-09-27.csv
+Exchange-rate difference,R033862,P0033862,C62853,13,data/settlements/2026-09-27.csv
+Exchange-rate difference,R063116,P0063116,C22195,24,data/settlements/2026-09-27.csv
+Exchange-rate difference,R066176,P0066176,C43409,8,data/settlements/2026-09-27.csv
+Exchange-rate difference,R068310,P0068310,C74646,18,data/settlements/2026-09-27.csv
+Exchange-rate difference,R074839,P0074839,C64950,28,data/settlements/2026-09-27.csv
+Exchange-rate difference,R082845,P0082845,C39360,13,data/settlements/2026-09-27.csv
+Exchange-rate difference,R087312,P0087312,C45078,20,data/settlements/2026-09-27.csv
+Exchange-rate difference,R096959,P0096959,C15337,13,data/settlements/2026-09-27.csv
+Exchange-rate difference,R108762,P0108762,C07796,12,data/settlements/2026-09-27.csv
+Exchange-rate difference,R115530,P0115530,C71718,19,data/settlements/2026-09-27.csv
+Exchange-rate difference,R152234,P0152234,C56726,3,data/settlements/2026-09-27.csv
+Exchange-rate difference,R175295,P0175295,C42066,1,data/settlements/2026-09-27.csv
+Exchange-rate difference,R200438,P0200438,C43537,9,data/settlements/2026-09-27.csv
+Exchange-rate difference,R237706,P0237706,C72282,8,data/settlements/2026-09-27.csv
+Exchange-rate difference,R254826,P0254826,C24231,12,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00043,P0300080,C67561,7906,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00105,P0300142,C66755,28848,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00149,P0300186,C66984,16171,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00163,P0300200,C62492,20009,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00182,P0300219,C03584,18543,data/settlements/2026-09-27.csv
+"Paid, not in ledger",M00215,P0300252,C61156,11164,data/settlements/2026-09-27.csv
+Exchange-rate difference,R028431,P0028431,C66361,19,data/settlements/2026-09-28.csv
+Exchange-rate difference,R056606,P0056606,C06941,27,data/settlements/2026-09-28.csv
+Exchange-rate difference,R066814,P0066814,C27166,1,data/settlements/2026-09-28.csv
+Exchange-rate difference,R087450,P0087450,C45230,9,data/settlements/2026-09-28.csv
+Exchange-rate difference,R092809,P0092809,C06279,28,data/settlements/2026-09-28.csv
+Exchange-rate difference,R145574,P0145574,C10373,23,data/settlements/2026-09-28.csv
+Exchange-rate difference,R147052,P0147052,C12129,19,data/settlements/2026-09-28.csv
+Exchange-rate difference,R171750,P0171750,C71599,11,data/settlements/2026-09-28.csv
+Exchange-rate difference,R173290,P0173290,C45405,10,data/settlements/2026-09-28.csv
+Exchange-rate difference,R181519,P0181519,C27428,29,data/settlements/2026-09-28.csv
+Exchange-rate difference,R192151,P0192151,C72605,2,data/settlements/2026-09-28.csv
+Exchange-rate difference,R196536,P0196536,C33552,25,data/settlements/2026-09-28.csv
+Exchange-rate difference,R203378,P0203378,C18399,20,data/settlements/2026-09-28.csv
+Exchange-rate difference,R212258,P0212258,C66653,12,data/settlements/2026-09-28.csv
+Exchange-rate difference,R218238,P0218238,C58854,22,data/settlements/2026-09-28.csv
+Exchange-rate difference,R257922,P0257922,C38162,24,data/settlements/2026-09-28.csv
+Exchange-rate difference,R260227,P0260227,C42747,29,data/settlements/2026-09-28.csv
+Exchange-rate difference,R273013,P0273013,C50227,13,data/settlements/2026-09-28.csv
+Exchange-rate difference,R281110,P0281110,C17619,20,data/settlements/2026-09-28.csv
+"Paid, not in ledger",M00011,P0300048,C38161,2084,data/settlements/2026-09-28.csv
+"Paid, not in ledger",M00028,P0300065,C71254,7579,data/settlements/2026-09-28.csv
+"Paid, not in ledger",M00125,P0300162,C37324,9931,data/settlements/2026-09-28.csv
+"Paid, not in ledger",M00179,P0300216,C17989,5369,data/settlements/2026-09-28.csv
+Exchange-rate difference,R006110,P0006110,C76097,10,data/settlements/2026-09-29.csv
+Exchange-rate difference,R016639,P0016639,C51489,22,data/settlements/2026-09-29.csv
+Exchange-rate difference,R047505,P0047505,C13410,16,data/settlements/2026-09-29.csv
+Exchange-rate difference,R050282,P0050282,C11460,25,data/settlements/2026-09-29.csv
+Exchange-rate difference,R053080,P0053080,C66786,8,data/settlements/2026-09-29.csv
+Exchange-rate difference,R091863,P0091863,C43677,9,data/settlements/2026-09-29.csv
+Exchange-rate difference,R095768,P0095768,C73601,16,data/settlements/2026-09-29.csv
+Exchange-rate difference,R098547,P0098547,C39432,2,data/settlements/2026-09-29.csv
+Exchange-rate difference,R099830,P0099830,C46157,12,data/settlements/2026-09-29.csv
+Exchange-rate difference,R106801,P0106801,C37102,13,data/settlements/2026-09-29.csv
+Exchange-rate difference,R118903,P0118903,C17283,3,data/settlements/2026-09-29.csv
+Exchange-rate difference,R132022,P0132022,C67739,15,data/settlements/2026-09-29.csv
+Exchange-rate difference,R137239,P0137239,C47534,1,data/settlements/2026-09-29.csv
+Exchange-rate difference,R148003,P0148003,C70916,15,data/settlements/2026-09-29.csv
+Exchange-rate difference,R149172,P0149172,C31532,1,data/settlements/2026-09-29.csv
+Exchange-rate difference,R179671,P0179671,C19147,20,data/settlements/2026-09-29.csv
+Exchange-rate difference,R201685,P0201685,C76581,5,data/settlements/2026-09-29.csv
+Exchange-rate difference,R209703,P0209703,C04553,21,data/settlements/2026-09-29.csv
+Exchange-rate difference,R211590,P0211590,C26083,5,data/settlements/2026-09-29.csv
+Exchange-rate difference,R218082,P0218082,C52836,14,data/settlements/2026-09-29.csv
+Exchange-rate difference,R234414,P0234414,C68320,26,data/settlements/2026-09-29.csv
+Exchange-rate difference,R249434,P0249434,C37676,10,data/settlements/2026-09-29.csv
+Exchange-rate difference,R263460,P0263460,C65349,23,data/settlements/2026-09-29.csv
+Exchange-rate difference,R266990,P0266990,C12962,5,data/settlements/2026-09-29.csv
+"Paid, not in ledger",M00063,P0300100,C36439,610,data/settlements/2026-09-29.csv
+"Paid, not in ledger",M00071,P0300108,C14491,6936,data/settlements/2026-09-29.csv
+"Paid, not in ledger",M00142,P0300179,C21143,20805,data/settlements/2026-09-29.csv
+"Paid, not in ledger",M00183,P0300220,C15301,19617,data/settlements/2026-09-29.csv
+Exchange-rate difference,R004278,P0004278,C14756,3,data/settlements/2026-09-30.csv
+Exchange-rate difference,R004793,P0004793,C27252,8,data/settlements/2026-09-30.csv
+Exchange-rate difference,R013414,P0013414,C32882,18,data/settlements/2026-09-30.csv
+Exchange-rate difference,R028995,P0028995,C14885,21,data/settlements/2026-09-30.csv
+Exchange-rate difference,R032112,P0032112,C68004,16,data/settlements/2026-09-30.csv
+Exchange-rate difference,R063445,P0063445,C69858,5,data/settlements/2026-09-30.csv
+Exchange-rate difference,R081348,P0081348,C35513,26,data/settlements/2026-09-30.csv
+Exchange-rate difference,R086128,P0086128,C08080,14,data/settlements/2026-09-30.csv
+Exchange-rate difference,R087029,P0087029,C45545,26,data/settlements/2026-09-30.csv
+Exchange-rate difference,R089284,P0089284,C51639,9,data/settlements/2026-09-30.csv
+Exchange-rate difference,R099209,P0099209,C31288,15,data/settlements/2026-09-30.csv
+Exchange-rate difference,R104338,P0104338,C29541,14,data/settlements/2026-09-30.csv
+Exchange-rate difference,R110872,P0110872,C23515,30,data/settlements/2026-09-30.csv
+Exchange-rate difference,R114283,P0114283,C70502,29,data/settlements/2026-09-30.csv
+Exchange-rate difference,R145437,P0145437,C16650,22,data/settlements/2026-09-30.csv
+Exchange-rate difference,R149204,P0149204,C03960,10,data/settlements/2026-09-30.csv
+Exchange-rate difference,R165280,P0165280,C77233,28,data/settlements/2026-09-30.csv
+Exchange-rate difference,R182284,P0182284,C06502,20,data/settlements/2026-09-30.csv
+Exchange-rate difference,R195113,P0195113,C09394,11,data/settlements/2026-09-30.csv
+Exchange-rate difference,R198788,P0198788,C58881,5,data/settlements/2026-09-30.csv
+Exchange-rate difference,R200779,P0200779,C28274,14,data/settlements/2026-09-30.csv
+Exchange-rate difference,R209187,P0209187,C45450,20,data/settlements/2026-09-30.csv
+Exchange-rate difference,R210367,P0210367,C56101,19,data/settlements/2026-09-30.csv
+Exchange-rate difference,R215005,P0215005,C55832,11,data/settlements/2026-09-30.csv
+Exchange-rate difference,R223534,P0223534,C13328,3,data/settlements/2026-09-30.csv
+Exchange-rate difference,R246149,P0246149,C56967,7,data/settlements/2026-09-30.csv
+"Paid twice, recorded once",R255973,P0300028,C46651,21808,data/settlements/2026-09-30.csv
+Exchange-rate difference,R270335,P0270335,C49385,29,data/settlements/2026-09-30.csv
+Exchange-rate difference,R272588,P0272588,C75538,30,data/settlements/2026-09-30.csv
+Exchange-rate difference,R276932,P0276932,C45000,22,data/settlements/2026-09-30.csv
+"Paid, not in ledger",M00047,P0300084,C35285,18303,data/settlements/2026-09-30.csv
+"Paid, not in ledger",M00091,P0300128,C55567,21297,data/settlements/2026-09-30.csv
+"Paid, not in ledger",M00094,P0300131,C71732,2621,data/settlements/2026-09-30.csv
+"Paid, not in ledger",M00101,P0300138,C25065,11946,data/settlements/2026-09-30.csv
+Exchange-rate difference,R035273,P0035273,C13286,18,data/settlements/2026-10-01.csv
+Exchange-rate difference,R044293,P0044293,C34847,27,data/settlements/2026-10-01.csv
+Exchange-rate difference,R044496,P0044496,C03988,12,data/settlements/2026-10-01.csv
+Exchange-rate difference,R047699,P0047699,C55713,11,data/settlements/2026-10-01.csv
+Exchange-rate difference,R055735,P0055735,C01899,20,data/settlements/2026-10-01.csv
+Exchange-rate difference,R088449,P0088449,C20777,9,data/settlements/2026-10-01.csv
+Exchange-rate difference,R094568,P0094568,C09180,13,data/settlements/2026-10-01.csv
+Exchange-rate difference,R104849,P0104849,C03591,10,data/settlements/2026-10-01.csv
+Exchange-rate difference,R116730,P0116730,C20268,9,data/settlements/2026-10-01.csv
+Exchange-rate difference,R127821,P0127821,C21267,17,data/settlements/2026-10-01.csv
+Exchange-rate difference,R133300,P0133300,C60264,26,data/settlements/2026-10-01.csv
+Exchange-rate difference,R136359,P0136359,C45855,29,data/settlements/2026-10-01.csv
+Exchange-rate difference,R138666,P0138666,C19282,27,data/settlements/2026-10-01.csv
+Exchange-rate difference,R146268,P0146268,C29991,19,data/settlements/2026-10-01.csv
+Exchange-rate difference,R215148,P0215148,C61960,10,data/settlements/2026-10-01.csv
+Exchange-rate difference,R220754,P0220754,C79803,10,data/settlements/2026-10-01.csv
+Exchange-rate difference,R226417,P0226417,C62406,25,data/settlements/2026-10-01.csv
+Exchange-rate difference,R230437,P0230437,C25890,14,data/settlements/2026-10-01.csv
+Exchange-rate difference,R254284,P0254284,C32351,19,data/settlements/2026-10-01.csv
+Exchange-rate difference,R276654,P0276654,C46454,17,data/settlements/2026-10-01.csv
+"Paid, not in ledger",M00032,P0300069,C76073,17001,data/settlements/2026-10-01.csv
+"Paid, not in ledger",M00061,P0300098,C13308,12779,data/settlements/2026-10-01.csv
+"Paid, not in ledger",M00218,P0300255,C73689,27566,data/settlements/2026-10-01.csv
+Exchange-rate difference,R014530,P0014530,C03444,24,data/settlements/2026-10-02.csv
+Exchange-rate difference,R033489,P0033489,C79870,30,data/settlements/2026-10-02.csv
+Exchange-rate difference,R046051,P0046051,C63062,27,data/settlements/2026-10-02.csv
+Exchange-rate difference,R050187,P0050187,C59437,7,data/settlements/2026-10-02.csv
+Exchange-rate difference,R063016,P0063016,C09320,1,data/settlements/2026-10-02.csv
+Exchange-rate difference,R067716,P0067716,C48633,13,data/settlements/2026-10-02.csv
+Exchange-rate difference,R093916,P0093916,C22187,22,data/settlements/2026-10-02.csv
+Exchange-rate difference,R094185,P0094185,C63160,20,data/settlements/2026-10-02.csv
+Exchange-rate difference,R097761,P0097761,C12846,28,data/settlements/2026-10-02.csv
+Exchange-rate difference,R118096,P0118096,C73636,9,data/settlements/2026-10-02.csv
+Exchange-rate difference,R150966,P0150966,C15748,11,data/settlements/2026-10-02.csv
+Exchange-rate difference,R158756,P0158756,C30216,25,data/settlements/2026-10-02.csv
+Exchange-rate difference,R174569,P0174569,C49240,23,data/settlements/2026-10-02.csv
+Exchange-rate difference,R175097,P0175097,C71711,6,data/settlements/2026-10-02.csv
+Exchange-rate difference,R177074,P0177074,C14780,8,data/settlements/2026-10-02.csv
+Exchange-rate difference,R180071,P0180071,C09446,12,data/settlements/2026-10-02.csv
+Exchange-rate difference,R182900,P0182900,C44667,28,data/settlements/2026-10-02.csv
+Exchange-rate difference,R198036,P0198036,C65945,14,data/settlements/2026-10-02.csv
+Exchange-rate difference,R210700,P0210700,C62384,6,data/settlements/2026-10-02.csv
+Exchange-rate difference,R227038,P0227038,C13799,29,data/settlements/2026-10-02.csv
+Exchange-rate difference,R258710,P0258710,C25980,21,data/settlements/2026-10-02.csv
+Exchange-rate difference,R278531,P0278531,C62663,14,data/settlements/2026-10-02.csv
+"Paid, not in ledger",M00044,P0300081,C48502,8623,data/settlements/2026-10-02.csv
+Exchange-rate difference,R011428,P0011428,C28709,6,data/settlements/2026-10-03.csv
+Exchange-rate difference,R025458,P0025458,C27747,15,data/settlements/2026-10-03.csv
+Exchange-rate difference,R028944,P0028944,C44930,26,data/settlements/2026-10-03.csv
+Exchange-rate difference,R034998,P0034998,C71615,9,data/settlements/2026-10-03.csv
+Exchange-rate difference,R059141,P0059141,C75913,27,data/settlements/2026-10-03.csv
+Exchange-rate difference,R059260,P0059260,C12757,26,data/settlements/2026-10-03.csv
+Exchange-rate difference,R089685,P0089685,C55102,10,data/settlements/2026-10-03.csv
+Exchange-rate difference,R095782,P0095782,C12844,9,data/settlements/2026-10-03.csv
+"Paid twice, recorded once",R095942,P0300011,C56201,8736,data/settlements/2026-10-03.csv
+Exchange-rate difference,R109966,P0109966,C06254,27,data/settlements/2026-10-03.csv
+"Paid twice, recorded once",R120769,P0300031,C10730,20423,data/settlements/2026-10-03.csv
+Exchange-rate difference,R129633,P0129633,C22468,22,data/settlements/2026-10-03.csv
+Exchange-rate difference,R157926,P0157926,C49063,30,data/settlements/2026-10-03.csv
+Exchange-rate difference,R169814,P0169814,C24587,18,data/settlements/2026-10-03.csv
+Exchange-rate difference,R185804,P0185804,C03593,16,data/settlements/2026-10-03.csv
+Exchange-rate difference,R197006,P0197006,C65921,9,data/settlements/2026-10-03.csv
+Exchange-rate difference,R201072,P0201072,C79076,29,data/settlements/2026-10-03.csv
+Exchange-rate difference,R206929,P0206929,C71802,19,data/settlements/2026-10-03.csv
+Exchange-rate difference,R208124,P0208124,C56240,23,data/settlements/2026-10-03.csv
+Exchange-rate difference,R228484,P0228484,C55448,18,data/settlements/2026-10-03.csv
+Exchange-rate difference,R241936,P0241936,C75273,17,data/settlements/2026-10-03.csv
+Exchange-rate difference,R247972,P0247972,C28472,4,data/settlements/2026-10-03.csv
+Exchange-rate difference,R271648,P0271648,C41083,17,data/settlements/2026-10-03.csv
+Exchange-rate difference,R290084,P0290084,C06445,2,data/settlements/2026-10-03.csv
+"Paid, not in ledger",M00193,P0300230,C02723,13893,data/settlements/2026-10-03.csv
+Exchange-rate difference,R005031,P0005031,C51277,12,data/settlements/2026-10-04.csv
+Exchange-rate difference,R008010,P0008010,C75229,28,data/settlements/2026-10-04.csv
+Exchange-rate difference,R013268,P0013268,C78355,1,data/settlements/2026-10-04.csv
+Exchange-rate difference,R025711,P0025711,C11652,15,data/settlements/2026-10-04.csv
+Exchange-rate difference,R031159,P0031159,C40022,12,data/settlements/2026-10-04.csv
+Exchange-rate difference,R033826,P0033826,C51358,27,data/settlements/2026-10-04.csv
+Exchange-rate difference,R051952,P0051952,C34890,26,data/settlements/2026-10-04.csv
+Exchange-rate difference,R077527,P0077527,C71620,14,data/settlements/2026-10-04.csv
+Exchange-rate difference,R082357,P0082357,C62183,23,data/settlements/2026-10-04.csv
+Exchange-rate difference,R106135,P0106135,C47922,14,data/settlements/2026-10-04.csv
+Exchange-rate difference,R109707,P0109707,C65080,20,data/settlements/2026-10-04.csv
+Exchange-rate difference,R136491,P0136491,C22515,17,data/settlements/2026-10-04.csv
+Exchange-rate difference,R138673,P0138673,C10964,23,data/settlements/2026-10-04.csv
+Exchange-rate difference,R149436,P0149436,C12386,9,data/settlements/2026-10-04.csv
+Exchange-rate difference,R154660,P0154660,C39075,23,data/settlements/2026-10-04.csv
+Exchange-rate difference,R168881,P0168881,C35703,28,data/settlements/2026-10-04.csv
+Exchange-rate difference,R194040,P0194040,C72877,19,data/settlements/2026-10-04.csv
+Exchange-rate difference,R195609,P0195609,C09312,8,data/settlements/2026-10-04.csv
+Exchange-rate difference,R227164,P0227164,C62203,12,data/settlements/2026-10-04.csv
+Exchange-rate difference,R233408,P0233408,C34613,22,data/settlements/2026-10-04.csv
+Exchange-rate difference,R235978,P0235978,C27340,25,data/settlements/2026-10-04.csv
+Exchange-rate difference,R287784,P0287784,C34213,27,data/settlements/2026-10-04.csv
+Exchange-rate difference,R295016,P0295016,C66117,22,data/settlements/2026-10-04.csv
+Exchange-rate difference,R002803,P0002803,C36849,26,data/settlements/2026-10-05.csv
+Exchange-rate difference,R005251,P0005251,C09254,18,data/settlements/2026-10-05.csv
+Exchange-rate difference,R007626,P0007626,C70812,20,data/settlements/2026-10-05.csv
+Exchange-rate difference,R010077,P0010077,C55472,24,data/settlements/2026-10-05.csv
+Exchange-rate difference,R020030,P0020030,C70505,5,data/settlements/2026-10-05.csv
+Exchange-rate difference,R024112,P0024112,C22400,6,data/settlements/2026-10-05.csv
+Exchange-rate difference,R034898,P0034898,C63115,4,data/settlements/2026-10-05.csv
+Exchange-rate difference,R047745,P0047745,C29556,13,data/settlements/2026-10-05.csv
+"Paid twice, recorded once",R057289,P0300005,C43704,26692,data/settlements/2026-10-05.csv
+Exchange-rate difference,R059482,P0059482,C67626,2,data/settlements/2026-10-05.csv
+Exchange-rate difference,R068298,P0068298,C52876,26,data/settlements/2026-10-05.csv
+Exchange-rate difference,R076182,P0076182,C15714,21,data/settlements/2026-10-05.csv
+Exchange-rate difference,R091280,P0091280,C47032,6,data/settlements/2026-10-05.csv
+Exchange-rate difference,R120046,P0120046,C35737,27,data/settlements/2026-10-05.csv
+Exchange-rate difference,R124289,P0124289,C44098,8,data/settlements/2026-10-05.csv
+Exchange-rate difference,R128161,P0128161,C42902,7,data/settlements/2026-10-05.csv
+Exchange-rate difference,R146757,P0146757,C47423,23,data/settlements/2026-10-05.csv
+Exchange-rate difference,R156386,P0156386,C04818,19,data/settlements/2026-10-05.csv
+Exchange-rate difference,R167617,P0167617,C42083,20,data/settlements/2026-10-05.csv
+Exchange-rate difference,R183787,P0183787,C03454,28,data/settlements/2026-10-05.csv
+Exchange-rate difference,R184014,P0184014,C21231,12,data/settlements/2026-10-05.csv
+Exchange-rate difference,R186533,P0186533,C00692,16,data/settlements/2026-10-05.csv
+Exchange-rate difference,R216875,P0216875,C54812,28,data/settlements/2026-10-05.csv
+Exchange-rate difference,R217114,P0217114,C04387,20,data/settlements/2026-10-05.csv
+Exchange-rate difference,R221457,P0221457,C26237,14,data/settlements/2026-10-05.csv
+Exchange-rate difference,R224985,P0224985,C46242,6,data/settlements/2026-10-05.csv
+Exchange-rate difference,R234733,P0234733,C29190,20,data/settlements/2026-10-05.csv
+Exchange-rate difference,R246087,P0246087,C55739,9,data/settlements/2026-10-05.csv
+Exchange-rate difference,R251275,P0251275,C66547,28,data/settlements/2026-10-05.csv
+Exchange-rate difference,R252236,P0252236,C31091,25,data/settlements/2026-10-05.csv
+Exchange-rate difference,R260270,P0260270,C57134,28,data/settlements/2026-10-05.csv
+Exchange-rate difference,R264763,P0264763,C55386,6,data/settlements/2026-10-05.csv
+Exchange-rate difference,R274568,P0274568,C25289,22,data/settlements/2026-10-05.csv
+Exchange-rate difference,R285602,P0285602,C03990,18,data/settlements/2026-10-05.csv
+Exchange-rate difference,R287944,P0287944,C01180,5,data/settlements/2026-10-05.csv
+Exchange-rate difference,R292127,P0292127,C23574,25,data/settlements/2026-10-05.csv
+"Paid, not in ledger",M00009,P0300046,C01773,14944,data/settlements/2026-10-05.csv
+"Paid, not in ledger",M00030,P0300067,C07148,5087,data/settlements/2026-10-05.csv
+"Paid, not in ledger",M00127,P0300164,C04313,10405,data/settlements/2026-10-05.csv
+"Paid, not in ledger",M00129,P0300166,C15676,3913,data/settlements/2026-10-05.csv
+"Paid, not in ledger",M00203,P0300240,C57108,20443,data/settlements/2026-10-05.csv
+Exchange-rate difference,R048866,P0048866,C05483,11,data/settlements/2026-10-06.csv
+Exchange-rate difference,R049079,P0049079,C04496,16,data/settlements/2026-10-06.csv
+Exchange-rate difference,R072592,P0072592,C00458,12,data/settlements/2026-10-06.csv
+Exchange-rate difference,R079176,P0079176,C09100,22,data/settlements/2026-10-06.csv
+Exchange-rate difference,R092912,P0092912,C09965,18,data/settlements/2026-10-06.csv
+Exchange-rate difference,R099955,P0099955,C65324,4,data/settlements/2026-10-06.csv
+Exchange-rate difference,R111807,P0111807,C69316,4,data/settlements/2026-10-06.csv
+Exchange-rate difference,R126916,P0126916,C79955,12,data/settlements/2026-10-06.csv
+Exchange-rate difference,R132086,P0132086,C12790,24,data/settlements/2026-10-06.csv
+Exchange-rate difference,R133653,P0133653,C01637,11,data/settlements/2026-10-06.csv
+Exchange-rate difference,R158078,P0158078,C43936,12,data/settlements/2026-10-06.csv
+Exchange-rate difference,R170453,P0170453,C08876,20,data/settlements/2026-10-06.csv
+Exchange-rate difference,R184037,P0184037,C78277,23,data/settlements/2026-10-06.csv
+Exchange-rate difference,R201663,P0201663,C47977,2,data/settlements/2026-10-06.csv
+Exchange-rate difference,R206349,P0206349,C65103,24,data/settlements/2026-10-06.csv
+Exchange-rate difference,R232151,P0232151,C56455,24,data/settlements/2026-10-06.csv
+Exchange-rate difference,R244471,P0244471,C36495,6,data/settlements/2026-10-06.csv
+Exchange-rate difference,R248699,P0248699,C66860,14,data/settlements/2026-10-06.csv
+"Paid twice, recorded once",R265769,P0300029,C67948,16907,data/settlements/2026-10-06.csv
+Exchange-rate difference,R268442,P0268442,C49458,14,data/settlements/2026-10-06.csv
+Exchange-rate difference,R271741,P0271741,C75657,20,data/settlements/2026-10-06.csv
+Exchange-rate difference,R273089,P0273089,C70151,24,data/settlements/2026-10-06.csv
+Exchange-rate difference,R275530,P0275530,C28836,12,data/settlements/2026-10-06.csv
+Exchange-rate difference,R277340,P0277340,C10775,8,data/settlements/2026-10-06.csv
+"Paid, not in ledger",M00001,P0300038,C70741,1149,data/settlements/2026-10-06.csv
+"Paid, not in ledger",M00018,P0300055,C66151,26248,data/settlements/2026-10-06.csv
+"Paid, not in ledger",M00076,P0300113,C64840,26985,data/settlements/2026-10-06.csv
+Exchange-rate difference,R014120,P0014120,C05215,25,data/settlements/2026-10-07.csv
+Exchange-rate difference,R034985,P0034985,C10540,23,data/settlements/2026-10-07.csv
+Exchange-rate difference,R051869,P0051869,C64580,13,data/settlements/2026-10-07.csv
+Exchange-rate difference,R064349,P0064349,C53812,25,data/settlements/2026-10-07.csv
+Exchange-rate difference,R073717,P0073717,C29586,3,data/settlements/2026-10-07.csv
+Exchange-rate difference,R078748,P0078748,C31283,28,data/settlements/2026-10-07.csv
+Exchange-rate difference,R089415,P0089415,C36735,25,data/settlements/2026-10-07.csv
+Exchange-rate difference,R103646,P0103646,C42159,17,data/settlements/2026-10-07.csv
+Exchange-rate difference,R137060,P0137060,C41186,17,data/settlements/2026-10-07.csv
+Exchange-rate difference,R145901,P0145901,C39997,5,data/settlements/2026-10-07.csv
+Exchange-rate difference,R148398,P0148398,C52128,6,data/settlements/2026-10-07.csv
+Exchange-rate difference,R171615,P0171615,C24164,20,data/settlements/2026-10-07.csv
+Exchange-rate difference,R175013,P0175013,C47334,8,data/settlements/2026-10-07.csv
+Exchange-rate difference,R211094,P0211094,C21557,26,data/settlements/2026-10-07.csv
+Exchange-rate difference,R212303,P0212303,C59372,25,data/settlements/2026-10-07.csv
+"Paid twice, recorded once",R212764,P0300015,C63728,22605,data/settlements/2026-10-07.csv
+Exchange-rate difference,R220634,P0220634,C39416,5,data/settlements/2026-10-07.csv
+Exchange-rate difference,R224573,P0224573,C56094,18,data/settlements/2026-10-07.csv
+Exchange-rate difference,R225502,P0225502,C64666,11,data/settlements/2026-10-07.csv
+Exchange-rate difference,R230497,P0230497,C22744,22,data/settlements/2026-10-07.csv
+Exchange-rate difference,R232620,P0232620,C70686,3,data/settlements/2026-10-07.csv
+Exchange-rate difference,R269257,P0269257,C48350,26,data/settlements/2026-10-07.csv
+Exchange-rate difference,R285377,P0285377,C37800,26,data/settlements/2026-10-07.csv
+Exchange-rate difference,R286094,P0286094,C40713,20,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00004,P0300041,C04321,19316,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00021,P0300058,C53152,9960,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00038,P0300075,C66700,21200,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00049,P0300086,C30850,10050,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00108,P0300145,C50980,12597,data/settlements/2026-10-07.csv
+"Paid, not in ledger",M00198,P0300235,C43387,8463,data/settlements/2026-10-07.csv
+Exchange-rate difference,R015658,P0015658,C07415,15,data/settlements/2026-10-08.csv
+Exchange-rate difference,R018632,P0018632,C23583,17,data/settlements/2026-10-08.csv
+Exchange-rate difference,R059217,P0059217,C59224,2,data/settlements/2026-10-08.csv
+Exchange-rate difference,R070098,P0070098,C12876,16,data/settlements/2026-10-08.csv
+Exchange-rate difference,R093306,P0093306,C10204,14,data/settlements/2026-10-08.csv
+Exchange-rate difference,R102366,P0102366,C31498,29,data/settlements/2026-10-08.csv
+Exchange-rate difference,R127091,P0127091,C42919,12,data/settlements/2026-10-08.csv
+Exchange-rate difference,R135170,P0135170,C00342,4,data/settlements/2026-10-08.csv
+Exchange-rate difference,R151277,P0151277,C19328,1,data/settlements/2026-10-08.csv
+Exchange-rate difference,R172617,P0172617,C57280,9,data/settlements/2026-10-08.csv
+Exchange-rate difference,R174416,P0174416,C13639,25,data/settlements/2026-10-08.csv
+Exchange-rate difference,R181328,P0181328,C24881,8,data/settlements/2026-10-08.csv
+Exchange-rate difference,R186523,P0186523,C61604,2,data/settlements/2026-10-08.csv
+Exchange-rate difference,R236485,P0236485,C61688,19,data/settlements/2026-10-08.csv
+Exchange-rate difference,R242488,P0242488,C29960,11,data/settlements/2026-10-08.csv
+Exchange-rate difference,R245705,P0245705,C34434,21,data/settlements/2026-10-08.csv
+Exchange-rate difference,R252232,P0252232,C79088,2,data/settlements/2026-10-08.csv
+Exchange-rate difference,R252307,P0252307,C35988,3,data/settlements/2026-10-08.csv
+Exchange-rate difference,R256491,P0256491,C73336,5,data/settlements/2026-10-08.csv
+Exchange-rate difference,R266909,P0266909,C52148,3,data/settlements/2026-10-08.csv
+Exchange-rate difference,R268701,P0268701,C41712,16,data/settlements/2026-10-08.csv
+Exchange-rate difference,R279877,P0279877,C24258,13,data/settlements/2026-10-08.csv
+"Paid, not in ledger",M00023,P0300060,C69702,24347,data/settlements/2026-10-08.csv
+"Paid, not in ledger",M00078,P0300115,C42298,4652,data/settlements/2026-10-08.csv
+"Paid, not in ledger",M00172,P0300209,C30089,9911,data/settlements/2026-10-08.csv
+"Paid, not in ledger",M00196,P0300233,C65681,27385,data/settlements/2026-10-08.csv
+Exchange-rate difference,R010830,P0010830,C65755,16,data/settlements/2026-10-09.csv
+Exchange-rate difference,R031868,P0031868,C13662,1,data/settlements/2026-10-09.csv
+Exchange-rate difference,R042428,P0042428,C63624,6,data/settlements/2026-10-09.csv
+Exchange-rate difference,R070476,P0070476,C63431,13,data/settlements/2026-10-09.csv
+Exchange-rate difference,R076500,P0076500,C29746,2,data/settlements/2026-10-09.csv
+Exchange-rate difference,R077954,P0077954,C69151,27,data/settlements/2026-10-09.csv
+Exchange-rate difference,R090229,P0090229,C30898,17,data/settlements/2026-10-09.csv
+Exchange-rate difference,R100252,P0100252,C74098,11,data/settlements/2026-10-09.csv
+Exchange-rate difference,R111061,P0111061,C60805,1,data/settlements/2026-10-09.csv
+Exchange-rate difference,R136272,P0136272,C39887,11,data/settlements/2026-10-09.csv
+Exchange-rate difference,R158929,P0158929,C73029,23,data/settlements/2026-10-09.csv
+Exchange-rate difference,R168175,P0168175,C50620,10,data/settlements/2026-10-09.csv
+Exchange-rate difference,R176435,P0176435,C12937,7,data/settlements/2026-10-09.csv
+Exchange-rate difference,R190322,P0190322,C67934,22,data/settlements/2026-10-09.csv
+Exchange-rate difference,R190834,P0190834,C23106,12,data/settlements/2026-10-09.csv
+"Paid twice, recorded once",R192719,P0300014,C71882,1490,data/settlements/2026-10-09.csv
+Exchange-rate difference,R192832,P0192832,C64718,30,data/settlements/2026-10-09.csv
+Exchange-rate difference,R200004,P0200004,C75000,13,data/settlements/2026-10-09.csv
+Exchange-rate difference,R201159,P0201159,C18858,2,data/settlements/2026-10-09.csv
+Exchange-rate difference,R266918,P0266918,C24091,14,data/settlements/2026-10-09.csv
+"Paid, not in ledger",M00000,P0300037,C73242,13319,data/settlements/2026-10-09.csv
+Exchange-rate difference,R003031,P0003031,C42258,7,data/settlements/2026-10-10.csv
+Exchange-rate difference,R005399,P0005399,C42008,8,data/settlements/2026-10-10.csv
+Exchange-rate difference,R008358,P0008358,C43731,29,data/settlements/2026-10-10.csv
+Exchange-rate difference,R023862,P0023862,C48764,2,data/settlements/2026-10-10.csv
+Exchange-rate difference,R047216,P0047216,C44141,18,data/settlements/2026-10-10.csv
+Exchange-rate difference,R063148,P0063148,C63785,16,data/settlements/2026-10-10.csv
+Exchange-rate difference,R080932,P0080932,C01992,27,data/settlements/2026-10-10.csv
+Exchange-rate difference,R099002,P0099002,C66878,3,data/settlements/2026-10-10.csv
+"Paid twice, recorded once",R105190,P0300033,C46718,24356,data/settlements/2026-10-10.csv
+Exchange-rate difference,R127466,P0127466,C28240,13,data/settlements/2026-10-10.csv
+Exchange-rate difference,R145704,P0145704,C55804,26,data/settlements/2026-10-10.csv
+Exchange-rate difference,R146791,P0146791,C45977,13,data/settlements/2026-10-10.csv
+Exchange-rate difference,R158987,P0158987,C07197,29,data/settlements/2026-10-10.csv
+Exchange-rate difference,R160362,P0160362,C69615,15,data/settlements/2026-10-10.csv
+Exchange-rate difference,R187234,P0187234,C59467,18,data/settlements/2026-10-10.csv
+Exchange-rate difference,R193498,P0193498,C33108,10,data/settlements/2026-10-10.csv
+Exchange-rate difference,R194791,P0194791,C25625,14,data/settlements/2026-10-10.csv
+Exchange-rate difference,R212257,P0212257,C74938,10,data/settlements/2026-10-10.csv
+Exchange-rate difference,R213627,P0213627,C11454,1,data/settlements/2026-10-10.csv
+Exchange-rate difference,R224548,P0224548,C64890,14,data/settlements/2026-10-10.csv
+Exchange-rate difference,R230734,P0230734,C71983,13,data/settlements/2026-10-10.csv
+Exchange-rate difference,R243995,P0243995,C10417,22,data/settlements/2026-10-10.csv
+Exchange-rate difference,R007670,P0007670,C43286,18,data/settlements/2026-10-11.csv
+Exchange-rate difference,R037424,P0037424,C71556,1,data/settlements/2026-10-11.csv
+Exchange-rate difference,R038950,P0038950,C68493,22,data/settlements/2026-10-11.csv
+Exchange-rate difference,R053920,P0053920,C64627,18,data/settlements/2026-10-11.csv
+Exchange-rate difference,R095023,P0095023,C44092,1,data/settlements/2026-10-11.csv
+Exchange-rate difference,R133693,P0133693,C44411,29,data/settlements/2026-10-11.csv
+"Paid twice, recorded once",R139372,P0300006,C25331,27580,data/settlements/2026-10-11.csv
+Exchange-rate difference,R156727,P0156727,C56916,16,data/settlements/2026-10-11.csv
+Exchange-rate difference,R175835,P0175835,C75237,5,data/settlements/2026-10-11.csv
+Exchange-rate difference,R178854,P0178854,C33929,27,data/settlements/2026-10-11.csv
+Exchange-rate difference,R181933,P0181933,C22216,4,data/settlements/2026-10-11.csv
+Exchange-rate difference,R210265,P0210265,C60920,26,data/settlements/2026-10-11.csv
+Exchange-rate difference,R216728,P0216728,C34555,13,data/settlements/2026-10-11.csv
+Exchange-rate difference,R233865,P0233865,C29072,26,data/settlements/2026-10-11.csv
+Exchange-rate difference,R246147,P0246147,C71806,20,data/settlements/2026-10-11.csv
+"Paid twice, recorded once",R251295,P0300020,C20330,11903,data/settlements/2026-10-11.csv
+Exchange-rate difference,R259246,P0259246,C25998,15,data/settlements/2026-10-11.csv
+"Paid twice, recorded once",R265636,P0300035,C50591,1876,data/settlements/2026-10-11.csv
+Exchange-rate difference,R271379,P0271379,C34998,21,data/settlements/2026-10-11.csv
+Exchange-rate difference,R278154,P0278154,C33824,17,data/settlements/2026-10-11.csv
+"Paid, not in ledger",M00057,P0300094,C21177,11077,data/settlements/2026-10-11.csv
+"Paid, not in ledger",M00074,P0300111,C37918,8965,data/settlements/2026-10-11.csv
+"Paid, not in ledger",M00139,P0300176,C78973,4882,data/settlements/2026-10-11.csv
+"Paid, not in ledger",M00161,P0300198,C10985,9597,data/settlements/2026-10-11.csv
+Exchange-rate difference,R002938,P0002938,C63413,2,data/settlements/2026-10-12.csv
+Exchange-rate difference,R016225,P0016225,C00964,2,data/settlements/2026-10-12.csv
+Exchange-rate difference,R050244,P0050244,C08729,3,data/settlements/2026-10-12.csv
+Exchange-rate difference,R058265,P0058265,C18197,25,data/settlements/2026-10-12.csv
+Exchange-rate difference,R071007,P0071007,C13735,23,data/settlements/2026-10-12.csv
+Exchange-rate difference,R103991,P0103991,C06679,11,data/settlements/2026-10-12.csv
+Exchange-rate difference,R125176,P0125176,C46692,3,data/settlements/2026-10-12.csv
+Exchange-rate difference,R144894,P0144894,C27123,8,data/settlements/2026-10-12.csv
+Exchange-rate difference,R168142,P0168142,C40357,13,data/settlements/2026-10-12.csv
+Exchange-rate difference,R189178,P0189178,C43468,25,data/settlements/2026-10-12.csv
+Exchange-rate difference,R200899,P0200899,C50850,12,data/settlements/2026-10-12.csv
+Exchange-rate difference,R240456,P0240456,C05467,19,data/settlements/2026-10-12.csv
+Exchange-rate difference,R246544,P0246544,C58583,17,data/settlements/2026-10-12.csv
+"Paid, not in ledger",M00064,P0300101,C23958,17036,data/settlements/2026-10-12.csv
+"Paid, not in ledger",M00109,P0300146,C13796,22546,data/settlements/2026-10-12.csv
+"Paid, not in ledger",M00221,P0300258,C04845,13209,data/settlements/2026-10-12.csv
+Exchange-rate difference,R028388,P0028388,C44743,17,data/settlements/2026-10-13.csv
+Exchange-rate difference,R033495,P0033495,C02997,14,data/settlements/2026-10-13.csv
+Exchange-rate difference,R034938,P0034938,C12933,25,data/settlements/2026-10-13.csv
+Exchange-rate difference,R045978,P0045978,C05766,19,data/settlements/2026-10-13.csv
+Exchange-rate difference,R069229,P0069229,C52617,2,data/settlements/2026-10-13.csv
+Exchange-rate difference,R074686,P0074686,C35333,16,data/settlements/2026-10-13.csv
+Exchange-rate difference,R087683,P0087683,C12631,30,data/settlements/2026-10-13.csv
+Exchange-rate difference,R110972,P0110972,C53339,9,data/settlements/2026-10-13.csv
+Exchange-rate difference,R149210,P0149210,C59055,20,data/settlements/2026-10-13.csv
+Exchange-rate difference,R197347,P0197347,C58241,16,data/settlements/2026-10-13.csv
+Exchange-rate difference,R244869,P0244869,C77388,27,data/settlements/2026-10-13.csv
+Exchange-rate difference,R273707,P0273707,C54711,12,data/settlements/2026-10-13.csv
+Exchange-rate difference,R298749,P0298749,C26812,14,data/settlements/2026-10-13.csv
+"Paid, not in ledger",M00083,P0300120,C60781,5638,data/settlements/2026-10-13.csv
+"Paid, not in ledger",M00200,P0300237,C37952,4634,data/settlements/2026-10-13.csv
+"Paid, not in ledger",M00220,P0300257,C03154,19187,data/settlements/2026-10-13.csv
+Exchange-rate difference,R040249,P0040249,C12131,12,data/settlements/2026-10-14.csv
+Exchange-rate difference,R048169,P0048169,C23241,20,data/settlements/2026-10-14.csv
+Exchange-rate difference,R049727,P0049727,C10349,1,data/settlements/2026-10-14.csv
+Exchange-rate difference,R053809,P0053809,C15411,14,data/settlements/2026-10-14.csv
+Exchange-rate difference,R054382,P0054382,C68050,25,data/settlements/2026-10-14.csv
+Exchange-rate difference,R055368,P0055368,C24965,26,data/settlements/2026-10-14.csv
+Exchange-rate difference,R057250,P0057250,C17864,7,data/settlements/2026-10-14.csv
+Exchange-rate difference,R067340,P0067340,C49510,13,data/settlements/2026-10-14.csv
+Exchange-rate difference,R067741,P0067741,C40804,21,data/settlements/2026-10-14.csv
+Exchange-rate difference,R069131,P0069131,C79973,12,data/settlements/2026-10-14.csv
+Exchange-rate difference,R083635,P0083635,C77727,7,data/settlements/2026-10-14.csv
+Exchange-rate difference,R089447,P0089447,C37898,18,data/settlements/2026-10-14.csv
+Exchange-rate difference,R092671,P0092671,C75247,5,data/settlements/2026-10-14.csv
+Exchange-rate difference,R098602,P0098602,C10090,2,data/settlements/2026-10-14.csv
+Exchange-rate difference,R103741,P0103741,C45044,10,data/settlements/2026-10-14.csv
+Exchange-rate difference,R136950,P0136950,C33958,14,data/settlements/2026-10-14.csv
+"Paid twice, recorded once",R143757,P0300018,C09802,11888,data/settlements/2026-10-14.csv
+Exchange-rate difference,R150502,P0150502,C06796,6,data/settlements/2026-10-14.csv
+Exchange-rate difference,R181928,P0181928,C06961,13,data/settlements/2026-10-14.csv
+Exchange-rate difference,R193150,P0193150,C20080,5,data/settlements/2026-10-14.csv
+Exchange-rate difference,R196937,P0196937,C22026,9,data/settlements/2026-10-14.csv
+Exchange-rate difference,R241898,P0241898,C19038,25,data/settlements/2026-10-14.csv
+Exchange-rate difference,R249390,P0249390,C10476,1,data/settlements/2026-10-14.csv
+Exchange-rate difference,R277317,P0277317,C75689,13,data/settlements/2026-10-14.csv
+"Paid, not in ledger",M00026,P0300063,C24938,21735,data/settlements/2026-10-14.csv
+"Paid, not in ledger",M00126,P0300163,C61660,9416,data/settlements/2026-10-14.csv
+"Paid, not in ledger",M00180,P0300217,C06513,22592,data/settlements/2026-10-14.csv
+Exchange-rate difference,R002708,P0002708,C63463,22,data/settlements/2026-10-15.csv
+Exchange-rate difference,R005801,P0005801,C03082,26,data/settlements/2026-10-15.csv
+Exchange-rate difference,R013797,P0013797,C62477,13,data/settlements/2026-10-15.csv
+Exchange-rate difference,R017343,P0017343,C05909,19,data/settlements/2026-10-15.csv
+Exchange-rate difference,R021068,P0021068,C46743,5,data/settlements/2026-10-15.csv
+Exchange-rate difference,R026114,P0026114,C77816,24,data/settlements/2026-10-15.csv
+Exchange-rate difference,R026491,P0026491,C00339,22,data/settlements/2026-10-15.csv
+Exchange-rate difference,R049174,P0049174,C29457,7,data/settlements/2026-10-15.csv
+Exchange-rate difference,R051871,P0051871,C26393,15,data/settlements/2026-10-15.csv
+Exchange-rate difference,R054354,P0054354,C12887,28,data/settlements/2026-10-15.csv
+Exchange-rate difference,R070896,P0070896,C41474,14,data/settlements/2026-10-15.csv
+Exchange-rate difference,R072083,P0072083,C61061,23,data/settlements/2026-10-15.csv
+Exchange-rate difference,R072564,P0072564,C50443,25,data/settlements/2026-10-15.csv
+Exchange-rate difference,R072574,P0072574,C07255,7,data/settlements/2026-10-15.csv
+Exchange-rate difference,R087575,P0087575,C56773,28,data/settlements/2026-10-15.csv
+Exchange-rate difference,R114189,P0114189,C39167,7,data/settlements/2026-10-15.csv
+Exchange-rate difference,R154299,P0154299,C12944,22,data/settlements/2026-10-15.csv
+Exchange-rate difference,R174441,P0174441,C61444,11,data/settlements/2026-10-15.csv
+Exchange-rate difference,R229175,P0229175,C38540,25,data/settlements/2026-10-15.csv
+Exchange-rate difference,R251802,P0251802,C65908,13,data/settlements/2026-10-15.csv
+Exchange-rate difference,R282282,P0282282,C12496,15,data/settlements/2026-10-15.csv
+"Paid, not in ledger",M00010,P0300047,C24177,28887,data/settlements/2026-10-15.csv
+Exchange-rate difference,R001458,P0001458,C11728,9,data/settlements/2026-10-16.csv
+Exchange-rate difference,R008637,P0008637,C17639,14,data/settlements/2026-10-16.csv
+Exchange-rate difference,R010132,P0010132,C14159,12,data/settlements/2026-10-16.csv
+Exchange-rate difference,R014247,P0014247,C29279,26,data/settlements/2026-10-16.csv
+Exchange-rate difference,R023165,P0023165,C02011,6,data/settlements/2026-10-16.csv
+Exchange-rate difference,R047035,P0047035,C36538,23,data/settlements/2026-10-16.csv
+Exchange-rate difference,R054404,P0054404,C39473,19,data/settlements/2026-10-16.csv
+Exchange-rate difference,R058608,P0058608,C72414,11,data/settlements/2026-10-16.csv
+Exchange-rate difference,R065253,P0065253,C27223,12,data/settlements/2026-10-16.csv
+Exchange-rate difference,R077939,P0077939,C37898,25,data/settlements/2026-10-16.csv
+Exchange-rate difference,R098359,P0098359,C07944,25,data/settlements/2026-10-16.csv
+Exchange-rate difference,R112555,P0112555,C00633,20,data/settlements/2026-10-16.csv
+Exchange-rate difference,R123593,P0123593,C49935,13,data/settlements/2026-10-16.csv
+Exchange-rate difference,R125383,P0125383,C68720,24,data/settlements/2026-10-16.csv
+Exchange-rate difference,R137317,P0137317,C18359,3,data/settlements/2026-10-16.csv
+Exchange-rate difference,R164568,P0164568,C10421,7,data/settlements/2026-10-16.csv
+Exchange-rate difference,R168330,P0168330,C35880,18,data/settlements/2026-10-16.csv
+Exchange-rate difference,R169477,P0169477,C28874,19,data/settlements/2026-10-16.csv
+Exchange-rate difference,R169613,P0169613,C52996,13,data/settlements/2026-10-16.csv
+Exchange-rate difference,R171804,P0171804,C25714,22,data/settlements/2026-10-16.csv
+Exchange-rate difference,R171818,P0171818,C44756,19,data/settlements/2026-10-16.csv
+Exchange-rate difference,R174504,P0174504,C55598,4,data/settlements/2026-10-16.csv
+Exchange-rate difference,R189243,P0189243,C69268,8,data/settlements/2026-10-16.csv
+Exchange-rate difference,R220517,P0220517,C20458,30,data/settlements/2026-10-16.csv
+Exchange-rate difference,R228285,P0228285,C52995,21,data/settlements/2026-10-16.csv
+Exchange-rate difference,R232030,P0232030,C62113,19,data/settlements/2026-10-16.csv
+Exchange-rate difference,R246669,P0246669,C45912,25,data/settlements/2026-10-16.csv
+Exchange-rate difference,R269189,P0269189,C37837,25,data/settlements/2026-10-16.csv
+Exchange-rate difference,R271542,P0271542,C49063,17,data/settlements/2026-10-16.csv
+Exchange-rate difference,R275050,P0275050,C72470,26,data/settlements/2026-10-16.csv
+"Paid, not in ledger",M00022,P0300059,C03890,9204,data/settlements/2026-10-16.csv
+"Paid, not in ledger",M00042,P0300079,C29589,21397,data/settlements/2026-10-16.csv
+"Paid, not in ledger",M00048,P0300085,C73656,15921,data/settlements/2026-10-16.csv
+Exchange-rate difference,R004864,P0004864,C03574,13,data/settlements/2026-10-17.csv
+Exchange-rate difference,R015473,P0015473,C54174,11,data/settlements/2026-10-17.csv
+Exchange-rate difference,R016185,P0016185,C36803,9,data/settlements/2026-10-17.csv
+Exchange-rate difference,R026764,P0026764,C79180,13,data/settlements/2026-10-17.csv
+Exchange-rate difference,R032253,P0032253,C44388,26,data/settlements/2026-10-17.csv
+Exchange-rate difference,R050583,P0050583,C57585,23,data/settlements/2026-10-17.csv
+Exchange-rate difference,R059950,P0059950,C33325,10,data/settlements/2026-10-17.csv
+Exchange-rate difference,R071334,P0071334,C67725,8,data/settlements/2026-10-17.csv
+Exchange-rate difference,R082173,P0082173,C73476,1,data/settlements/2026-10-17.csv
+Exchange-rate difference,R090188,P0090188,C59161,15,data/settlements/2026-10-17.csv
+Exchange-rate difference,R104457,P0104457,C73836,13,data/settlements/2026-10-17.csv
+Exchange-rate difference,R115603,P0115603,C20229,11,data/settlements/2026-10-17.csv
+Exchange-rate difference,R127721,P0127721,C49186,9,data/settlements/2026-10-17.csv
+Exchange-rate difference,R131042,P0131042,C52953,18,data/settlements/2026-10-17.csv
+Exchange-rate difference,R155264,P0155264,C04600,24,data/settlements/2026-10-17.csv
+Exchange-rate difference,R177423,P0177423,C02472,18,data/settlements/2026-10-17.csv
+Exchange-rate difference,R185475,P0185475,C72120,29,data/settlements/2026-10-17.csv
+Exchange-rate difference,R208899,P0208899,C26011,30,data/settlements/2026-10-17.csv
+Exchange-rate difference,R219478,P0219478,C21659,20,data/settlements/2026-10-17.csv
+Exchange-rate difference,R240969,P0240969,C12288,21,data/settlements/2026-10-17.csv
+Exchange-rate difference,R251526,P0251526,C28212,26,data/settlements/2026-10-17.csv
+Exchange-rate difference,R266420,P0266420,C00159,14,data/settlements/2026-10-17.csv
+Exchange-rate difference,R275372,P0275372,C22717,6,data/settlements/2026-10-17.csv
+"Paid twice, recorded once",R289995,P0300008,C68356,2386,data/settlements/2026-10-17.csv
+"Paid, not in ledger",M00058,P0300095,C29147,7557,data/settlements/2026-10-17.csv
+"Paid, not in ledger",M00154,P0300191,C21951,27403,data/settlements/2026-10-17.csv
+"Paid, not in ledger",M00170,P0300207,C34595,4909,data/settlements/2026-10-17.csv
+"Paid, not in ledger",M00230,P0300267,C29718,26370,data/settlements/2026-10-17.csv
+Exchange-rate difference,R001741,P0001741,C45029,18,data/settlements/2026-10-18.csv
+Exchange-rate difference,R031810,P0031810,C00040,3,data/settlements/2026-10-18.csv
+Exchange-rate difference,R057573,P0057573,C38594,23,data/settlements/2026-10-18.csv
+Exchange-rate difference,R065691,P0065691,C52637,25,data/settlements/2026-10-18.csv
+Exchange-rate difference,R072828,P0072828,C18882,21,data/settlements/2026-10-18.csv
+Exchange-rate difference,R074652,P0074652,C16012,28,data/settlements/2026-10-18.csv
+Exchange-rate difference,R081932,P0081932,C69655,4,data/settlements/2026-10-18.csv
+Exchange-rate difference,R112739,P0112739,C04322,15,data/settlements/2026-10-18.csv
+Exchange-rate difference,R130535,P0130535,C42357,25,data/settlements/2026-10-18.csv
+Exchange-rate difference,R158094,P0158094,C32352,25,data/settlements/2026-10-18.csv
+Exchange-rate difference,R165689,P0165689,C27191,16,data/settlements/2026-10-18.csv
+Exchange-rate difference,R180295,P0180295,C43041,3,data/settlements/2026-10-18.csv
+Exchange-rate difference,R181253,P0181253,C60628,12,data/settlements/2026-10-18.csv
+Exchange-rate difference,R182530,P0182530,C02030,1,data/settlements/2026-10-18.csv
+Exchange-rate difference,R227242,P0227242,C01215,11,data/settlements/2026-10-18.csv
+Exchange-rate difference,R231668,P0231668,C14868,14,data/settlements/2026-10-18.csv
+Exchange-rate difference,R232801,P0232801,C10607,2,data/settlements/2026-10-18.csv
+Exchange-rate difference,R243904,P0243904,C52758,29,data/settlements/2026-10-18.csv
+Exchange-rate difference,R246806,P0246806,C59435,11,data/settlements/2026-10-18.csv
+Exchange-rate difference,R255957,P0255957,C76873,15,data/settlements/2026-10-18.csv
+Exchange-rate difference,R255975,P0255975,C55673,23,data/settlements/2026-10-18.csv
+Exchange-rate difference,R262446,P0262446,C75751,12,data/settlements/2026-10-18.csv
+Exchange-rate difference,R287727,P0287727,C00929,30,data/settlements/2026-10-18.csv
+Exchange-rate difference,R298041,P0298041,C53364,9,data/settlements/2026-10-18.csv
+Exchange-rate difference,R008912,P0008912,C62804,22,data/settlements/2026-10-19.csv
+Exchange-rate difference,R028996,P0028996,C76209,13,data/settlements/2026-10-19.csv
+Exchange-rate difference,R033829,P0033829,C51510,3,data/settlements/2026-10-19.csv
+Exchange-rate difference,R039952,P0039952,C11812,9,data/settlements/2026-10-19.csv
+Exchange-rate difference,R051932,P0051932,C48086,25,data/settlements/2026-10-19.csv
+Exchange-rate difference,R088405,P0088405,C27805,29,data/settlements/2026-10-19.csv
+Exchange-rate difference,R089727,P0089727,C57950,24,data/settlements/2026-10-19.csv
+Exchange-rate difference,R096800,P0096800,C33681,22,data/settlements/2026-10-19.csv
+Exchange-rate difference,R105737,P0105737,C69724,12,data/settlements/2026-10-19.csv
+Exchange-rate difference,R121031,P0121031,C39708,12,data/settlements/2026-10-19.csv
+Exchange-rate difference,R140306,P0140306,C51894,11,data/settlements/2026-10-19.csv
+Exchange-rate difference,R151040,P0151040,C02723,3,data/settlements/2026-10-19.csv
+Exchange-rate difference,R152275,P0152275,C31713,23,data/settlements/2026-10-19.csv
+Exchange-rate difference,R161097,P0161097,C30365,18,data/settlements/2026-10-19.csv
+Exchange-rate difference,R164220,P0164220,C20793,8,data/settlements/2026-10-19.csv
+Exchange-rate difference,R197695,P0197695,C28428,13,data/settlements/2026-10-19.csv
+Exchange-rate difference,R198337,P0198337,C41135,4,data/settlements/2026-10-19.csv
+Exchange-rate difference,R205059,P0205059,C04971,24,data/settlements/2026-10-19.csv
+Exchange-rate difference,R237629,P0237629,C41829,3,data/settlements/2026-10-19.csv
+"Paid, not in ledger",M00015,P0300052,C51358,13438,data/settlements/2026-10-19.csv
+"Paid, not in ledger",M00075,P0300112,C14454,15843,data/settlements/2026-10-19.csv
+Exchange-rate difference,R019460,P0019460,C03359,21,data/settlements/2026-10-20.csv
+Exchange-rate difference,R027438,P0027438,C09086,27,data/settlements/2026-10-20.csv
+Exchange-rate difference,R028275,P0028275,C29506,6,data/settlements/2026-10-20.csv
+Exchange-rate difference,R074640,P0074640,C79527,26,data/settlements/2026-10-20.csv
+Exchange-rate difference,R076972,P0076972,C09474,24,data/settlements/2026-10-20.csv
+"Paid twice, recorded once",R079012,P0300030,C30051,879,data/settlements/2026-10-20.csv
+Exchange-rate difference,R079868,P0079868,C44609,14,data/settlements/2026-10-20.csv
+Exchange-rate difference,R095969,P0095969,C02214,6,data/settlements/2026-10-20.csv
+Exchange-rate difference,R096781,P0096781,C01433,16,data/settlements/2026-10-20.csv
+Exchange-rate difference,R143511,P0143511,C70032,16,data/settlements/2026-10-20.csv
+Exchange-rate difference,R146142,P0146142,C62715,5,data/settlements/2026-10-20.csv
+Exchange-rate difference,R175063,P0175063,C66630,27,data/settlements/2026-10-20.csv
+Exchange-rate difference,R218598,P0218598,C49907,6,data/settlements/2026-10-20.csv
+Exchange-rate difference,R221495,P0221495,C45827,3,data/settlements/2026-10-20.csv
+Exchange-rate difference,R223078,P0223078,C36730,29,data/settlements/2026-10-20.csv
+"Paid twice, recorded once",R223924,P0300002,C00977,4479,data/settlements/2026-10-20.csv
+Exchange-rate difference,R248939,P0248939,C36555,12,data/settlements/2026-10-20.csv
+Exchange-rate difference,R258526,P0258526,C08635,10,data/settlements/2026-10-20.csv
+Exchange-rate difference,R261576,P0261576,C11042,29,data/settlements/2026-10-20.csv
+Exchange-rate difference,R268353,P0268353,C15572,12,data/settlements/2026-10-20.csv
+Exchange-rate difference,R284229,P0284229,C69105,18,data/settlements/2026-10-20.csv
+Exchange-rate difference,R290292,P0290292,C23408,2,data/settlements/2026-10-20.csv
+Exchange-rate difference,R293430,P0293430,C28788,15,data/settlements/2026-10-20.csv
+Exchange-rate difference,R029937,P0029937,C49851,17,data/settlements/2026-10-21.csv
+Exchange-rate difference,R035347,P0035347,C36384,13,data/settlements/2026-10-21.csv
+Exchange-rate difference,R059221,P0059221,C52630,3,data/settlements/2026-10-21.csv
+Exchange-rate difference,R088655,P0088655,C04659,28,data/settlements/2026-10-21.csv
+"Paid twice, recorded once",R129444,P0300007,C20508,908,data/settlements/2026-10-21.csv
+Exchange-rate difference,R133274,P0133274,C58334,29,data/settlements/2026-10-21.csv
+Exchange-rate difference,R175212,P0175212,C49972,18,data/settlements/2026-10-21.csv
+Exchange-rate difference,R182992,P0182992,C72873,15,data/settlements/2026-10-21.csv
+Exchange-rate difference,R185202,P0185202,C34303,29,data/settlements/2026-10-21.csv
+Exchange-rate difference,R190896,P0190896,C45379,9,data/settlements/2026-10-21.csv
+Exchange-rate difference,R197714,P0197714,C52062,20,data/settlements/2026-10-21.csv
+Exchange-rate difference,R210525,P0210525,C66085,20,data/settlements/2026-10-21.csv
+Exchange-rate difference,R217736,P0217736,C56229,14,data/settlements/2026-10-21.csv
+Exchange-rate difference,R225186,P0225186,C61317,29,data/settlements/2026-10-21.csv
+Exchange-rate difference,R248771,P0248771,C29119,26,data/settlements/2026-10-21.csv
+Exchange-rate difference,R254206,P0254206,C58123,23,data/settlements/2026-10-21.csv
+Exchange-rate difference,R272153,P0272153,C41846,19,data/settlements/2026-10-21.csv
+Exchange-rate difference,R298528,P0298528,C06992,29,data/settlements/2026-10-21.csv
+"Paid, not in ledger",M00024,P0300061,C33801,1709,data/settlements/2026-10-21.csv
+"Paid, not in ledger",M00037,P0300074,C14274,12604,data/settlements/2026-10-21.csv
+"Paid, not in ledger",M00133,P0300170,C71338,29770,data/settlements/2026-10-21.csv
+Exchange-rate difference,R007903,P0007903,C02070,14,data/settlements/2026-10-22.csv
+Exchange-rate difference,R019229,P0019229,C44480,3,data/settlements/2026-10-22.csv
+Exchange-rate difference,R024591,P0024591,C74849,23,data/settlements/2026-10-22.csv
+Exchange-rate difference,R027077,P0027077,C06445,27,data/settlements/2026-10-22.csv
+Exchange-rate difference,R029009,P0029009,C58604,13,data/settlements/2026-10-22.csv
+Exchange-rate difference,R036378,P0036378,C66249,22,data/settlements/2026-10-22.csv
+Exchange-rate difference,R124130,P0124130,C41418,8,data/settlements/2026-10-22.csv
+Exchange-rate difference,R126291,P0126291,C45935,9,data/settlements/2026-10-22.csv
+Exchange-rate difference,R160012,P0160012,C57444,25,data/settlements/2026-10-22.csv
+Exchange-rate difference,R174688,P0174688,C53511,6,data/settlements/2026-10-22.csv
+Exchange-rate difference,R179489,P0179489,C73917,16,data/settlements/2026-10-22.csv
+Exchange-rate difference,R179645,P0179645,C01779,23,data/settlements/2026-10-22.csv
+Exchange-rate difference,R199791,P0199791,C60362,21,data/settlements/2026-10-22.csv
+Exchange-rate difference,R209015,P0209015,C72085,18,data/settlements/2026-10-22.csv
+Exchange-rate difference,R245110,P0245110,C64033,27,data/settlements/2026-10-22.csv
+Exchange-rate difference,R254035,P0254035,C70830,12,data/settlements/2026-10-22.csv
+Exchange-rate difference,R274228,P0274228,C50252,24,data/settlements/2026-10-22.csv
+Exchange-rate difference,R286594,P0286594,C55516,29,data/settlements/2026-10-22.csv
+Exchange-rate difference,R286891,P0286891,C28775,12,data/settlements/2026-10-22.csv
+"Paid, not in ledger",M00087,P0300124,C08527,7122,data/settlements/2026-10-22.csv
+"Paid, not in ledger",M00187,P0300224,C60588,17601,data/settlements/2026-10-22.csv
+Exchange-rate difference,R002182,P0002182,C39131,17,data/settlements/2026-10-23.csv
+Exchange-rate difference,R039062,P0039062,C46318,18,data/settlements/2026-10-23.csv
+Exchange-rate difference,R043477,P0043477,C25527,21,data/settlements/2026-10-23.csv
+Exchange-rate difference,R045428,P0045428,C01848,20,data/settlements/2026-10-23.csv
+Exchange-rate difference,R064034,P0064034,C49890,21,data/settlements/2026-10-23.csv
+Exchange-rate difference,R065784,P0065784,C07247,8,data/settlements/2026-10-23.csv
+Exchange-rate difference,R067159,P0067159,C39171,18,data/settlements/2026-10-23.csv
+Exchange-rate difference,R071307,P0071307,C71971,7,data/settlements/2026-10-23.csv
+Exchange-rate difference,R073802,P0073802,C18090,23,data/settlements/2026-10-23.csv
+Exchange-rate difference,R075173,P0075173,C50240,18,data/settlements/2026-10-23.csv
+Exchange-rate difference,R077142,P0077142,C65315,7,data/settlements/2026-10-23.csv
+Exchange-rate difference,R088826,P0088826,C23256,27,data/settlements/2026-10-23.csv
+Exchange-rate difference,R144085,P0144085,C44453,16,data/settlements/2026-10-23.csv
+Exchange-rate difference,R147438,P0147438,C54411,19,data/settlements/2026-10-23.csv
+Exchange-rate difference,R161115,P0161115,C67933,22,data/settlements/2026-10-23.csv
+Exchange-rate difference,R186329,P0186329,C21097,24,data/settlements/2026-10-23.csv
+Exchange-rate difference,R214125,P0214125,C25646,27,data/settlements/2026-10-23.csv
+Exchange-rate difference,R247029,P0247029,C69154,10,data/settlements/2026-10-23.csv
+Exchange-rate difference,R250552,P0250552,C05091,13,data/settlements/2026-10-23.csv
+Exchange-rate difference,R255237,P0255237,C67697,5,data/settlements/2026-10-23.csv
+Exchange-rate difference,R258143,P0258143,C28467,21,data/settlements/2026-10-23.csv
+Exchange-rate difference,R286268,P0286268,C07269,19,data/settlements/2026-10-23.csv
+"Paid, not in ledger",M00003,P0300040,C73385,15496,data/settlements/2026-10-23.csv
+"Paid, not in ledger",M00099,P0300136,C56941,28898,data/settlements/2026-10-23.csv
+"Paid, not in ledger",M00201,P0300238,C31709,10619,data/settlements/2026-10-23.csv
+"Paid, not in ledger",M00207,P0300244,C45442,6958,data/settlements/2026-10-23.csv
+Exchange-rate difference,R007516,P0007516,C44294,23,data/settlements/2026-10-24.csv
+Exchange-rate difference,R063932,P0063932,C15977,17,data/settlements/2026-10-24.csv
+Exchange-rate difference,R072972,P0072972,C25862,19,data/settlements/2026-10-24.csv
+Exchange-rate difference,R073159,P0073159,C76177,5,data/settlements/2026-10-24.csv
+Exchange-rate difference,R076253,P0076253,C36073,16,data/settlements/2026-10-24.csv
+Exchange-rate difference,R081206,P0081206,C04621,19,data/settlements/2026-10-24.csv
+Exchange-rate difference,R086041,P0086041,C66662,19,data/settlements/2026-10-24.csv
+Exchange-rate difference,R102592,P0102592,C18562,12,data/settlements/2026-10-24.csv
+Exchange-rate difference,R118980,P0118980,C18753,8,data/settlements/2026-10-24.csv
+Exchange-rate difference,R122891,P0122891,C51246,18,data/settlements/2026-10-24.csv
+Exchange-rate difference,R141870,P0141870,C67637,6,data/settlements/2026-10-24.csv
+Exchange-rate difference,R154600,P0154600,C32904,13,data/settlements/2026-10-24.csv
+Exchange-rate difference,R186670,P0186670,C18888,18,data/settlements/2026-10-24.csv
+Exchange-rate difference,R193152,P0193152,C03251,19,data/settlements/2026-10-24.csv
+Exchange-rate difference,R205266,P0205266,C34482,17,data/settlements/2026-10-24.csv
+Exchange-rate difference,R206493,P0206493,C33642,2,data/settlements/2026-10-24.csv
+Exchange-rate difference,R215621,P0215621,C27929,29,data/settlements/2026-10-24.csv
+Exchange-rate difference,R240255,P0240255,C16254,16,data/settlements/2026-10-24.csv
+Exchange-rate difference,R248957,P0248957,C63006,13,data/settlements/2026-10-24.csv
+Exchange-rate difference,R257356,P0257356,C09571,5,data/settlements/2026-10-24.csv
+Exchange-rate difference,R295414,P0295414,C56453,20,data/settlements/2026-10-24.csv
+"Paid, not in ledger",M00080,P0300117,C04143,27073,data/settlements/2026-10-24.csv
+"Paid, not in ledger",M00135,P0300172,C63721,3929,data/settlements/2026-10-24.csv
+"Paid, not in ledger",M00151,P0300188,C48524,4839,data/settlements/2026-10-24.csv
+Exchange-rate difference,R014097,P0014097,C48228,12,data/settlements/2026-10-25.csv
+Exchange-rate difference,R043850,P0043850,C00346,20,data/settlements/2026-10-25.csv
+Exchange-rate difference,R048534,P0048534,C03408,9,data/settlements/2026-10-25.csv
+"Paid twice, recorded once",R067726,P0300000,C02216,28524,data/settlements/2026-10-25.csv
+Exchange-rate difference,R068587,P0068587,C18445,30,data/settlements/2026-10-25.csv
+Exchange-rate difference,R087737,P0087737,C12221,9,data/settlements/2026-10-25.csv
+Exchange-rate difference,R096581,P0096581,C29711,10,data/settlements/2026-10-25.csv
+Exchange-rate difference,R123690,P0123690,C31736,2,data/settlements/2026-10-25.csv
+Exchange-rate difference,R125422,P0125422,C48356,28,data/settlements/2026-10-25.csv
+Exchange-rate difference,R158374,P0158374,C69061,22,data/settlements/2026-10-25.csv
+Exchange-rate difference,R159649,P0159649,C29657,29,data/settlements/2026-10-25.csv
+Exchange-rate difference,R168557,P0168557,C64986,15,data/settlements/2026-10-25.csv
+Exchange-rate difference,R196239,P0196239,C10604,24,data/settlements/2026-10-25.csv
+Exchange-rate difference,R196935,P0196935,C33200,28,data/settlements/2026-10-25.csv
+Exchange-rate difference,R219152,P0219152,C30913,16,data/settlements/2026-10-25.csv
+Exchange-rate difference,R253365,P0253365,C27920,20,data/settlements/2026-10-25.csv
+Exchange-rate difference,R254653,P0254653,C34456,2,data/settlements/2026-10-25.csv
+Exchange-rate difference,R267396,P0267396,C61578,13,data/settlements/2026-10-25.csv
+Exchange-rate difference,R279195,P0279195,C52491,9,data/settlements/2026-10-25.csv
+Exchange-rate difference,R285027,P0285027,C23419,8,data/settlements/2026-10-25.csv
+Exchange-rate difference,R293641,P0293641,C03383,24,data/settlements/2026-10-25.csv
+"Paid, not in ledger",M00119,P0300156,C58243,7263,data/settlements/2026-10-25.csv
+"Paid, not in ledger",M00204,P0300241,C73675,24512,data/settlements/2026-10-25.csv
+Exchange-rate difference,R002136,P0002136,C23641,13,data/settlements/2026-10-26.csv
+Exchange-rate difference,R006927,P0006927,C62574,10,data/settlements/2026-10-26.csv
+Exchange-rate difference,R030435,P0030435,C78936,20,data/settlements/2026-10-26.csv
+Exchange-rate difference,R036897,P0036897,C78697,4,data/settlements/2026-10-26.csv
+Exchange-rate difference,R055950,P0055950,C17560,11,data/settlements/2026-10-26.csv
+Exchange-rate difference,R057610,P0057610,C43463,17,data/settlements/2026-10-26.csv
+Exchange-rate difference,R058737,P0058737,C16681,5,data/settlements/2026-10-26.csv
+Exchange-rate difference,R068501,P0068501,C49913,7,data/settlements/2026-10-26.csv
+Exchange-rate difference,R080872,P0080872,C61039,3,data/settlements/2026-10-26.csv
+Exchange-rate difference,R087668,P0087668,C55147,22,data/settlements/2026-10-26.csv
+Exchange-rate difference,R091936,P0091936,C29809,5,data/settlements/2026-10-26.csv
+Exchange-rate difference,R100911,P0100911,C40359,22,data/settlements/2026-10-26.csv
+Exchange-rate difference,R107791,P0107791,C27522,15,data/settlements/2026-10-26.csv
+Exchange-rate difference,R124003,P0124003,C78557,4,data/settlements/2026-10-26.csv
+Exchange-rate difference,R135477,P0135477,C45238,2,data/settlements/2026-10-26.csv
+Exchange-rate difference,R167112,P0167112,C34248,22,data/settlements/2026-10-26.csv
+Exchange-rate difference,R169317,P0169317,C44767,22,data/settlements/2026-10-26.csv
+Exchange-rate difference,R169506,P0169506,C16112,23,data/settlements/2026-10-26.csv
+Exchange-rate difference,R171344,P0171344,C58456,14,data/settlements/2026-10-26.csv
+Exchange-rate difference,R175756,P0175756,C30098,27,data/settlements/2026-10-26.csv
+Exchange-rate difference,R187113,P0187113,C19506,27,data/settlements/2026-10-26.csv
+Exchange-rate difference,R189480,P0189480,C29146,13,data/settlements/2026-10-26.csv
+Exchange-rate difference,R191276,P0191276,C76382,18,data/settlements/2026-10-26.csv
+Exchange-rate difference,R199534,P0199534,C53218,15,data/settlements/2026-10-26.csv
+Exchange-rate difference,R212259,P0212259,C73051,28,data/settlements/2026-10-26.csv
+Exchange-rate difference,R221230,P0221230,C59512,20,data/settlements/2026-10-26.csv
+Exchange-rate difference,R244865,P0244865,C67141,22,data/settlements/2026-10-26.csv
+Exchange-rate difference,R252428,P0252428,C02018,13,data/settlements/2026-10-26.csv
+Exchange-rate difference,R265525,P0265525,C61618,26,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00053,P0300090,C24354,20439,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00123,P0300160,C23893,8220,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00169,P0300206,C68380,811,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00171,P0300208,C31174,5965,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00173,P0300210,C49580,8265,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00206,P0300243,C11354,12195,data/settlements/2026-10-26.csv
+"Paid, not in ledger",M00229,P0300266,C20924,19931,data/settlements/2026-10-26.csv
+Exchange-rate difference,R010368,P0010368,C24559,11,data/settlements/2026-10-27.csv
+Exchange-rate difference,R015973,P0015973,C18861,16,data/settlements/2026-10-27.csv
+Exchange-rate difference,R050611,P0050611,C00264,23,data/settlements/2026-10-27.csv
+Exchange-rate difference,R107134,P0107134,C51541,16,data/settlements/2026-10-27.csv
+Exchange-rate difference,R121644,P0121644,C08570,5,data/settlements/2026-10-27.csv
+Exchange-rate difference,R125118,P0125118,C37567,14,data/settlements/2026-10-27.csv
+Exchange-rate difference,R152009,P0152009,C34152,20,data/settlements/2026-10-27.csv
+Exchange-rate difference,R157056,P0157056,C55797,7,data/settlements/2026-10-27.csv
+Exchange-rate difference,R185169,P0185169,C33482,27,data/settlements/2026-10-27.csv
+Exchange-rate difference,R185735,P0185735,C30758,7,data/settlements/2026-10-27.csv
+Exchange-rate difference,R189538,P0189538,C04128,17,data/settlements/2026-10-27.csv
+Exchange-rate difference,R194113,P0194113,C18322,11,data/settlements/2026-10-27.csv
+Exchange-rate difference,R213993,P0213993,C76441,20,data/settlements/2026-10-27.csv
+Exchange-rate difference,R229097,P0229097,C72785,9,data/settlements/2026-10-27.csv
+Exchange-rate difference,R237815,P0237815,C27009,10,data/settlements/2026-10-27.csv
+Exchange-rate difference,R255705,P0255705,C34620,13,data/settlements/2026-10-27.csv
+Exchange-rate difference,R256803,P0256803,C01421,23,data/settlements/2026-10-27.csv
+Exchange-rate difference,R261144,P0261144,C69850,20,data/settlements/2026-10-27.csv
+"Paid, not in ledger",M00106,P0300143,C03442,16960,data/settlements/2026-10-27.csv
+"Paid, not in ledger",M00145,P0300182,C37321,17018,data/settlements/2026-10-27.csv
+Exchange-rate difference,R014250,P0014250,C61110,23,data/settlements/2026-10-28.csv
+Exchange-rate difference,R015049,P0015049,C70859,25,data/settlements/2026-10-28.csv
+Exchange-rate difference,R018056,P0018056,C29255,9,data/settlements/2026-10-28.csv
+"Paid twice, recorded once",R031318,P0300017,C35180,4544,data/settlements/2026-10-28.csv
+Exchange-rate difference,R033922,P0033922,C63736,10,data/settlements/2026-10-28.csv
+Exchange-rate difference,R035033,P0035033,C76321,1,data/settlements/2026-10-28.csv
+Exchange-rate difference,R040844,P0040844,C30219,10,data/settlements/2026-10-28.csv
+Exchange-rate difference,R042891,P0042891,C57524,28,data/settlements/2026-10-28.csv
+Exchange-rate difference,R115184,P0115184,C12304,15,data/settlements/2026-10-28.csv
+Exchange-rate difference,R119858,P0119858,C79848,11,data/settlements/2026-10-28.csv
+Exchange-rate difference,R124118,P0124118,C24398,26,data/settlements/2026-10-28.csv
+Exchange-rate difference,R152140,P0152140,C47876,14,data/settlements/2026-10-28.csv
+Exchange-rate difference,R155371,P0155371,C39733,24,data/settlements/2026-10-28.csv
+Exchange-rate difference,R191288,P0191288,C16566,2,data/settlements/2026-10-28.csv
+Exchange-rate difference,R195205,P0195205,C15273,19,data/settlements/2026-10-28.csv
+Exchange-rate difference,R199086,P0199086,C70504,5,data/settlements/2026-10-28.csv
+Exchange-rate difference,R206093,P0206093,C70471,4,data/settlements/2026-10-28.csv
+Exchange-rate difference,R237460,P0237460,C43359,1,data/settlements/2026-10-28.csv
+Exchange-rate difference,R247605,P0247605,C44187,29,data/settlements/2026-10-28.csv
+Exchange-rate difference,R255392,P0255392,C13900,19,data/settlements/2026-10-28.csv
+Exchange-rate difference,R266466,P0266466,C02464,20,data/settlements/2026-10-28.csv
+Exchange-rate difference,R273186,P0273186,C53597,7,data/settlements/2026-10-28.csv
+Exchange-rate difference,R282036,P0282036,C41533,13,data/settlements/2026-10-28.csv
+Exchange-rate difference,R287916,P0287916,C72929,4,data/settlements/2026-10-28.csv
+"Paid, not in ledger",M00137,P0300174,C14784,25351,data/settlements/2026-10-28.csv
+Exchange-rate difference,R024535,P0024535,C09747,12,data/settlements/2026-10-29.csv
+Exchange-rate difference,R039627,P0039627,C39665,29,data/settlements/2026-10-29.csv
+Exchange-rate difference,R049323,P0049323,C16408,1,data/settlements/2026-10-29.csv
+Exchange-rate difference,R057074,P0057074,C10903,1,data/settlements/2026-10-29.csv
+Exchange-rate difference,R080551,P0080551,C18272,22,data/settlements/2026-10-29.csv
+Exchange-rate difference,R137151,P0137151,C52334,2,data/settlements/2026-10-29.csv
+Exchange-rate difference,R170825,P0170825,C19723,13,data/settlements/2026-10-29.csv
+Exchange-rate difference,R173208,P0173208,C49570,14,data/settlements/2026-10-29.csv
+Exchange-rate difference,R183469,P0183469,C47709,29,data/settlements/2026-10-29.csv
+Exchange-rate difference,R197406,P0197406,C73399,11,data/settlements/2026-10-29.csv
+Exchange-rate difference,R262934,P0262934,C37904,8,data/settlements/2026-10-29.csv
+Exchange-rate difference,R272321,P0272321,C23985,28,data/settlements/2026-10-29.csv
+Exchange-rate difference,R276473,P0276473,C32527,22,data/settlements/2026-10-29.csv
+Exchange-rate difference,R276980,P0276980,C12126,16,data/settlements/2026-10-29.csv
+Exchange-rate difference,R280156,P0280156,C14995,29,data/settlements/2026-10-29.csv
+Exchange-rate difference,R281469,P0281469,C48459,21,data/settlements/2026-10-29.csv
+Exchange-rate difference,R285948,P0285948,C04456,3,data/settlements/2026-10-29.csv
+"Paid, not in ledger",M00202,P0300239,C05049,15390,data/settlements/2026-10-29.csv
+Exchange-rate difference,R005522,P0005522,C47199,16,data/settlements/2026-10-30.csv
+Exchange-rate difference,R005730,P0005730,C51218,6,data/settlements/2026-10-30.csv
+Exchange-rate difference,R016008,P0016008,C57058,22,data/settlements/2026-10-30.csv
+Exchange-rate difference,R028512,P0028512,C04725,25,data/settlements/2026-10-30.csv
+Exchange-rate difference,R054511,P0054511,C75066,7,data/settlements/2026-10-30.csv
+Exchange-rate difference,R060433,P0060433,C55330,29,data/settlements/2026-10-30.csv
+Exchange-rate difference,R088234,P0088234,C49135,12,data/settlements/2026-10-30.csv
+Exchange-rate difference,R123339,P0123339,C41892,20,data/settlements/2026-10-30.csv
+Exchange-rate difference,R125450,P0125450,C79849,11,data/settlements/2026-10-30.csv
+Exchange-rate difference,R128792,P0128792,C31492,6,data/settlements/2026-10-30.csv
+Exchange-rate difference,R139935,P0139935,C47532,16,data/settlements/2026-10-30.csv
+Exchange-rate difference,R143641,P0143641,C61813,5,data/settlements/2026-10-30.csv
+Exchange-rate difference,R154567,P0154567,C12312,27,data/settlements/2026-10-30.csv
+Exchange-rate difference,R193998,P0193998,C73169,4,data/settlements/2026-10-30.csv
+Exchange-rate difference,R201234,P0201234,C45766,8,data/settlements/2026-10-30.csv
+Exchange-rate difference,R259140,P0259140,C39431,26,data/settlements/2026-10-30.csv
+Exchange-rate difference,R274825,P0274825,C64030,26,data/settlements/2026-10-30.csv
+"Paid twice, recorded once",R290789,P0300012,C05677,5888,data/settlements/2026-10-30.csv
+Exchange-rate difference,R297333,P0297333,C66640,17,data/settlements/2026-10-30.csv
+"Paid, not in ledger",M00194,P0300231,C53767,18928,data/settlements/2026-10-30.csv
+Exchange-rate difference,R008204,P0008204,C30496,23,data/settlements/2026-10-31.csv
+Exchange-rate difference,R033227,P0033227,C47812,19,data/settlements/2026-10-31.csv
+Exchange-rate difference,R043057,P0043057,C56633,3,data/settlements/2026-10-31.csv
+Exchange-rate difference,R047533,P0047533,C25896,15,data/settlements/2026-10-31.csv
+Exchange-rate difference,R057947,P0057947,C50303,20,data/settlements/2026-10-31.csv
+Exchange-rate difference,R081993,P0081993,C09536,22,data/settlements/2026-10-31.csv
+Exchange-rate difference,R098155,P0098155,C46695,2,data/settlements/2026-10-31.csv
+Exchange-rate difference,R099277,P0099277,C75363,2,data/settlements/2026-10-31.csv
+Exchange-rate difference,R107726,P0107726,C76746,7,data/settlements/2026-10-31.csv
+Exchange-rate difference,R110635,P0110635,C43170,13,data/settlements/2026-10-31.csv
+Exchange-rate difference,R117990,P0117990,C08231,21,data/settlements/2026-10-31.csv
+Exchange-rate difference,R119693,P0119693,C11356,5,data/settlements/2026-10-31.csv
+Exchange-rate difference,R123829,P0123829,C00114,4,data/settlements/2026-10-31.csv
+Exchange-rate difference,R127965,P0127965,C66112,14,data/settlements/2026-10-31.csv
+Exchange-rate difference,R169254,P0169254,C03789,22,data/settlements/2026-10-31.csv
+Exchange-rate difference,R171695,P0171695,C77837,19,data/settlements/2026-10-31.csv
+Exchange-rate difference,R196379,P0196379,C17266,25,data/settlements/2026-10-31.csv
+Exchange-rate difference,R202307,P0202307,C13867,5,data/settlements/2026-10-31.csv
+Exchange-rate difference,R232104,P0232104,C35404,18,data/settlements/2026-10-31.csv
+Exchange-rate difference,R235555,P0235555,C16737,8,data/settlements/2026-10-31.csv
+Exchange-rate difference,R249881,P0249881,C18640,15,data/settlements/2026-10-31.csv
+Exchange-rate difference,R250973,P0250973,C19832,18,data/settlements/2026-10-31.csv
+Exchange-rate difference,R277474,P0277474,C10158,29,data/settlements/2026-10-31.csv
+"Paid, not in ledger",M00098,P0300135,C77716,26064,data/settlements/2026-10-31.csv
+"Paid, not in ledger",M00210,P0300247,C07810,12890,data/settlements/2026-10-31.csv
+"Paid, not in ledger",M00211,P0300248,C20835,21495,data/settlements/2026-10-31.csv
+"Paid, not in ledger",M00214,P0300251,C32640,5903,data/settlements/2026-10-31.csv

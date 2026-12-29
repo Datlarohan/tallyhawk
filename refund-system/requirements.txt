@@ -1,0 +1,2 @@
+# No pip packages: the backend uses only the Python standard library (3.12 or newer).
+# The web page loads React 18.3.1 from cdnjs.
