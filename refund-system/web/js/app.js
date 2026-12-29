@@ -73,11 +73,21 @@ function Customers(){const{data,error}=useGet("/api/evidence"),[min,setMin]=useS
   h("p",null,`${l.filter(e=>done.includes(e.payment_id)).length} of ${l.length} reviewed`),h("button",{onClick:()=>download("customers.csv",[["customer","cents","reviewed"],...l.map(e=>[e.customer_id,e.gap_cents,done.includes(e.payment_id)])])},"Download list"),
   table(["Customer","Amount","Proposed action","Review"],l.map(e=>[e.customer_id,money(+e.gap_cents),+e.gap_cents>=min*100?"Verify, then contact":"Review for write-off",h("button",{onClick:()=>flip(e.payment_id)},done.includes(e.payment_id)?"Undo":"Mark reviewed")]))))}
 
-function Send(){const[f,set]=useState({order:"",amount:"",currency:"USD",id:crypto.randomUUID()}),[msg,setMsg]=useState(""),[s,setS]=useState(),[busy,setBusy]=useState(false);
- const field=(k,p)=>h("input",{...p,"aria-label":p.placeholder,value:f[k],onChange:e=>set({...f,[k]:e.target.value})});
- const go=async()=>{setBusy(true);try{setS(await api("/api/refunds",{request_id:f.id,order_id:f.order,currency:f.currency,cents:Math.round(f.amount*100)}));setMsg("Refund sent.");set({...f,order:"",amount:"",id:crypto.randomUUID()})}catch(e){setMsg(e.message)}setBusy(false)};
- return h(React.Fragment,null,h("h1",null,"Send a refund"),card(field("order",{placeholder:"Order number"}),field("amount",{placeholder:"Amount",type:"number",min:"0.01",step:"0.01"}),h("select",{"aria-label":"Currency",value:f.currency,onChange:e=>set({...f,currency:e.target.value})},h("option",null,"USD"),h("option",null,"EUR")),h("button",{onClick:go,disabled:busy},"Send refund"),h("p",{role:"status"},msg)),
-  s&&h("div",{className:"card receipt grid",key:s.requests},tile("Refunds",s.requests),tile("Provider paid",money(s.paid)),tile("Ledger recorded",money(s.booked)),tile("Gap",money(s.gap),"var(--ok)")))}
+const STEPS=["Checkout","Worker","Provider","Ledger"];
+const steps=(at,cls="")=>h("ol",{className:"steps "+cls},STEPS.map((n,i)=>h("li",{key:n,className:i<at?"ok":i===at?"now":""},h("i",null,i<at?"✓":i+1),n)));
+const calm=()=>matchMedia("(prefers-reduced-motion:reduce)").matches;
+function Send(){const[f,set]=useState({order:"",amount:"",currency:"USD",id:crypto.randomUUID()}),[msg,setMsg]=useState(""),[s,setS]=useState(),[busy,setBusy]=useState(false),[at,setAt]=useState(0);
+ useEffect(()=>{if(!busy)return;const t=setInterval(()=>setAt(a=>Math.min(a+1,3)),220);return()=>clearInterval(t)},[busy]);
+ const field=(k,label,p)=>h("label",{className:"field"},label,h("input",{...p,value:f[k],onChange:e=>set({...f,[k]:e.target.value})}));
+ const go=async()=>{setBusy(true);setS();setMsg("");setAt(0);try{const [d]=await Promise.all([api("/api/refunds",{request_id:f.id,order_id:f.order,currency:f.currency,cents:Math.round(f.amount*100)}),new Promise(r=>setTimeout(r,calm()?0:900))]);setS(d);setAt(4);setMsg("Refund sent.");set({...f,order:"",amount:"",id:crypto.randomUUID()})}catch(e){setAt(0);setMsg(e.message)}setBusy(false)};
+ return h(React.Fragment,null,h("h1",null,"Express refund"),steps(busy||s?at:-1,"big"),
+  h("div",{className:"split"},card(field("order","Order number",{placeholder:"A1001"}),field("amount","Amount",{placeholder:"25.00",type:"number",min:"0.01",step:"0.01"}),
+    h("div",{className:"seg",role:"group","aria-label":"Currency"},["USD","EUR"].map(c=>h("button",{key:c,"aria-pressed":f.currency===c,onClick:()=>set({...f,currency:c})},c))),
+    h("button",{className:"wideBtn",onClick:go,disabled:busy},busy?"Sending…":"Send refund"),h("p",{role:"status"},msg)),
+   h("div",{className:"ticket"+(busy?" flying":"")},h("small",null,"Refund preview"),h("b",null,(f.currency==="EUR"?"€":"$")+(+f.amount||0).toFixed(2)),h("span",null,f.order?"Order "+f.order:"Waiting for an order number"))),
+  s&&h("div",{className:"success",key:s.requests},h("div",{className:"burst","aria-hidden":true},Array.from({length:14},(_,i)=>h("span",{key:i,style:{"--a":i*360/14+"deg"}}))),
+   h("svg",{className:"check",viewBox:"0 0 52 52","aria-hidden":true},h("circle",{cx:26,cy:26,r:24}),h("path",{d:"M15 27l8 8 15-17"})),
+   h("div",{className:"grid"},tile("Refunds",s.requests),tile("Provider paid",money(s.paid)),tile("Ledger recorded",money(s.booked)),tile("Gap",money(s.gap),s.gap?"var(--bad)":"var(--ok)"))))}
 
 function Profile(){const[p,set]=useState(()=>stored("profile",{name:"",role:""})),[runs,setRuns]=useState(()=>stored("runs",[]));
  const field=(k,label)=>h("input",{"aria-label":label,placeholder:label,value:p[k],onChange:e=>{const n={...p,[k]:e.target.value};set(n);keep("profile",n)}});
@@ -87,19 +97,31 @@ function Profile(){const[p,set]=useState(()=>stored("profile",{name:"",role:""})
 
 function download(name,rows){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([rows.map(r=>r.map(x=>`"${String(x).replaceAll('"','""')}"`).join(",")).join("\n")],{type:"text/csv"}));a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 const NOTE=["In our test data, the provider paid $41,212.87 more than our books show.","Most of it, $35,139.07, was paid but never recorded. $5,768.60 was paid twice to 37 customers. $305.20 came from using different exchange rates.","The corrected simulation stops these under the failures we tested.","These figures are made up for testing. They do not show what happened to real money. We recommend no automatic re-charging."];
-function Report(){const[n,set]=useState(1);return h(React.Fragment,null,h("h1",null,"Note to the CFO"),card(NOTE.slice(0,n).map(t=>h("p",{key:t,className:"receipt card"},t))),h("button",{disabled:n===NOTE.length,onClick:()=>set(n+1)},"Next point"),h("button",{onClick:()=>set(NOTE.length)},"Show all"),h("button",{onClick:()=>print()},"Print or save as PDF"))}
+const HEAD=["What happened","Where it went","What we changed","What we advise"];
+function Count({cents}){const[v,set]=useState(calm()?cents:0);useEffect(()=>{if(calm())return set(cents);let id;const t0=performance.now(),step=t=>{const k=Math.max(0,Math.min((t-t0)/1400,1));set(Math.round(cents*(1-(1-k)**3)));if(k<1)id=requestAnimationFrame(step)};id=requestAnimationFrame(step);return()=>cancelAnimationFrame(id)},[cents]);return money(v)}
+function Report(){const[n,set]=useState(1);return h(React.Fragment,null,h("h1",null,"Note to the CFO"),
+ h("div",{className:"figures"},[["Total gap (test data)",4121287],["Not recorded",3513907],["Paid twice",576860],["Exchange rate",30520]].map(([k,c],i)=>h("div",{key:k,className:"figure",style:{"--i":i}},h("small",null,k),h("b",null,h(Count,{cents:c}))))),
+ h("div",{className:"meter","aria-hidden":true},h("span",{style:{width:25*n+"%"}})),
+ h("ol",{className:"timeline"},NOTE.map((t,i)=>h("li",{key:t,className:i<n?"card open":"card shut"},h("h2",null,HEAD[i]),h("p",null,t)))),
+ h("button",{disabled:n===NOTE.length,onClick:()=>set(n+1)},"Next point"),h("button",{onClick:()=>set(NOTE.length)},"Show all"),h("button",{onClick:()=>print()},"Print or save as PDF"))}
+const TITLES={watched:["Watchlist","☆","Star a refund to keep an eye on it."],recent:["Recently viewed","◷","Refunds you open will show up here."],all:["My refunds","↺","Send your first refund to start the list."]};
 function Orders({mode}){const[list,set]=useState(),[q,setQ]=useState(""),[open,setOpen]=useState(),[err,setErr]=useState("");
  useEffect(()=>{api("/api/orders").then(set).catch(e=>setErr(e.message))},[]);
  const act=async(url,id)=>{try{set(await api(url,{request_id:id}))}catch(e){setErr(e.message)}};
- if(!list)return card(err||"Loading…");
+ const[title,icon,empty]=TITLES[mode||"all"];
+ if(!list)return h("div",{className:"grid"},err?card(err):[0,1,2].map(i=>h("div",{key:i,className:"card skeleton"})));
  let l=list.filter(o=>o.order_id.toLowerCase().includes(q.toLowerCase())&&(mode!=="watched"||o.watched)&&(mode!=="recent"||o.viewed));if(mode==="recent")l=[...l].sort((a,b)=>b.viewed-a.viewed);
- return h(React.Fragment,null,h("h1",null,mode==="watched"?"Watchlist":mode==="recent"?"Recently viewed":"My refunds"),h("input",{"aria-label":"Search orders",placeholder:"Search orders",value:q,onChange:e=>setQ(e.target.value)}),h("p",{role:"alert"},err),
-  !l.length&&card("Nothing here yet. ",h("a",{className:"btn",href:"#send"},"Send a refund")),
-  h("div",{className:"grid"},l.map(o=>h("div",{className:"card",key:o.request_id},h("b",{className:"n"},(o.currency==="EUR"?"€":"$")+(o.cents/100).toFixed(2)),"Order "+o.order_id,h("br"),
-   h("button",{onClick:()=>{setOpen(open===o.request_id?null:o.request_id);act("/api/view",o.request_id)}},open===o.request_id?"Hide details":"View details"),
-   h("button",{"aria-pressed":!!o.watched,onClick:()=>act("/api/watch",o.request_id)},o.watched?"★ Watching":"☆ Watch"),
+ const total=c=>l.filter(o=>o.currency===c).reduce((n,o)=>n+o.cents,0)/100;
+ return h(React.Fragment,null,h("h1",null,title),
+  h("div",{className:"chips"},[["Refunds",l.length],["USD","$"+total("USD").toFixed(2)],["EUR","€"+total("EUR").toFixed(2)],["Watching",list.filter(o=>o.watched).length]].map(([k,v])=>h("span",{key:k},k,h("b",null,v)))),
+  h("input",{className:"search","aria-label":"Search orders",placeholder:"Search by order number",value:q,onChange:e=>setQ(e.target.value)}),h("p",{role:"alert"},err),
+  !l.length&&h("div",{className:"empty"},h("div",{className:"orbit","aria-hidden":true},icon),h("p",null,q?"No order matches that search.":empty),h("a",{className:"btn",href:"#send"},"Send a refund")),
+  h("div",{className:"grid"},l.map((o,i)=>h("div",{className:"card order"+(o.watched?" starred":""),key:o.request_id,style:{"--i":Math.min(i,10)}},
+   h("small",null,"Order "+o.order_id),h("b",{className:"n"},(o.currency==="EUR"?"€":"$")+(o.cents/100).toFixed(2)),steps(4),
+   h("button",{"aria-expanded":open===o.request_id,onClick:()=>{setOpen(open===o.request_id?null:o.request_id);if(open!==o.request_id)act("/api/view",o.request_id)}},open===o.request_id?"Hide details":"View details"),
+   h("button",{className:"star","aria-pressed":!!o.watched,onClick:()=>act("/api/watch",o.request_id)},o.watched?"★ Watching":"☆ Watch"),
    open===o.request_id&&h("p",{className:"receipt card"},`Sent ${new Date(o.created*1000).toLocaleString()}. Request ${o.request_id}`)))))}
-const Watchlist=()=>h(Orders,{mode:"watched"}),Recent=()=>h(Orders,{mode:"recent"});
+const Watchlist=()=>h(Orders,{mode:"watched",key:"w"}),Recent=()=>h(Orders,{mode:"recent",key:"r"});
 function Analytics(){const ev=useGet("/api/evidence"),mine=useGet("/api/orders"),[metric,setMetric]=useState("money");
  if(!ev.data||!mine.data)return card(ev.error||mine.error||"Loading…");
  const months={};ev.data.forEach(e=>{const m=e.file.match(/\d{4}-\d{2}/)[0];months[m]=(months[m]||0)+(metric==="money"?+e.gap_cents:1)});

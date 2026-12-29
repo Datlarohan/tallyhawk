@@ -16,7 +16,7 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))  # work from any folder
 DB = "app.db"
 LOCK = threading.Lock()
 
-STATIC = {"/css/base.css": "text/css", "/css/show.css": "text/css",
+STATIC = {"/css/base.css": "text/css", "/css/show.css": "text/css", "/css/pages.css": "text/css",
           "/js/app.js": "text/javascript", "/js/fx.js": "text/javascript"}
 
 
